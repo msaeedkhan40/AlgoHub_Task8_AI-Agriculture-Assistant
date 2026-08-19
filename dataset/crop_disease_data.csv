@@ -1,0 +1,3001 @@
+Crop,Affected_Part,Temperature,Humidity,Soil_Moisture,Symptom_1,Symptom_2,Label
+Rice,Leaves,25.63,39.71,47.6,None,None,Healthy
+Rice,Fruit,24.19,55.17,24.22,None,None,Healthy
+Rice,Fruit,24.4,36.61,36.16,None,None,Healthy
+Mustard,Fruit,13.57,77.67,52.07,Spots,Rust,Rust
+Sugarcane,Stem,21.15,72.12,40.21,Stunting,Curling,Mosaic Virus
+Groundnut,Leaves,18.27,58.27,61.73,None,None,Healthy
+Groundnut,Stem,25.51,39.75,44.69,None,None,Healthy
+Rice,Leaves,16.17,77.79,72.72,Spots,Rust,Rust
+Barley,Root,23.01,100.0,83.28,Stunting,Decay,Root Rot
+Sugarcane,Leaves,18.85,75.77,18.22,Mold,Curling,Powdery Mildew
+Maize,Leaves,32.57,43.43,42.81,None,None,Healthy
+Groundnut,Leaves,19.51,33.78,58.19,None,None,Healthy
+Maize,Leaves,31.79,72.91,37.08,Stunting,Curling,Mosaic Virus
+Barley,Leaves,15.61,77.93,75.42,Mold,Rust,Rust
+Barley,Leaves,15.0,60.1,33.31,Mold,Decay,Powdery Mildew
+Sugarcane,Leaves,26.45,44.42,55.22,None,None,Healthy
+Cotton,Leaves,28.69,53.07,39.89,Spots,Curling,Powdery Mildew
+Barley,Fruit,35.29,71.85,68.56,Spots,Curling,Mosaic Virus
+Rice,Root,26.5,77.37,69.13,Wilting,Lesions,Root Rot
+Groundnut,Fruit,33.59,36.58,56.59,Stunting,Curling,Mosaic Virus
+Potato,Leaves,24.18,34.86,62.53,None,None,Healthy
+Rice,Leaves,25.2,43.74,44.12,Mold,Curling,Powdery Mildew
+Soybean,Leaves,28.97,92.64,73.52,Stunting,Decay,Blight
+Maize,Leaves,13.16,94.89,61.54,Wilting,Curling,Rust
+Rice,Fruit,36.0,57.08,34.1,Stunting,Lesions,Mosaic Virus
+Barley,Leaves,33.36,48.46,47.65,None,None,Healthy
+Barley,Leaves,28.42,43.25,42.5,None,None,Healthy
+Potato,Stem,20.6,38.22,25.79,None,None,Healthy
+Maize,Leaves,27.89,53.04,41.97,None,None,Healthy
+Soybean,Leaves,31.81,97.04,65.22,Yellowing,Lesions,Blight
+Cotton,Leaves,25.39,41.64,34.76,None,None,Healthy
+Groundnut,Leaves,32.65,36.84,42.75,None,None,Healthy
+Wheat,Leaves,25.09,92.94,57.12,Spots,Rust,Rust
+Rice,Leaves,22.62,38.32,29.8,None,None,Healthy
+Wheat,Root,22.33,83.09,100.0,Wilting,Lesions,Root Rot
+Groundnut,Fruit,28.05,70.57,24.88,None,None,Healthy
+Cotton,Leaves,21.71,54.37,51.74,None,None,Healthy
+Maize,Fruit,31.01,37.63,52.5,Stunting,Curling,Mosaic Virus
+Maize,Root,19.71,99.3,78.35,Mold,Decay,Root Rot
+Mustard,Leaves,20.66,76.73,40.26,Mold,Curling,Powdery Mildew
+Soybean,Root,21.11,97.48,87.68,Mold,Rust,Root Rot
+Mustard,Leaves,21.89,67.49,43.58,None,None,Healthy
+Potato,Leaves,16.42,44.73,59.99,None,None,Healthy
+Mustard,Root,10.48,78.63,70.31,Wilting,Decay,Root Rot
+Wheat,Root,23.85,81.6,69.61,Wilting,Decay,Root Rot
+Sugarcane,Leaves,26.16,67.95,48.25,Mold,Necrosis,Powdery Mildew
+Groundnut,Leaves,31.76,51.65,40.38,None,None,Healthy
+Soybean,Leaves,18.43,72.91,50.29,Mold,Necrosis,Powdery Mildew
+Sugarcane,Leaves,27.07,54.07,31.89,None,None,Healthy
+Cotton,Leaves,26.41,100.0,61.31,Yellowing,Lesions,Blight
+Soybean,Leaves,25.4,75.99,61.14,Spots,Rust,Rust
+Sugarcane,Leaves,29.92,55.32,44.05,None,None,Healthy
+Wheat,Leaves,15.11,81.5,71.38,Stunting,Rust,Rust
+Sugarcane,Leaves,20.74,58.29,35.95,None,None,Healthy
+Sugarcane,Leaves,28.87,52.44,21.36,Mold,Curling,Powdery Mildew
+Potato,Leaves,18.01,81.78,32.71,Spots,Lesions,Leaf Spot
+Groundnut,Leaves,25.99,46.69,36.33,None,None,Healthy
+Mustard,Fruit,26.64,93.49,64.89,Yellowing,Curling,Blight
+Mustard,Leaves,15.2,87.65,50.36,Spots,Rust,Rust
+Potato,Leaves,29.73,78.65,68.29,Yellowing,Lesions,Blight
+Wheat,Leaves,16.44,67.79,53.76,Spots,Decay,Rust
+Sugarcane,Leaves,35.81,75.23,40.44,None,None,Healthy
+Sugarcane,Leaves,28.5,81.04,67.79,Wilting,Lesions,Blight
+Groundnut,Leaves,27.93,58.87,59.47,None,None,Healthy
+Mustard,Fruit,31.62,83.78,34.9,Spots,Curling,Leaf Spot
+Barley,Leaves,14.89,82.78,59.08,Yellowing,Lesions,Blight
+Soybean,Fruit,19.92,56.92,60.89,None,None,Healthy
+Mustard,Fruit,13.9,47.39,33.39,None,None,Healthy
+Cotton,Fruit,26.81,34.97,48.86,None,None,Healthy
+Soybean,Leaves,29.64,92.68,32.71,Spots,Necrosis,Leaf Spot
+Maize,Leaves,23.1,56.25,34.02,None,None,Healthy
+Mustard,Stem,25.1,64.03,49.57,None,None,Healthy
+Sugarcane,Leaves,16.86,49.12,42.44,None,None,Healthy
+Rice,Fruit,22.1,47.62,59.92,Spots,Rust,Mosaic Virus
+Wheat,Leaves,33.13,62.72,49.46,None,None,Healthy
+Rice,Leaves,24.43,53.91,39.39,None,None,Healthy
+Potato,Leaves,20.57,74.88,52.09,Spots,Necrosis,Leaf Spot
+Barley,Leaves,21.55,93.23,41.02,Spots,Decay,Leaf Spot
+Wheat,Leaves,22.66,68.9,56.04,None,None,Healthy
+Groundnut,Leaves,32.44,100.0,75.66,Yellowing,Rust,Blight
+Barley,Leaves,29.84,75.38,62.94,None,None,Healthy
+Wheat,Leaves,18.91,78.51,37.75,Wilting,Curling,Powdery Mildew
+Barley,Stem,29.18,39.74,50.98,None,None,Healthy
+Soybean,Leaves,32.73,44.93,40.04,None,None,Healthy
+Soybean,Leaves,24.33,46.43,20.54,Yellowing,Curling,Powdery Mildew
+Rice,Leaves,34.09,48.05,46.7,None,None,Healthy
+Barley,Leaves,22.57,65.67,35.69,None,None,Healthy
+Wheat,Leaves,22.58,78.62,54.81,Yellowing,Decay,Blight
+Cotton,Leaves,27.04,34.66,53.34,None,None,Healthy
+Groundnut,Leaves,35.86,39.58,64.1,None,None,Healthy
+Maize,Stem,20.01,41.77,23.5,Yellowing,Curling,Powdery Mildew
+Cotton,Fruit,32.92,51.69,49.27,None,None,Healthy
+Maize,Leaves,21.7,76.6,87.76,Yellowing,Lesions,Blight
+Soybean,Leaves,32.97,34.27,27.21,None,None,Healthy
+Maize,Stem,21.97,84.92,23.68,Mold,Rust,Powdery Mildew
+Potato,Leaves,30.48,81.97,84.61,Yellowing,Lesions,Blight
+Mustard,Leaves,14.36,72.59,53.63,None,None,Healthy
+Groundnut,Leaves,21.57,48.64,15.68,None,None,Healthy
+Rice,Leaves,20.27,88.7,81.8,Spots,Rust,Rust
+Mustard,Leaves,23.84,62.18,32.8,None,None,Healthy
+Mustard,Fruit,27.14,60.99,43.98,Stunting,Curling,Mosaic Virus
+Groundnut,Leaves,30.65,46.67,31.04,None,None,Healthy
+Potato,Leaves,28.75,100.0,73.85,Yellowing,Necrosis,Blight
+Soybean,Leaves,29.5,86.84,46.64,Spots,Rust,Rust
+Sugarcane,Leaves,26.84,59.73,58.43,None,None,Healthy
+Rice,Leaves,25.35,58.26,42.74,None,None,Healthy
+Soybean,Root,22.11,94.59,95.68,Wilting,Necrosis,Root Rot
+Wheat,Leaves,31.46,42.12,50.97,None,None,Healthy
+Rice,Stem,24.92,81.75,68.55,Spots,Curling,Rust
+Soybean,Leaves,28.15,61.15,37.05,Mold,Curling,Powdery Mildew
+Wheat,Leaves,22.68,96.07,62.56,Spots,Necrosis,Leaf Spot
+Potato,Leaves,12.72,90.84,93.61,Stunting,Lesions,Rust
+Soybean,Leaves,31.68,62.18,52.82,None,None,Healthy
+Maize,Leaves,26.25,81.49,62.54,None,None,Healthy
+Sugarcane,Leaves,16.11,74.69,71.82,Spots,Necrosis,Leaf Spot
+Barley,Leaves,16.81,40.15,57.51,None,None,Healthy
+Sugarcane,Root,16.39,86.76,76.68,Wilting,Decay,Root Rot
+Wheat,Leaves,24.92,72.21,52.62,None,None,Healthy
+Mustard,Leaves,25.49,37.23,39.67,None,None,Healthy
+Mustard,Fruit,32.99,67.0,22.23,Wilting,Curling,Mosaic Virus
+Sugarcane,Leaves,15.57,64.46,57.92,None,None,Healthy
+Wheat,Leaves,30.28,67.25,51.36,None,None,Healthy
+Mustard,Leaves,23.94,49.09,68.52,None,None,Healthy
+Sugarcane,Leaves,23.45,90.52,83.25,Yellowing,Necrosis,Blight
+Rice,Fruit,16.39,68.84,42.22,None,None,Healthy
+Maize,Leaves,22.17,72.07,14.52,Mold,Curling,Powdery Mildew
+Rice,Leaves,24.18,65.8,43.86,None,None,Healthy
+Wheat,Leaves,18.69,98.25,55.73,Spots,Rust,Rust
+Sugarcane,Leaves,29.29,53.57,37.97,Spots,Curling,Mosaic Virus
+Rice,Leaves,33.76,76.43,45.22,Mold,Curling,Powdery Mildew
+Sugarcane,Leaves,24.45,68.21,27.35,None,None,Healthy
+Sugarcane,Leaves,11.14,83.42,45.48,Spots,Rust,Rust
+Potato,Stem,27.02,61.35,63.05,None,None,Healthy
+Wheat,Leaves,29.62,58.08,41.39,None,None,Healthy
+Potato,Stem,12.73,42.71,45.89,None,None,Healthy
+Groundnut,Leaves,17.42,55.77,53.2,Mold,Curling,Powdery Mildew
+Wheat,Stem,38.07,67.71,44.44,Stunting,Curling,Mosaic Virus
+Groundnut,Root,10.0,96.03,96.93,Spots,Lesions,Root Rot
+Mustard,Leaves,17.92,79.6,79.7,Spots,Curling,Rust
+Groundnut,Fruit,27.29,64.16,58.93,None,None,Healthy
+Rice,Leaves,21.41,58.91,39.95,None,None,Healthy
+Barley,Fruit,28.05,95.1,70.18,Spots,Necrosis,Leaf Spot
+Maize,Leaves,21.58,38.73,49.37,None,None,Healthy
+Wheat,Leaves,25.1,100.0,77.1,Yellowing,Decay,Blight
+Groundnut,Leaves,30.16,55.3,36.16,None,None,Healthy
+Potato,Leaves,29.2,69.71,23.96,None,None,Healthy
+Cotton,Fruit,34.85,42.73,52.39,Wilting,Curling,Mosaic Virus
+Rice,Leaves,23.88,74.23,55.33,None,None,Healthy
+Wheat,Fruit,25.0,69.09,54.35,None,None,Healthy
+Rice,Leaves,29.71,37.39,42.57,None,None,Healthy
+Wheat,Fruit,21.41,55.28,29.45,Mold,Curling,Powdery Mildew
+Potato,Leaves,25.89,58.69,40.24,Mold,Curling,Powdery Mildew
+Potato,Fruit,33.68,53.16,38.42,Wilting,Curling,Mosaic Virus
+Maize,Fruit,20.14,56.64,33.11,None,None,Healthy
+Rice,Leaves,18.35,34.3,32.35,None,None,Healthy
+Groundnut,Fruit,12.83,74.75,78.36,Spots,Rust,Rust
+Soybean,Leaves,24.53,79.0,93.55,Yellowing,Rust,Blight
+Soybean,Leaves,28.46,63.78,36.86,None,None,Healthy
+Potato,Fruit,31.9,39.99,60.75,Wilting,Curling,Mosaic Virus
+Sugarcane,Root,14.87,84.87,100.0,Wilting,Decay,Root Rot
+Rice,Leaves,13.71,77.35,43.49,Mold,Necrosis,Leaf Spot
+Barley,Leaves,28.34,52.44,55.72,None,None,Healthy
+Potato,Leaves,17.29,76.59,66.59,Stunting,Rust,Rust
+Barley,Leaves,18.92,65.73,34.87,Mold,Curling,Powdery Mildew
+Maize,Leaves,20.18,63.08,27.22,Yellowing,Lesions,Powdery Mildew
+Rice,Leaves,17.17,43.94,44.94,None,None,Healthy
+Groundnut,Root,14.05,90.76,95.57,Wilting,Decay,Root Rot
+Potato,Leaves,22.06,37.36,60.56,None,None,Healthy
+Cotton,Stem,27.55,51.43,32.73,None,None,Healthy
+Soybean,Leaves,27.0,73.44,51.22,None,None,Healthy
+Cotton,Leaves,17.88,59.96,58.26,None,None,Healthy
+Potato,Fruit,27.3,40.07,54.08,None,None,Healthy
+Soybean,Root,19.24,96.54,100.0,Yellowing,Decay,Root Rot
+Cotton,Leaves,33.76,71.68,43.66,None,None,Healthy
+Cotton,Leaves,21.0,83.34,66.11,Wilting,Lesions,Blight
+Soybean,Leaves,19.56,64.01,71.22,Spots,Necrosis,Leaf Spot
+Barley,Leaves,31.57,43.5,48.37,None,None,Healthy
+Wheat,Leaves,30.04,65.17,27.52,None,None,Healthy
+Mustard,Stem,18.21,55.81,56.12,None,None,Healthy
+Mustard,Leaves,19.62,51.0,31.13,None,None,Healthy
+Cotton,Leaves,30.42,65.27,27.5,None,None,Healthy
+Soybean,Leaves,28.79,34.45,43.91,None,None,Healthy
+Barley,Leaves,18.05,87.28,62.91,Spots,Lesions,Rust
+Cotton,Leaves,19.84,51.47,53.43,Mold,Curling,Powdery Mildew
+Groundnut,Leaves,25.61,47.33,37.81,None,None,Healthy
+Sugarcane,Stem,24.5,67.08,48.39,None,None,Healthy
+Mustard,Leaves,19.69,89.27,54.47,Yellowing,Lesions,Blight
+Groundnut,Leaves,18.98,97.54,33.23,Spots,Necrosis,Leaf Spot
+Mustard,Leaves,25.44,71.99,47.06,None,None,Healthy
+Maize,Leaves,23.73,65.16,55.57,None,None,Healthy
+Cotton,Leaves,20.42,74.2,81.07,Wilting,Decay,Rust
+Mustard,Leaves,32.76,86.11,64.3,Yellowing,Lesions,Blight
+Wheat,Fruit,36.03,70.85,70.75,Yellowing,Lesions,Mosaic Virus
+Groundnut,Leaves,26.54,72.78,38.04,Stunting,Decay,Mosaic Virus
+Sugarcane,Fruit,14.29,35.88,49.97,None,None,Healthy
+Potato,Leaves,20.3,48.64,40.63,Mold,Curling,Powdery Mildew
+Sugarcane,Leaves,31.39,49.73,56.52,None,None,Healthy
+Rice,Fruit,16.04,39.72,58.28,None,None,Healthy
+Maize,Leaves,20.45,76.23,23.03,None,None,Healthy
+Soybean,Leaves,31.0,58.2,29.43,Mold,Curling,Powdery Mildew
+Rice,Leaves,13.72,93.22,69.25,Spots,Necrosis,Rust
+Wheat,Fruit,31.2,47.2,50.18,None,None,Healthy
+Maize,Leaves,35.06,47.77,49.33,None,None,Healthy
+Groundnut,Leaves,18.06,74.39,67.85,Spots,Necrosis,Leaf Spot
+Groundnut,Leaves,19.53,66.81,40.12,None,None,Healthy
+Sugarcane,Leaves,34.41,40.33,62.31,None,None,Healthy
+Potato,Fruit,22.63,89.43,69.26,Spots,Necrosis,Leaf Spot
+Groundnut,Leaves,21.58,66.11,20.96,Mold,Decay,Powdery Mildew
+Wheat,Leaves,28.15,55.12,35.39,None,None,Healthy
+Cotton,Leaves,23.48,39.91,43.71,None,None,Healthy
+Barley,Leaves,32.15,57.07,47.98,Wilting,Curling,Powdery Mildew
+Barley,Fruit,10.96,100.0,56.06,Mold,Rust,Rust
+Mustard,Fruit,13.58,42.82,49.51,None,None,Healthy
+Cotton,Stem,15.86,84.37,76.25,Spots,Rust,Rust
+Potato,Leaves,31.12,96.14,69.42,Yellowing,Lesions,Blight
+Wheat,Leaves,21.08,75.08,40.89,Spots,Rust,Leaf Spot
+Soybean,Leaves,29.34,56.62,48.31,None,None,Healthy
+Cotton,Leaves,24.86,76.2,49.01,Mold,Lesions,Powdery Mildew
+Barley,Leaves,30.01,53.87,52.09,None,None,Healthy
+Cotton,Leaves,29.4,55.88,63.28,Mold,Curling,Mosaic Virus
+Maize,Leaves,22.47,72.01,61.65,Spots,Necrosis,Leaf Spot
+Rice,Leaves,20.39,80.45,41.07,Spots,Decay,Leaf Spot
+Wheat,Leaves,17.61,33.1,38.81,None,None,Healthy
+Mustard,Leaves,24.23,71.97,47.55,None,None,Healthy
+Sugarcane,Fruit,32.49,54.12,39.89,None,None,Healthy
+Cotton,Root,11.85,93.54,74.21,Wilting,Decay,Root Rot
+Mustard,Leaves,31.39,37.4,39.49,None,None,Healthy
+Groundnut,Leaves,26.39,82.97,58.9,Yellowing,Lesions,Blight
+Wheat,Leaves,19.66,75.23,50.94,Mold,Curling,Powdery Mildew
+Wheat,Root,15.9,85.88,66.18,Wilting,Decay,Root Rot
+Sugarcane,Root,15.52,88.86,92.37,Wilting,Decay,Root Rot
+Rice,Leaves,21.83,53.22,60.6,None,None,Healthy
+Soybean,Leaves,26.6,55.44,61.71,None,None,Healthy
+Mustard,Leaves,22.0,69.78,74.27,Spots,Rust,Rust
+Soybean,Fruit,33.21,67.83,25.71,Stunting,Curling,Mosaic Virus
+Potato,Fruit,36.41,36.68,35.42,Stunting,Curling,Mosaic Virus
+Cotton,Leaves,26.87,65.5,48.14,None,None,Healthy
+Barley,Leaves,21.05,84.43,72.18,Spots,Decay,Rust
+Groundnut,Leaves,19.39,52.69,38.21,None,None,Healthy
+Potato,Leaves,14.75,82.25,60.54,Spots,Rust,Rust
+Maize,Leaves,31.06,67.46,55.3,Yellowing,Curling,Powdery Mildew
+Potato,Root,23.13,80.04,89.82,Stunting,Decay,Root Rot
+Potato,Fruit,37.32,63.22,37.43,Yellowing,Curling,Mosaic Virus
+Barley,Leaves,22.38,66.26,65.28,Spots,Necrosis,Leaf Spot
+Groundnut,Leaves,26.12,53.41,65.64,None,None,Healthy
+Maize,Leaves,27.74,49.84,36.26,None,None,Healthy
+Barley,Leaves,26.63,61.63,56.78,None,None,Healthy
+Rice,Fruit,25.71,82.62,72.39,Spots,Rust,Rust
+Sugarcane,Leaves,30.15,85.72,81.31,Spots,Necrosis,Blight
+Groundnut,Stem,19.85,54.29,67.43,None,None,Healthy
+Mustard,Leaves,28.96,88.0,90.28,Stunting,Curling,Blight
+Wheat,Leaves,32.06,36.74,64.68,None,None,Healthy
+Mustard,Stem,15.94,49.79,27.91,None,None,Healthy
+Soybean,Stem,33.06,100.0,84.37,Spots,Lesions,Blight
+Barley,Fruit,32.3,75.52,43.29,None,None,Healthy
+Mustard,Fruit,24.32,67.23,29.82,Stunting,Curling,Mosaic Virus
+Groundnut,Fruit,30.5,71.74,57.12,None,None,Healthy
+Rice,Leaves,25.13,56.64,22.18,Mold,Rust,Powdery Mildew
+Cotton,Leaves,33.03,47.75,45.38,None,None,Healthy
+Barley,Leaves,16.64,88.28,44.32,Spots,Necrosis,Rust
+Mustard,Leaves,30.76,34.75,28.69,None,None,Healthy
+Sugarcane,Leaves,23.49,95.85,97.34,Yellowing,Lesions,Blight
+Soybean,Leaves,22.84,65.25,25.3,None,None,Healthy
+Barley,Leaves,19.76,68.42,55.36,None,None,Healthy
+Maize,Leaves,28.11,49.64,55.61,None,None,Healthy
+Soybean,Leaves,25.65,54.71,53.21,None,None,Healthy
+Rice,Leaves,25.02,44.11,51.16,None,None,Healthy
+Maize,Leaves,26.97,92.38,53.79,Spots,Necrosis,Leaf Spot
+Potato,Leaves,26.13,64.95,48.84,None,None,Healthy
+Groundnut,Leaves,22.81,90.55,51.72,Wilting,Necrosis,Leaf Spot
+Cotton,Fruit,28.19,61.64,45.46,Yellowing,Curling,Mosaic Virus
+Cotton,Root,17.3,99.61,87.53,Wilting,Decay,Root Rot
+Sugarcane,Leaves,21.6,73.25,52.27,None,None,Healthy
+Soybean,Leaves,13.82,74.54,60.08,Spots,Rust,Rust
+Maize,Leaves,12.49,89.29,64.97,Spots,Rust,Rust
+Cotton,Leaves,17.14,91.66,53.94,Spots,Rust,Rust
+Groundnut,Leaves,24.05,67.57,30.44,None,None,Healthy
+Soybean,Leaves,19.98,97.26,91.77,Yellowing,Rust,Blight
+Wheat,Leaves,12.64,62.07,56.49,None,None,Healthy
+Sugarcane,Leaves,26.11,81.16,30.12,Spots,Necrosis,Leaf Spot
+Sugarcane,Root,19.93,95.35,78.21,Wilting,Decay,Root Rot
+Wheat,Leaves,20.01,89.42,36.43,Mold,Rust,Powdery Mildew
+Maize,Leaves,29.32,39.15,39.34,None,None,Healthy
+Rice,Root,24.13,82.24,100.0,Wilting,Lesions,Root Rot
+Cotton,Leaves,29.5,84.79,60.48,Wilting,Lesions,Blight
+Barley,Leaves,13.53,66.17,46.24,Spots,Curling,Rust
+Soybean,Leaves,27.97,77.97,37.48,None,None,Healthy
+Rice,Root,17.89,100.0,86.45,Stunting,Necrosis,Root Rot
+Maize,Leaves,19.32,49.72,35.85,None,None,Healthy
+Maize,Root,20.38,93.29,95.95,Wilting,Decay,Root Rot
+Cotton,Fruit,23.29,84.59,87.42,Yellowing,Lesions,Blight
+Soybean,Leaves,26.17,100.0,69.97,Wilting,Lesions,Blight
+Soybean,Fruit,26.55,50.7,24.03,Stunting,Curling,Mosaic Virus
+Mustard,Leaves,15.09,88.02,47.66,Spots,Necrosis,Rust
+Cotton,Stem,25.24,87.16,62.79,Spots,Rust,Rust
+Cotton,Leaves,20.45,66.13,49.04,None,None,Healthy
+Maize,Leaves,29.09,67.78,22.25,Mold,Curling,Powdery Mildew
+Mustard,Leaves,22.3,65.77,28.31,Stunting,Curling,Mosaic Virus
+Wheat,Fruit,26.25,48.07,58.78,Spots,Curling,Mosaic Virus
+Groundnut,Leaves,25.9,85.44,67.14,Wilting,Lesions,Blight
+Wheat,Fruit,22.75,59.93,47.33,None,None,Healthy
+Potato,Root,21.54,89.51,91.41,Wilting,Lesions,Root Rot
+Rice,Fruit,28.36,68.0,47.77,Stunting,Curling,Mosaic Virus
+Cotton,Fruit,33.19,55.93,56.78,Stunting,Curling,Mosaic Virus
+Potato,Leaves,19.1,74.38,34.94,Mold,Curling,Powdery Mildew
+Wheat,Leaves,26.13,80.76,36.75,Spots,Necrosis,Leaf Spot
+Soybean,Leaves,24.49,55.18,50.05,None,None,Healthy
+Barley,Leaves,32.49,35.23,50.38,None,None,Healthy
+Cotton,Leaves,27.49,58.31,61.73,None,None,Healthy
+Wheat,Stem,30.26,90.34,89.59,Wilting,Curling,Blight
+Wheat,Leaves,23.35,70.37,57.09,None,None,Healthy
+Mustard,Leaves,24.38,50.2,51.79,None,None,Healthy
+Sugarcane,Root,22.53,84.84,88.08,Wilting,Decay,Root Rot
+Rice,Leaves,16.08,68.35,36.66,None,None,Healthy
+Mustard,Stem,25.55,84.32,57.25,Yellowing,Lesions,Blight
+Rice,Leaves,25.39,100.0,48.57,Wilting,Necrosis,Leaf Spot
+Mustard,Stem,20.07,100.0,85.36,Yellowing,Lesions,Blight
+Maize,Fruit,28.65,77.05,45.29,Yellowing,Decay,Mosaic Virus
+Rice,Leaves,23.71,54.38,51.79,Stunting,Curling,Powdery Mildew
+Mustard,Leaves,26.45,67.32,52.02,Mold,Curling,Powdery Mildew
+Mustard,Leaves,21.43,55.45,29.52,None,None,Healthy
+Wheat,Leaves,25.68,75.08,32.22,Mold,Curling,Powdery Mildew
+Barley,Leaves,30.13,100.0,94.56,Yellowing,Rust,Blight
+Wheat,Fruit,31.28,54.86,36.69,Stunting,Curling,Mosaic Virus
+Mustard,Leaves,27.7,63.13,52.67,None,None,Healthy
+Sugarcane,Leaves,18.33,69.29,28.53,None,None,Healthy
+Groundnut,Leaves,24.44,41.14,61.16,None,None,Healthy
+Soybean,Leaves,13.23,91.5,80.07,Spots,Rust,Rust
+Sugarcane,Fruit,28.99,100.0,72.63,Yellowing,Lesions,Blight
+Rice,Leaves,28.04,80.78,45.44,Mold,Curling,Powdery Mildew
+Barley,Fruit,32.32,54.66,57.51,None,None,Healthy
+Soybean,Leaves,20.39,77.38,64.82,Spots,Necrosis,Leaf Spot
+Potato,Fruit,24.37,36.52,59.64,Spots,Curling,Mosaic Virus
+Cotton,Leaves,19.06,59.26,49.75,None,None,Healthy
+Cotton,Leaves,22.92,72.5,63.02,Yellowing,Lesions,Blight
+Sugarcane,Leaves,17.45,85.05,70.28,Spots,Necrosis,Leaf Spot
+Sugarcane,Leaves,33.44,72.73,34.89,None,None,Healthy
+Potato,Fruit,36.68,49.96,37.87,Stunting,Rust,Mosaic Virus
+Mustard,Stem,21.52,46.66,51.49,None,None,Healthy
+Rice,Leaves,20.13,81.74,83.58,Yellowing,Rust,Blight
+Potato,Leaves,18.44,77.69,57.53,Spots,Necrosis,Leaf Spot
+Wheat,Leaves,19.28,62.7,47.93,None,None,Healthy
+Mustard,Root,23.33,84.54,100.0,Wilting,Decay,Root Rot
+Groundnut,Leaves,25.17,48.88,43.24,None,None,Healthy
+Sugarcane,Leaves,14.97,52.17,56.95,None,None,Healthy
+Sugarcane,Fruit,31.95,31.68,44.2,Yellowing,Curling,Mosaic Virus
+Mustard,Leaves,17.5,89.05,55.08,Stunting,Rust,Rust
+Sugarcane,Leaves,35.14,72.7,44.89,None,None,Healthy
+Barley,Leaves,30.9,32.09,24.29,None,None,Healthy
+Mustard,Leaves,25.22,51.24,48.21,None,None,Healthy
+Cotton,Root,26.0,88.88,100.0,Stunting,Necrosis,Root Rot
+Sugarcane,Leaves,23.83,62.48,52.99,None,None,Healthy
+Soybean,Leaves,20.12,52.02,40.24,None,None,Healthy
+Cotton,Leaves,27.07,71.66,37.99,None,None,Healthy
+Barley,Leaves,19.94,52.44,69.28,None,None,Healthy
+Maize,Leaves,30.34,46.7,32.54,None,None,Healthy
+Rice,Stem,31.53,55.18,60.76,Yellowing,Lesions,Mosaic Virus
+Potato,Leaves,30.96,59.27,57.84,None,None,Healthy
+Cotton,Leaves,23.9,54.42,35.96,None,None,Healthy
+Mustard,Fruit,24.78,58.79,53.17,Stunting,Curling,Mosaic Virus
+Mustard,Root,15.1,76.91,80.0,Wilting,Curling,Root Rot
+Sugarcane,Leaves,24.83,42.17,42.43,Mold,Lesions,Powdery Mildew
+Wheat,Leaves,31.13,85.29,31.58,Spots,Necrosis,Leaf Spot
+Rice,Leaves,23.27,55.2,21.03,None,None,Healthy
+Potato,Leaves,24.83,62.23,45.03,None,None,Healthy
+Wheat,Fruit,26.69,65.39,31.43,Wilting,Curling,Mosaic Virus
+Rice,Leaves,23.5,85.28,55.61,Yellowing,Necrosis,Leaf Spot
+Mustard,Fruit,25.72,38.96,31.32,Wilting,Curling,Mosaic Virus
+Maize,Leaves,30.08,55.78,42.0,None,None,Healthy
+Maize,Leaves,26.63,37.68,46.54,None,None,Healthy
+Rice,Leaves,23.05,57.08,39.3,None,None,Healthy
+Mustard,Leaves,21.22,37.15,47.84,None,None,Healthy
+Groundnut,Leaves,28.48,83.32,34.73,Mold,Lesions,Powdery Mildew
+Maize,Leaves,22.45,57.78,63.57,None,None,Healthy
+Groundnut,Leaves,16.23,84.61,57.26,Spots,Rust,Rust
+Wheat,Leaves,20.84,78.85,17.0,Mold,Curling,Powdery Mildew
+Sugarcane,Leaves,29.54,43.73,55.75,None,None,Healthy
+Potato,Leaves,27.72,57.81,53.76,None,None,Healthy
+Potato,Leaves,35.79,43.76,67.09,None,None,Healthy
+Barley,Leaves,24.89,77.1,59.71,Stunting,Lesions,Blight
+Groundnut,Leaves,24.38,45.24,26.36,None,None,Healthy
+Potato,Fruit,20.35,63.01,48.14,None,None,Healthy
+Maize,Leaves,16.94,55.27,50.79,None,None,Healthy
+Soybean,Leaves,32.67,69.13,43.93,None,None,Healthy
+Potato,Leaves,32.7,100.0,59.17,Yellowing,Lesions,Blight
+Potato,Root,17.69,79.65,88.21,Mold,Decay,Root Rot
+Groundnut,Root,26.9,96.91,76.86,Wilting,Decay,Root Rot
+Soybean,Leaves,32.9,81.09,49.0,None,None,Healthy
+Potato,Leaves,25.32,100.0,92.47,Yellowing,Lesions,Blight
+Maize,Root,10.0,95.78,100.0,Wilting,Rust,Root Rot
+Groundnut,Stem,29.09,41.19,30.77,None,None,Healthy
+Rice,Root,16.43,100.0,76.93,Wilting,Decay,Root Rot
+Soybean,Leaves,30.5,59.55,26.52,None,None,Healthy
+Wheat,Leaves,20.2,85.79,45.46,Spots,Rust,Leaf Spot
+Rice,Leaves,22.46,77.62,56.48,Spots,Necrosis,Rust
+Soybean,Fruit,16.65,78.41,85.57,Spots,Rust,Rust
+Sugarcane,Leaves,22.65,97.93,86.22,Spots,Rust,Rust
+Cotton,Leaves,25.11,53.09,54.03,None,None,Healthy
+Groundnut,Fruit,27.58,87.95,76.91,Yellowing,Lesions,Blight
+Soybean,Leaves,16.03,41.48,45.15,None,None,Healthy
+Wheat,Fruit,22.62,88.38,71.32,Yellowing,Lesions,Blight
+Soybean,Fruit,28.23,96.34,85.49,Yellowing,Necrosis,Blight
+Rice,Leaves,20.63,68.68,32.96,None,None,Healthy
+Barley,Leaves,27.08,90.83,55.15,Wilting,Rust,Rust
+Barley,Leaves,22.68,65.39,47.19,Mold,Curling,Powdery Mildew
+Soybean,Leaves,32.5,57.65,56.94,None,None,Healthy
+Soybean,Leaves,21.92,66.73,42.07,None,None,Healthy
+Mustard,Leaves,27.89,96.08,46.72,Spots,Rust,Leaf Spot
+Cotton,Leaves,20.86,79.38,67.52,Stunting,Necrosis,Leaf Spot
+Sugarcane,Leaves,16.34,94.42,78.51,Spots,Rust,Rust
+Rice,Leaves,14.23,92.76,61.91,Spots,Rust,Rust
+Groundnut,Leaves,33.62,36.28,45.04,None,None,Healthy
+Sugarcane,Leaves,15.95,76.37,63.31,Spots,Rust,Rust
+Mustard,Fruit,35.36,41.06,57.53,Stunting,Curling,Mosaic Virus
+Groundnut,Fruit,32.29,71.89,25.12,Mold,Curling,Mosaic Virus
+Barley,Leaves,28.82,100.0,69.84,Spots,Lesions,Blight
+Groundnut,Stem,18.62,75.34,48.67,Spots,Lesions,Rust
+Maize,Leaves,22.62,67.67,39.99,Stunting,Curling,Powdery Mildew
+Wheat,Leaves,31.86,67.24,48.76,None,None,Healthy
+Soybean,Leaves,32.23,67.5,31.9,None,None,Healthy
+Sugarcane,Leaves,22.34,39.64,26.28,None,None,Healthy
+Groundnut,Leaves,22.8,68.07,47.59,None,None,Healthy
+Maize,Fruit,38.15,66.73,59.1,Yellowing,Curling,Mosaic Virus
+Wheat,Leaves,28.42,80.76,67.2,Mold,Decay,Blight
+Wheat,Leaves,20.5,79.42,46.75,None,None,Healthy
+Barley,Leaves,21.04,49.14,53.83,None,None,Healthy
+Wheat,Leaves,39.95,47.83,36.3,None,None,Healthy
+Maize,Leaves,31.05,71.33,50.51,Stunting,Curling,Powdery Mildew
+Cotton,Leaves,17.32,62.33,24.43,None,None,Healthy
+Wheat,Fruit,19.45,56.31,60.3,None,None,Healthy
+Maize,Leaves,23.34,33.86,63.04,None,None,Healthy
+Maize,Leaves,25.95,60.29,64.93,None,None,Healthy
+Potato,Leaves,18.84,62.32,30.51,None,None,Healthy
+Potato,Fruit,22.32,50.37,25.71,None,None,Healthy
+Sugarcane,Leaves,27.46,51.85,39.76,None,None,Healthy
+Maize,Leaves,21.93,69.71,25.18,Mold,Curling,Powdery Mildew
+Soybean,Leaves,27.24,41.59,32.39,None,None,Healthy
+Potato,Leaves,28.49,76.76,57.77,None,None,Healthy
+Sugarcane,Leaves,28.25,61.47,34.26,None,None,Healthy
+Maize,Stem,19.66,99.2,75.36,Wilting,Rust,Rust
+Barley,Leaves,26.82,63.19,30.37,Mold,Curling,Powdery Mildew
+Wheat,Fruit,26.91,63.09,54.61,Stunting,Curling,Mosaic Virus
+Soybean,Fruit,35.8,53.64,43.49,Stunting,Rust,Mosaic Virus
+Potato,Leaves,32.29,55.25,55.25,None,None,Healthy
+Mustard,Leaves,17.35,100.0,55.65,Spots,Curling,Leaf Spot
+Cotton,Fruit,32.19,49.77,55.29,Stunting,Rust,Mosaic Virus
+Maize,Leaves,28.63,35.87,45.0,None,None,Healthy
+Barley,Leaves,35.3,58.82,66.48,None,None,Healthy
+Cotton,Stem,29.83,45.12,62.17,Stunting,Curling,Mosaic Virus
+Rice,Root,15.15,72.65,98.86,Stunting,Decay,Root Rot
+Barley,Leaves,26.35,70.41,74.48,Yellowing,Rust,Blight
+Groundnut,Fruit,24.95,33.21,48.67,None,None,Healthy
+Cotton,Leaves,22.58,73.97,61.48,Wilting,Decay,Blight
+Maize,Leaves,14.27,76.63,53.85,Spots,Lesions,Leaf Spot
+Barley,Leaves,15.92,76.91,22.55,Mold,Curling,Powdery Mildew
+Mustard,Leaves,33.85,70.92,53.23,Spots,Decay,Leaf Spot
+Potato,Leaves,30.82,60.18,36.83,None,None,Healthy
+Wheat,Stem,25.74,55.19,30.99,Mold,Curling,Powdery Mildew
+Cotton,Leaves,18.29,95.96,64.76,Spots,Rust,Rust
+Wheat,Leaves,24.64,64.0,52.28,None,None,Healthy
+Soybean,Leaves,33.11,57.41,36.24,None,None,Healthy
+Wheat,Fruit,15.62,31.13,65.8,None,None,Healthy
+Soybean,Leaves,27.51,57.13,56.56,None,None,Healthy
+Mustard,Leaves,19.53,76.58,54.76,Mold,Curling,Powdery Mildew
+Rice,Leaves,24.96,91.78,31.43,Yellowing,Necrosis,Leaf Spot
+Cotton,Leaves,28.61,61.82,56.11,None,None,Healthy
+Barley,Leaves,22.13,79.67,61.21,None,None,Healthy
+Maize,Leaves,21.97,72.32,47.2,None,None,Healthy
+Groundnut,Leaves,25.86,68.99,63.59,None,None,Healthy
+Wheat,Stem,30.72,66.49,66.22,None,None,Healthy
+Sugarcane,Leaves,18.75,74.9,68.15,Spots,Rust,Rust
+Soybean,Fruit,20.67,54.21,42.8,None,None,Healthy
+Potato,Leaves,21.5,99.18,65.29,Wilting,Lesions,Blight
+Cotton,Leaves,18.65,77.14,30.83,Spots,Curling,Leaf Spot
+Mustard,Fruit,14.73,84.95,65.97,Spots,Rust,Rust
+Sugarcane,Fruit,40.48,59.94,26.73,Stunting,Rust,Mosaic Virus
+Sugarcane,Leaves,15.99,90.85,63.04,Stunting,Rust,Rust
+Maize,Stem,30.11,78.42,94.73,Stunting,Lesions,Blight
+Barley,Leaves,20.02,70.68,60.12,Yellowing,Decay,Rust
+Wheat,Leaves,18.66,83.86,36.83,Mold,Curling,Powdery Mildew
+Soybean,Leaves,19.83,83.39,42.58,Mold,Curling,Powdery Mildew
+Maize,Root,22.57,81.16,79.91,Wilting,Decay,Root Rot
+Potato,Fruit,15.22,69.0,59.21,Yellowing,Decay,Leaf Spot
+Barley,Leaves,24.37,55.56,37.93,Stunting,Curling,Powdery Mildew
+Sugarcane,Leaves,30.04,77.46,83.72,Wilting,Decay,Blight
+Cotton,Leaves,27.36,72.96,43.97,Spots,Curling,Leaf Spot
+Sugarcane,Leaves,22.1,76.1,51.36,Stunting,Decay,Mosaic Virus
+Mustard,Leaves,19.18,52.67,37.25,Mold,Curling,Powdery Mildew
+Rice,Leaves,23.15,63.57,44.87,Spots,Curling,Powdery Mildew
+Rice,Leaves,22.26,100.0,72.69,Spots,Necrosis,Rust
+Soybean,Root,16.36,71.54,70.02,Wilting,Decay,Root Rot
+Soybean,Leaves,32.76,76.76,82.16,Yellowing,Curling,Blight
+Cotton,Leaves,30.12,63.54,48.54,None,None,Healthy
+Maize,Fruit,29.73,72.84,27.83,Stunting,Curling,Mosaic Virus
+Rice,Stem,28.31,46.69,56.42,None,None,Healthy
+Soybean,Leaves,26.22,57.92,34.32,None,None,Healthy
+Maize,Fruit,20.61,56.88,83.11,Spots,Necrosis,Leaf Spot
+Barley,Leaves,32.53,47.57,50.25,None,None,Healthy
+Potato,Leaves,18.68,68.12,24.65,Mold,Curling,Powdery Mildew
+Potato,Leaves,26.46,99.34,93.12,Wilting,Lesions,Blight
+Groundnut,Leaves,25.24,45.53,41.85,None,None,Healthy
+Rice,Leaves,25.6,53.6,53.38,None,None,Healthy
+Rice,Fruit,16.7,57.72,48.66,None,None,Healthy
+Potato,Fruit,27.69,65.09,47.85,Wilting,Curling,Mosaic Virus
+Barley,Leaves,29.27,61.28,68.68,None,None,Healthy
+Potato,Root,29.78,100.0,100.0,Stunting,Decay,Root Rot
+Barley,Leaves,23.8,43.2,55.62,None,None,Healthy
+Mustard,Leaves,21.84,73.39,51.87,Spots,Rust,Leaf Spot
+Maize,Fruit,30.15,72.52,61.27,Stunting,Decay,Mosaic Virus
+Wheat,Leaves,22.01,73.31,33.83,Wilting,Curling,Powdery Mildew
+Rice,Leaves,18.96,50.65,54.77,None,None,Healthy
+Mustard,Stem,14.78,34.31,55.47,None,None,Healthy
+Rice,Stem,18.52,76.31,39.1,None,None,Healthy
+Sugarcane,Leaves,34.0,54.41,28.85,None,None,Healthy
+Rice,Leaves,22.82,63.31,26.3,Mold,Curling,Powdery Mildew
+Soybean,Leaves,21.54,79.82,64.96,Spots,Necrosis,Rust
+Mustard,Root,27.95,69.49,72.1,Wilting,Necrosis,Root Rot
+Rice,Fruit,20.48,90.86,16.21,Mold,Lesions,Powdery Mildew
+Maize,Leaves,27.58,64.25,29.4,None,None,Healthy
+Groundnut,Leaves,21.48,82.54,76.7,Spots,Rust,Rust
+Potato,Leaves,19.22,89.68,66.25,Spots,Necrosis,Leaf Spot
+Groundnut,Leaves,27.89,69.14,46.46,Spots,Curling,Powdery Mildew
+Sugarcane,Leaves,25.54,58.81,46.73,None,None,Healthy
+Wheat,Root,14.16,90.45,84.56,Wilting,Decay,Root Rot
+Maize,Leaves,16.85,58.19,39.34,None,None,Healthy
+Cotton,Leaves,25.9,45.94,57.89,Mold,Lesions,Powdery Mildew
+Barley,Leaves,22.77,80.16,47.95,Spots,Decay,Leaf Spot
+Groundnut,Leaves,21.7,73.62,65.78,Spots,Necrosis,Leaf Spot
+Cotton,Fruit,19.82,58.19,21.94,None,None,Healthy
+Cotton,Leaves,26.93,74.58,49.3,Spots,Necrosis,Leaf Spot
+Groundnut,Fruit,20.18,100.0,72.97,Stunting,Lesions,Blight
+Groundnut,Leaves,23.35,49.86,32.63,None,None,Healthy
+Cotton,Root,18.3,87.61,72.56,Spots,Decay,Root Rot
+Soybean,Leaves,19.12,59.11,42.0,Mold,Rust,Powdery Mildew
+Barley,Fruit,26.83,78.73,14.98,Mold,Decay,Powdery Mildew
+Maize,Leaves,27.05,77.39,95.23,Yellowing,Lesions,Blight
+Sugarcane,Fruit,15.12,41.4,44.51,None,None,Healthy
+Wheat,Leaves,30.53,50.39,19.09,Yellowing,Rust,Powdery Mildew
+Barley,Leaves,16.19,77.7,26.9,Mold,Curling,Powdery Mildew
+Sugarcane,Leaves,25.03,47.9,29.61,None,None,Healthy
+Potato,Leaves,31.5,66.3,35.18,None,None,Healthy
+Barley,Leaves,25.2,71.81,17.8,Stunting,Lesions,Powdery Mildew
+Sugarcane,Fruit,27.23,70.62,86.59,Yellowing,Lesions,Blight
+Potato,Leaves,15.17,75.78,45.84,Wilting,Rust,Rust
+Potato,Leaves,28.95,77.6,70.23,Stunting,Lesions,Blight
+Barley,Fruit,28.67,93.72,69.15,Wilting,Curling,Blight
+Mustard,Fruit,24.14,47.57,61.28,None,None,Healthy
+Barley,Leaves,25.76,41.28,47.67,None,None,Healthy
+Maize,Leaves,18.66,60.46,22.86,Mold,Curling,Powdery Mildew
+Mustard,Leaves,23.05,59.03,43.61,None,None,Healthy
+Cotton,Leaves,17.87,61.26,49.86,Mold,Curling,Powdery Mildew
+Sugarcane,Leaves,28.49,35.84,40.48,None,None,Healthy
+Soybean,Leaves,15.97,93.39,80.15,Spots,Lesions,Rust
+Wheat,Leaves,21.09,53.99,31.5,None,None,Healthy
+Cotton,Root,25.3,93.37,73.05,Wilting,Decay,Root Rot
+Barley,Leaves,23.23,87.62,79.35,Spots,Rust,Rust
+Soybean,Leaves,32.89,60.47,37.57,None,None,Healthy
+Soybean,Leaves,28.59,75.8,48.85,None,None,Healthy
+Barley,Leaves,22.51,88.96,73.85,Yellowing,Decay,Blight
+Maize,Leaves,21.12,100.0,88.5,Yellowing,Lesions,Blight
+Soybean,Leaves,33.11,46.12,60.77,None,None,Healthy
+Barley,Leaves,19.59,92.68,49.92,Stunting,Decay,Rust
+Groundnut,Leaves,21.39,54.45,61.92,None,None,Healthy
+Cotton,Leaves,26.75,70.47,49.17,Mold,Lesions,Powdery Mildew
+Maize,Leaves,26.63,54.24,34.96,None,None,Healthy
+Maize,Leaves,29.22,56.83,29.26,None,None,Healthy
+Potato,Root,11.32,94.38,95.21,Mold,Decay,Root Rot
+Potato,Fruit,36.95,55.25,44.91,Yellowing,Curling,Mosaic Virus
+Sugarcane,Leaves,22.34,86.02,31.56,Mold,Decay,Powdery Mildew
+Mustard,Fruit,36.11,72.21,52.46,Yellowing,Curling,Mosaic Virus
+Rice,Leaves,15.45,40.3,32.3,None,None,Healthy
+Wheat,Leaves,27.79,55.63,47.49,Mold,Curling,Powdery Mildew
+Rice,Leaves,28.03,32.23,40.84,None,None,Healthy
+Cotton,Fruit,24.7,97.99,57.02,Spots,Curling,Leaf Spot
+Soybean,Leaves,22.98,63.93,53.84,None,None,Healthy
+Rice,Stem,20.7,70.92,53.12,Wilting,Decay,Rust
+Maize,Leaves,23.33,74.51,62.23,Yellowing,Necrosis,Leaf Spot
+Potato,Leaves,23.84,35.34,54.01,None,None,Healthy
+Groundnut,Leaves,25.95,100.0,80.42,Yellowing,Decay,Blight
+Barley,Leaves,27.14,93.29,82.85,Yellowing,Lesions,Blight
+Maize,Leaves,20.92,81.67,46.08,Spots,Necrosis,Leaf Spot
+Wheat,Fruit,16.14,87.13,72.22,Wilting,Rust,Rust
+Maize,Root,13.06,78.55,83.41,Wilting,Decay,Root Rot
+Barley,Leaves,23.6,80.44,86.48,Wilting,Lesions,Blight
+Groundnut,Leaves,17.4,78.71,39.57,Mold,Curling,Powdery Mildew
+Rice,Leaves,21.29,84.68,76.91,Yellowing,Lesions,Blight
+Mustard,Fruit,27.9,42.69,32.88,Wilting,Curling,Mosaic Virus
+Soybean,Leaves,23.22,54.92,15.17,Spots,Curling,Powdery Mildew
+Groundnut,Leaves,16.81,100.0,40.61,Yellowing,Necrosis,Leaf Spot
+Groundnut,Stem,22.02,42.31,50.9,None,None,Healthy
+Sugarcane,Leaves,31.87,43.55,57.01,None,None,Healthy
+Rice,Leaves,11.26,80.25,73.81,Spots,Decay,Rust
+Sugarcane,Leaves,24.07,64.38,34.8,None,None,Healthy
+Groundnut,Root,24.35,73.32,67.48,Wilting,Decay,Root Rot
+Soybean,Leaves,26.74,46.2,40.86,None,None,Healthy
+Groundnut,Leaves,17.71,96.41,50.73,Spots,Rust,Rust
+Sugarcane,Leaves,17.97,56.4,52.74,None,None,Healthy
+Soybean,Leaves,19.2,32.19,27.21,None,None,Healthy
+Maize,Fruit,32.49,43.86,43.11,None,None,Healthy
+Wheat,Leaves,26.36,73.93,44.22,None,None,Healthy
+Groundnut,Fruit,30.72,63.09,54.03,None,None,Healthy
+Cotton,Leaves,24.65,65.56,56.01,Mold,Curling,Powdery Mildew
+Rice,Leaves,19.52,75.19,61.16,Stunting,Lesions,Rust
+Barley,Stem,25.14,38.39,43.63,None,None,Healthy
+Soybean,Fruit,27.53,56.58,37.99,Mold,Necrosis,Mosaic Virus
+Rice,Leaves,17.55,69.54,30.15,Mold,Curling,Powdery Mildew
+Sugarcane,Root,20.64,88.44,98.32,Stunting,Decay,Root Rot
+Groundnut,Leaves,20.29,93.17,61.06,Yellowing,Lesions,Leaf Spot
+Mustard,Leaves,17.06,80.64,67.34,Spots,Rust,Rust
+Maize,Leaves,20.66,72.68,42.44,None,None,Healthy
+Groundnut,Leaves,19.5,81.65,32.89,Wilting,Rust,Powdery Mildew
+Sugarcane,Leaves,30.98,42.74,63.57,Mold,Decay,Mosaic Virus
+Wheat,Root,14.61,79.44,68.7,Wilting,Decay,Root Rot
+Rice,Leaves,18.81,83.8,46.43,Spots,Rust,Rust
+Groundnut,Leaves,25.24,95.84,33.24,Spots,Necrosis,Leaf Spot
+Barley,Leaves,22.43,74.68,17.82,Stunting,Lesions,Powdery Mildew
+Wheat,Leaves,21.11,71.71,45.12,Mold,Curling,Powdery Mildew
+Barley,Stem,20.97,52.03,36.85,None,None,Healthy
+Soybean,Fruit,34.28,59.93,33.27,Stunting,Curling,Mosaic Virus
+Groundnut,Leaves,28.77,74.18,56.56,None,None,Healthy
+Cotton,Leaves,24.83,73.25,56.61,Yellowing,Necrosis,Blight
+Mustard,Fruit,23.24,49.7,49.41,Stunting,Rust,Mosaic Virus
+Mustard,Fruit,24.63,85.49,71.29,Yellowing,Lesions,Blight
+Potato,Leaves,24.17,61.75,42.57,None,None,Healthy
+Rice,Leaves,19.77,58.29,50.97,None,None,Healthy
+Wheat,Leaves,25.39,90.38,57.18,Spots,Necrosis,Leaf Spot
+Soybean,Leaves,17.78,56.37,24.63,None,None,Healthy
+Barley,Root,21.71,91.48,84.63,Wilting,Decay,Root Rot
+Maize,Root,21.2,82.93,81.02,Wilting,Decay,Root Rot
+Mustard,Leaves,29.25,50.96,41.21,None,None,Healthy
+Wheat,Stem,27.59,94.56,81.22,Yellowing,Lesions,Blight
+Groundnut,Leaves,29.85,54.25,48.3,None,None,Healthy
+Groundnut,Leaves,24.73,35.64,31.89,None,None,Healthy
+Mustard,Leaves,28.92,69.07,37.65,None,None,Healthy
+Soybean,Leaves,19.63,74.99,64.8,Spots,Rust,Rust
+Sugarcane,Leaves,24.81,64.39,60.66,None,None,Healthy
+Barley,Leaves,30.54,48.56,55.48,None,None,Healthy
+Barley,Fruit,27.53,83.74,46.45,Mold,Curling,Powdery Mildew
+Rice,Leaves,15.48,53.06,50.23,None,None,Healthy
+Soybean,Fruit,27.36,72.03,25.55,None,None,Healthy
+Wheat,Fruit,28.38,86.42,58.3,Yellowing,Lesions,Blight
+Sugarcane,Leaves,17.85,94.33,64.95,Spots,Rust,Rust
+Rice,Stem,24.68,97.91,67.57,Spots,Necrosis,Leaf Spot
+Maize,Stem,21.41,87.36,63.82,Spots,Decay,Leaf Spot
+Wheat,Leaves,19.47,69.91,59.61,Yellowing,Lesions,Leaf Spot
+Maize,Leaves,30.74,86.73,91.81,Yellowing,Lesions,Blight
+Wheat,Fruit,20.22,63.7,34.83,None,None,Healthy
+Rice,Fruit,28.26,51.58,18.69,None,None,Healthy
+Rice,Leaves,16.71,58.48,40.83,None,None,Healthy
+Cotton,Leaves,27.51,55.84,48.14,None,None,Healthy
+Soybean,Leaves,24.49,65.16,25.06,None,None,Healthy
+Cotton,Fruit,24.46,53.76,57.09,None,None,Healthy
+Groundnut,Leaves,13.85,89.35,75.29,Spots,Rust,Rust
+Potato,Leaves,18.59,77.68,90.76,Yellowing,Lesions,Blight
+Sugarcane,Leaves,20.97,78.4,21.54,Stunting,Curling,Powdery Mildew
+Barley,Leaves,30.24,59.76,39.23,None,None,Healthy
+Mustard,Fruit,22.74,35.3,52.45,Stunting,Rust,Mosaic Virus
+Rice,Root,16.52,87.86,97.02,Wilting,Lesions,Root Rot
+Rice,Leaves,26.11,96.4,59.26,Yellowing,Lesions,Blight
+Wheat,Fruit,26.36,61.19,20.76,None,None,Healthy
+Soybean,Stem,19.73,84.9,45.26,Spots,Rust,Rust
+Mustard,Leaves,23.8,86.79,70.01,Mold,Rust,Rust
+Soybean,Fruit,38.35,52.46,39.43,Wilting,Curling,Mosaic Virus
+Groundnut,Leaves,22.49,46.66,50.57,None,None,Healthy
+Wheat,Leaves,24.87,53.46,19.55,Yellowing,Curling,Powdery Mildew
+Cotton,Fruit,18.9,71.29,66.47,None,None,Healthy
+Sugarcane,Leaves,21.82,87.66,84.74,Yellowing,Lesions,Blight
+Soybean,Leaves,30.25,60.14,27.2,Mold,Curling,Powdery Mildew
+Maize,Leaves,22.72,48.69,39.39,Mold,Rust,Powdery Mildew
+Sugarcane,Leaves,15.75,92.34,75.61,Wilting,Lesions,Rust
+Soybean,Leaves,27.83,68.12,64.27,None,None,Healthy
+Cotton,Leaves,26.12,64.34,51.13,Spots,Necrosis,Leaf Spot
+Wheat,Leaves,27.07,69.4,67.3,None,None,Healthy
+Sugarcane,Stem,29.39,48.37,55.09,None,None,Healthy
+Sugarcane,Leaves,20.86,73.2,23.07,None,None,Healthy
+Soybean,Leaves,31.01,39.94,62.91,None,None,Healthy
+Soybean,Leaves,23.77,47.92,18.21,Yellowing,Curling,Powdery Mildew
+Barley,Fruit,30.97,70.86,56.47,None,None,Healthy
+Wheat,Leaves,21.83,89.95,49.5,Wilting,Rust,Rust
+Sugarcane,Leaves,20.74,60.44,36.26,None,None,Healthy
+Rice,Leaves,18.65,76.83,42.71,Wilting,Rust,Rust
+Sugarcane,Leaves,17.69,58.97,59.16,None,None,Healthy
+Barley,Fruit,23.62,46.56,34.89,Stunting,Decay,Mosaic Virus
+Mustard,Stem,36.14,57.23,55.0,None,None,Healthy
+Potato,Leaves,23.87,76.06,85.09,Spots,Rust,Rust
+Rice,Leaves,31.07,51.17,34.73,None,None,Healthy
+Cotton,Fruit,34.16,48.12,37.76,None,None,Healthy
+Rice,Root,19.23,90.59,95.74,Wilting,Curling,Root Rot
+Cotton,Leaves,30.6,77.77,86.61,Yellowing,Lesions,Blight
+Sugarcane,Leaves,28.8,77.09,37.52,None,None,Healthy
+Rice,Stem,23.87,93.53,61.58,Yellowing,Lesions,Rust
+Mustard,Leaves,29.3,65.61,64.13,None,None,Healthy
+Soybean,Leaves,20.03,49.35,61.54,None,None,Healthy
+Cotton,Fruit,36.3,58.39,28.68,Spots,Curling,Mosaic Virus
+Barley,Leaves,29.12,63.65,49.55,None,None,Healthy
+Soybean,Leaves,22.49,77.57,71.11,Spots,Necrosis,Leaf Spot
+Maize,Leaves,28.78,100.0,40.58,Spots,Necrosis,Leaf Spot
+Groundnut,Leaves,37.95,60.45,28.88,Stunting,Curling,Mosaic Virus
+Wheat,Leaves,11.89,71.28,78.27,Spots,Rust,Rust
+Cotton,Leaves,23.22,99.28,69.46,Spots,Necrosis,Leaf Spot
+Barley,Stem,22.81,71.11,61.33,None,None,Healthy
+Rice,Leaves,29.64,35.55,55.68,None,None,Healthy
+Groundnut,Stem,36.88,65.21,41.1,None,None,Healthy
+Wheat,Stem,23.34,83.92,64.96,Spots,Lesions,Leaf Spot
+Sugarcane,Leaves,33.58,47.35,40.92,None,None,Healthy
+Barley,Leaves,30.77,43.58,54.1,None,None,Healthy
+Mustard,Leaves,18.6,60.11,32.41,None,None,Healthy
+Rice,Fruit,31.57,49.72,39.12,Spots,Curling,Mosaic Virus
+Soybean,Leaves,20.21,99.55,56.74,Wilting,Rust,Rust
+Barley,Leaves,24.52,74.71,62.83,Yellowing,Lesions,Blight
+Groundnut,Stem,26.89,49.05,47.29,None,None,Healthy
+Mustard,Leaves,24.09,60.63,49.47,None,None,Healthy
+Rice,Leaves,17.92,52.21,48.27,Spots,Curling,Powdery Mildew
+Mustard,Leaves,30.99,47.73,44.26,None,None,Healthy
+Sugarcane,Leaves,25.83,60.8,58.85,Yellowing,Necrosis,Leaf Spot
+Wheat,Leaves,23.09,65.11,62.04,Stunting,Necrosis,Leaf Spot
+Sugarcane,Root,14.81,100.0,92.18,Wilting,Decay,Root Rot
+Barley,Leaves,26.76,63.88,36.6,None,None,Healthy
+Maize,Stem,34.36,54.06,40.28,None,None,Healthy
+Wheat,Leaves,21.53,39.73,53.51,None,None,Healthy
+Wheat,Stem,23.53,69.59,32.15,None,None,Healthy
+Wheat,Leaves,11.71,53.83,30.5,None,None,Healthy
+Rice,Leaves,21.5,58.73,23.47,None,None,Healthy
+Mustard,Fruit,22.76,90.39,48.06,Spots,Necrosis,Rust
+Barley,Fruit,30.74,54.34,30.99,None,None,Healthy
+Wheat,Leaves,26.8,41.74,10.94,Mold,Necrosis,Powdery Mildew
+Maize,Leaves,16.87,82.31,49.93,Spots,Rust,Rust
+Groundnut,Fruit,19.71,58.56,35.57,None,None,Healthy
+Barley,Fruit,19.31,71.38,47.84,Spots,Necrosis,Leaf Spot
+Sugarcane,Leaves,17.79,83.68,65.09,Wilting,Rust,Rust
+Potato,Leaves,29.86,36.23,56.75,None,None,Healthy
+Barley,Stem,14.98,69.79,42.01,None,None,Healthy
+Potato,Leaves,28.03,40.49,23.47,None,None,Healthy
+Maize,Fruit,18.85,90.49,65.27,Mold,Decay,Leaf Spot
+Rice,Leaves,18.42,77.24,66.0,Spots,Rust,Rust
+Maize,Leaves,20.34,51.41,31.03,Spots,Curling,Powdery Mildew
+Potato,Leaves,22.84,59.27,21.91,Mold,Curling,Powdery Mildew
+Soybean,Fruit,24.66,74.93,27.81,Stunting,Curling,Mosaic Virus
+Mustard,Fruit,27.43,70.4,51.14,Yellowing,Decay,Mosaic Virus
+Barley,Leaves,26.86,48.06,33.55,Wilting,Curling,Powdery Mildew
+Soybean,Leaves,30.41,100.0,68.85,Mold,Lesions,Blight
+Cotton,Leaves,25.85,65.3,67.36,None,None,Healthy
+Cotton,Fruit,34.25,74.96,26.97,None,None,Healthy
+Barley,Stem,20.47,58.07,17.25,None,None,Healthy
+Barley,Leaves,28.16,97.58,75.49,Yellowing,Decay,Blight
+Rice,Leaves,21.48,80.57,62.19,Yellowing,Lesions,Blight
+Rice,Leaves,19.72,68.3,40.48,None,None,Healthy
+Barley,Fruit,37.7,69.26,58.19,Stunting,Curling,Mosaic Virus
+Groundnut,Leaves,27.25,56.18,30.49,None,None,Healthy
+Mustard,Leaves,21.98,95.06,81.95,Yellowing,Lesions,Blight
+Soybean,Fruit,23.79,75.37,32.97,Stunting,Curling,Mosaic Virus
+Cotton,Root,18.15,90.1,100.0,Yellowing,Necrosis,Root Rot
+Sugarcane,Leaves,25.58,45.63,49.19,None,None,Healthy
+Soybean,Leaves,32.42,68.04,27.02,None,None,Healthy
+Cotton,Stem,16.08,41.15,43.68,None,None,Healthy
+Potato,Leaves,18.36,87.33,56.78,Spots,Rust,Rust
+Sugarcane,Fruit,27.86,64.65,42.42,Stunting,Curling,Mosaic Virus
+Groundnut,Leaves,10.77,100.0,52.59,Spots,Necrosis,Leaf Spot
+Wheat,Leaves,23.67,93.05,50.73,Wilting,Necrosis,Leaf Spot
+Sugarcane,Leaves,32.09,65.68,56.8,None,None,Healthy
+Groundnut,Fruit,24.01,82.29,75.28,Yellowing,Lesions,Blight
+Sugarcane,Fruit,31.19,53.37,57.1,None,None,Healthy
+Potato,Leaves,15.58,55.45,38.7,None,None,Healthy
+Maize,Fruit,32.24,48.48,65.68,Wilting,Curling,Mosaic Virus
+Maize,Leaves,23.39,82.78,45.42,Mold,Curling,Powdery Mildew
+Wheat,Leaves,20.54,56.08,49.08,None,None,Healthy
+Rice,Stem,27.45,48.69,28.15,None,None,Healthy
+Barley,Root,21.26,96.34,70.62,Wilting,Decay,Root Rot
+Barley,Leaves,22.34,56.27,49.66,Mold,Curling,Powdery Mildew
+Mustard,Leaves,29.29,69.15,38.51,Spots,Curling,Powdery Mildew
+Groundnut,Fruit,26.46,46.64,64.56,Stunting,Necrosis,Mosaic Virus
+Maize,Leaves,24.18,70.45,47.57,None,None,Healthy
+Rice,Stem,33.89,45.49,41.29,None,None,Healthy
+Maize,Stem,32.44,87.63,92.41,Stunting,Lesions,Blight
+Potato,Leaves,20.8,65.34,34.93,Mold,Curling,Powdery Mildew
+Sugarcane,Fruit,23.18,79.28,59.17,Wilting,Curling,Blight
+Potato,Fruit,34.6,41.54,52.41,Stunting,Rust,Mosaic Virus
+Barley,Leaves,32.17,68.31,59.45,None,None,Healthy
+Wheat,Leaves,32.06,53.92,56.21,None,None,Healthy
+Groundnut,Root,28.35,97.47,81.34,Yellowing,Decay,Root Rot
+Rice,Leaves,29.54,55.35,43.42,None,None,Healthy
+Soybean,Stem,23.9,57.11,43.97,Mold,Decay,Powdery Mildew
+Soybean,Root,11.35,84.03,95.93,Wilting,Decay,Root Rot
+Sugarcane,Leaves,30.82,67.16,30.66,None,None,Healthy
+Groundnut,Leaves,23.69,90.97,98.95,Yellowing,Necrosis,Blight
+Rice,Leaves,25.36,45.57,70.25,None,None,Healthy
+Mustard,Leaves,26.94,34.95,57.04,None,None,Healthy
+Rice,Leaves,37.46,36.22,44.57,Stunting,Necrosis,Mosaic Virus
+Wheat,Leaves,28.04,55.54,40.12,None,None,Healthy
+Mustard,Leaves,22.99,78.97,54.16,Spots,Necrosis,Leaf Spot
+Barley,Leaves,21.93,84.46,40.67,Mold,Necrosis,Powdery Mildew
+Mustard,Leaves,18.0,93.73,43.72,Spots,Decay,Rust
+Maize,Stem,14.67,100.0,50.49,Spots,Rust,Rust
+Potato,Leaves,16.42,46.65,35.41,Mold,Curling,Powdery Mildew
+Groundnut,Fruit,27.08,55.33,31.7,Yellowing,Lesions,Mosaic Virus
+Rice,Leaves,28.37,71.73,74.02,Wilting,Decay,Leaf Spot
+Wheat,Stem,24.18,94.82,71.06,Yellowing,Necrosis,Blight
+Mustard,Leaves,19.44,72.16,46.6,None,None,Healthy
+Soybean,Leaves,28.68,59.04,56.89,None,None,Healthy
+Mustard,Leaves,19.2,68.23,27.99,Spots,Curling,Powdery Mildew
+Sugarcane,Leaves,26.2,73.22,31.82,Mold,Rust,Powdery Mildew
+Barley,Leaves,33.31,73.03,89.45,Yellowing,Lesions,Blight
+Maize,Leaves,28.27,63.11,42.9,None,None,Healthy
+Wheat,Leaves,18.75,45.6,43.01,None,None,Healthy
+Barley,Leaves,19.1,97.2,70.93,Mold,Rust,Rust
+Groundnut,Fruit,29.96,86.79,78.92,Yellowing,Lesions,Blight
+Sugarcane,Leaves,30.6,62.5,58.14,None,None,Healthy
+Groundnut,Leaves,29.1,38.85,46.63,None,None,Healthy
+Soybean,Leaves,26.08,42.95,28.53,None,None,Healthy
+Rice,Fruit,32.59,32.76,50.56,Stunting,Curling,Mosaic Virus
+Groundnut,Leaves,14.09,91.04,75.93,Spots,Rust,Rust
+Mustard,Leaves,26.93,76.34,43.49,Spots,Necrosis,Powdery Mildew
+Sugarcane,Fruit,39.27,43.32,64.37,Wilting,Curling,Mosaic Virus
+Sugarcane,Leaves,18.89,45.51,35.59,None,None,Healthy
+Groundnut,Leaves,24.04,59.91,54.77,None,None,Healthy
+Barley,Leaves,16.48,64.24,71.36,Spots,Necrosis,Leaf Spot
+Maize,Fruit,26.29,39.82,18.43,Stunting,Rust,Mosaic Virus
+Sugarcane,Leaves,29.66,63.0,30.56,None,None,Healthy
+Maize,Leaves,29.04,69.22,26.27,None,None,Healthy
+Maize,Fruit,29.8,67.33,21.32,Mold,Necrosis,Powdery Mildew
+Sugarcane,Root,10.31,82.59,79.86,Wilting,Decay,Root Rot
+Sugarcane,Leaves,16.53,38.57,24.0,None,None,Healthy
+Maize,Stem,21.95,37.47,25.0,None,None,Healthy
+Soybean,Leaves,15.59,67.54,18.78,Mold,Decay,Powdery Mildew
+Sugarcane,Leaves,19.18,75.72,26.36,Stunting,Decay,Powdery Mildew
+Potato,Fruit,25.25,53.78,61.48,Stunting,Lesions,Mosaic Virus
+Groundnut,Leaves,20.36,87.81,71.05,Spots,Rust,Rust
+Groundnut,Leaves,23.66,97.45,59.57,Spots,Necrosis,Leaf Spot
+Groundnut,Stem,31.97,72.92,83.69,Mold,Lesions,Blight
+Cotton,Leaves,33.98,53.2,34.04,None,None,Healthy
+Barley,Leaves,22.92,92.51,78.24,Spots,Necrosis,Leaf Spot
+Maize,Leaves,23.57,44.33,39.99,None,None,Healthy
+Sugarcane,Leaves,21.5,54.76,53.97,Mold,Curling,Powdery Mildew
+Wheat,Stem,22.71,61.7,37.95,None,None,Healthy
+Maize,Leaves,27.06,59.88,42.95,Spots,Necrosis,Leaf Spot
+Mustard,Leaves,26.58,75.68,43.74,Mold,Necrosis,Powdery Mildew
+Soybean,Leaves,18.02,79.04,68.92,Spots,Decay,Rust
+Wheat,Leaves,28.46,34.57,57.29,None,None,Healthy
+Sugarcane,Leaves,28.61,83.78,38.14,Spots,Decay,Leaf Spot
+Soybean,Leaves,27.1,74.72,30.9,Mold,Curling,Powdery Mildew
+Barley,Leaves,28.65,93.5,61.12,Wilting,Lesions,Leaf Spot
+Rice,Fruit,19.85,45.59,59.27,None,None,Healthy
+Rice,Leaves,30.98,84.58,62.53,Yellowing,Curling,Blight
+Cotton,Leaves,19.51,54.75,48.77,None,None,Healthy
+Soybean,Leaves,28.5,43.19,43.37,None,None,Healthy
+Cotton,Leaves,34.61,100.0,58.58,Yellowing,Necrosis,Blight
+Sugarcane,Leaves,18.32,52.53,52.34,Wilting,Curling,Powdery Mildew
+Cotton,Root,27.51,75.79,67.57,Wilting,Decay,Root Rot
+Wheat,Stem,10.16,58.37,69.18,None,None,Healthy
+Sugarcane,Leaves,23.05,98.36,47.47,Spots,Necrosis,Leaf Spot
+Sugarcane,Leaves,22.34,51.7,37.91,None,None,Healthy
+Barley,Leaves,10.54,77.38,55.07,Wilting,Lesions,Rust
+Maize,Leaves,30.46,64.27,39.29,None,None,Healthy
+Sugarcane,Leaves,19.65,72.77,61.57,Spots,Decay,Leaf Spot
+Rice,Leaves,22.4,93.83,51.42,Spots,Rust,Rust
+Sugarcane,Fruit,26.77,81.4,18.07,Stunting,Curling,Powdery Mildew
+Groundnut,Fruit,33.99,59.2,50.83,Stunting,Curling,Mosaic Virus
+Groundnut,Leaves,18.31,76.71,41.37,Spots,Curling,Powdery Mildew
+Mustard,Stem,34.78,44.35,28.45,None,None,Healthy
+Mustard,Leaves,20.22,88.92,56.35,Mold,Lesions,Blight
+Maize,Root,20.77,77.15,99.12,Stunting,Decay,Root Rot
+Potato,Stem,19.1,35.47,52.12,None,None,Healthy
+Barley,Leaves,34.15,94.81,76.86,Yellowing,Lesions,Blight
+Maize,Root,23.31,90.37,85.42,Mold,Decay,Root Rot
+Potato,Leaves,26.49,70.64,52.15,None,None,Healthy
+Sugarcane,Leaves,21.39,57.71,74.12,None,None,Healthy
+Cotton,Leaves,25.46,96.1,71.91,Yellowing,Lesions,Blight
+Potato,Leaves,17.32,78.11,67.58,Wilting,Necrosis,Leaf Spot
+Sugarcane,Stem,29.33,41.36,61.13,Stunting,Curling,Mosaic Virus
+Sugarcane,Fruit,29.71,65.44,62.55,Spots,Curling,Mosaic Virus
+Mustard,Stem,16.7,66.29,29.44,Mold,Curling,Powdery Mildew
+Rice,Root,24.44,90.73,94.88,Stunting,Lesions,Root Rot
+Cotton,Leaves,14.64,40.99,28.31,None,None,Healthy
+Barley,Stem,15.83,89.36,64.1,Spots,Necrosis,Leaf Spot
+Wheat,Leaves,23.79,95.1,43.61,Wilting,Necrosis,Leaf Spot
+Soybean,Leaves,31.43,80.87,100.0,Yellowing,Lesions,Blight
+Maize,Leaves,27.69,90.88,44.58,Mold,Necrosis,Rust
+Maize,Leaves,22.52,99.6,72.71,Stunting,Rust,Rust
+Wheat,Fruit,20.84,35.42,66.34,None,None,Healthy
+Wheat,Leaves,33.19,44.65,57.82,None,None,Healthy
+Rice,Leaves,31.28,55.48,54.1,Mold,Decay,Powdery Mildew
+Sugarcane,Leaves,17.48,38.76,62.45,None,None,Healthy
+Mustard,Leaves,21.64,60.65,50.62,Mold,Curling,Powdery Mildew
+Rice,Leaves,37.61,52.64,48.55,None,None,Healthy
+Mustard,Leaves,22.58,58.56,39.24,None,None,Healthy
+Wheat,Fruit,24.08,48.24,45.69,Stunting,Curling,Mosaic Virus
+Cotton,Leaves,25.99,100.0,53.85,Spots,Curling,Leaf Spot
+Rice,Stem,20.02,54.26,19.28,Mold,Curling,Powdery Mildew
+Rice,Leaves,13.59,93.91,71.52,Spots,Rust,Rust
+Maize,Stem,15.46,70.92,33.1,None,None,Healthy
+Barley,Stem,21.04,100.0,75.11,Yellowing,Decay,Blight
+Cotton,Leaves,17.15,38.01,41.18,None,None,Healthy
+Groundnut,Leaves,33.72,95.7,69.76,Stunting,Lesions,Blight
+Sugarcane,Root,15.01,100.0,100.0,Wilting,Rust,Root Rot
+Mustard,Leaves,33.99,75.23,36.15,None,None,Healthy
+Wheat,Leaves,32.91,43.92,40.7,None,None,Healthy
+Barley,Stem,34.52,58.52,48.79,Stunting,Curling,Mosaic Virus
+Mustard,Leaves,28.78,45.82,46.67,None,None,Healthy
+Wheat,Leaves,20.44,93.83,37.02,Spots,Necrosis,Leaf Spot
+Soybean,Leaves,15.74,77.33,51.65,None,None,Healthy
+Soybean,Leaves,27.65,48.48,51.72,None,None,Healthy
+Wheat,Leaves,31.1,100.0,66.07,Yellowing,Lesions,Blight
+Groundnut,Leaves,28.39,71.81,36.32,Mold,Decay,Powdery Mildew
+Potato,Leaves,17.87,68.36,75.77,Spots,Curling,Leaf Spot
+Mustard,Leaves,16.34,60.65,44.42,None,None,Healthy
+Mustard,Stem,32.66,67.43,44.09,None,None,Healthy
+Cotton,Leaves,25.82,56.96,50.13,Stunting,Curling,Mosaic Virus
+Sugarcane,Fruit,24.86,50.62,28.91,Mold,Lesions,Powdery Mildew
+Groundnut,Leaves,19.65,87.41,59.6,Spots,Necrosis,Leaf Spot
+Rice,Fruit,32.2,79.44,75.38,Mold,Lesions,Blight
+Sugarcane,Stem,20.64,82.68,73.7,Yellowing,Decay,Blight
+Barley,Leaves,17.71,85.15,51.05,Yellowing,Necrosis,Leaf Spot
+Rice,Leaves,25.24,82.82,89.71,Yellowing,Lesions,Blight
+Groundnut,Leaves,27.55,44.27,53.68,None,None,Healthy
+Potato,Leaves,24.47,86.93,56.51,Spots,Lesions,Blight
+Maize,Leaves,23.92,69.34,27.04,None,None,Healthy
+Cotton,Leaves,29.07,46.53,47.95,None,None,Healthy
+Rice,Root,13.42,97.03,91.17,Wilting,Decay,Root Rot
+Maize,Leaves,39.04,57.9,38.9,None,None,Healthy
+Groundnut,Fruit,26.0,52.02,43.17,Stunting,Curling,Mosaic Virus
+Potato,Leaves,20.21,86.34,90.92,Yellowing,Lesions,Blight
+Mustard,Leaves,20.49,55.35,31.52,None,None,Healthy
+Wheat,Leaves,31.67,66.57,39.3,None,None,Healthy
+Soybean,Leaves,25.17,76.69,79.71,Spots,Curling,Rust
+Potato,Leaves,32.43,57.54,25.06,None,None,Healthy
+Sugarcane,Fruit,16.55,75.3,35.08,Mold,Curling,Powdery Mildew
+Sugarcane,Leaves,19.61,99.85,41.66,Spots,Necrosis,Leaf Spot
+Wheat,Leaves,27.82,93.39,64.61,Spots,Necrosis,Leaf Spot
+Soybean,Leaves,23.88,89.98,79.49,Yellowing,Lesions,Blight
+Mustard,Root,27.46,92.52,93.84,Spots,Necrosis,Root Rot
+Cotton,Fruit,34.74,55.38,28.5,Spots,Curling,Mosaic Virus
+Barley,Leaves,32.55,63.78,26.88,None,None,Healthy
+Maize,Leaves,24.52,99.35,76.83,Spots,Necrosis,Leaf Spot
+Barley,Stem,33.31,45.76,48.76,None,None,Healthy
+Rice,Leaves,26.02,70.82,45.81,Spots,Necrosis,Leaf Spot
+Potato,Leaves,25.1,80.68,72.12,Spots,Rust,Rust
+Potato,Leaves,19.56,96.25,67.77,Yellowing,Lesions,Blight
+Potato,Fruit,17.98,97.53,62.22,Spots,Necrosis,Leaf Spot
+Groundnut,Leaves,23.74,61.62,30.54,None,None,Healthy
+Maize,Leaves,25.21,79.61,94.13,Yellowing,Rust,Blight
+Sugarcane,Leaves,30.78,40.91,33.5,None,None,Healthy
+Barley,Leaves,27.99,82.72,49.62,Spots,Rust,Leaf Spot
+Groundnut,Root,22.07,91.55,78.42,Wilting,Decay,Root Rot
+Rice,Leaves,18.83,51.84,38.96,None,None,Healthy
+Cotton,Leaves,29.61,65.21,58.85,None,None,Healthy
+Sugarcane,Leaves,20.37,56.79,24.65,Yellowing,Necrosis,Powdery Mildew
+Mustard,Fruit,27.51,40.08,60.31,Stunting,Curling,Mosaic Virus
+Potato,Stem,23.99,68.56,30.56,Mold,Curling,Powdery Mildew
+Cotton,Leaves,32.11,50.33,32.82,None,None,Healthy
+Sugarcane,Leaves,24.67,52.24,30.12,None,None,Healthy
+Cotton,Leaves,29.56,37.31,25.29,None,None,Healthy
+Barley,Leaves,35.64,51.03,56.78,None,None,Healthy
+Rice,Leaves,23.68,100.0,87.72,Yellowing,Rust,Blight
+Mustard,Leaves,13.19,77.69,83.35,Spots,Rust,Rust
+Rice,Root,21.38,82.47,87.75,Wilting,Decay,Root Rot
+Groundnut,Leaves,36.91,66.78,35.76,None,None,Healthy
+Sugarcane,Leaves,24.13,43.88,60.93,None,None,Healthy
+Groundnut,Fruit,33.64,34.32,59.06,Mold,Curling,Mosaic Virus
+Wheat,Leaves,20.25,54.15,60.96,None,None,Healthy
+Sugarcane,Leaves,22.33,65.38,46.13,None,None,Healthy
+Rice,Leaves,20.7,73.61,78.82,Spots,Curling,Rust
+Groundnut,Fruit,16.31,48.58,53.68,None,None,Healthy
+Wheat,Stem,29.3,78.25,47.81,Spots,Necrosis,Leaf Spot
+Cotton,Fruit,32.23,34.65,66.24,Stunting,Curling,Mosaic Virus
+Soybean,Leaves,21.35,39.98,16.48,Mold,Curling,Powdery Mildew
+Soybean,Leaves,17.22,82.85,74.86,Spots,Rust,Rust
+Soybean,Stem,31.4,64.89,38.17,None,None,Healthy
+Soybean,Stem,17.44,41.3,18.64,None,None,Healthy
+Barley,Leaves,34.69,40.92,65.9,Stunting,Curling,Mosaic Virus
+Maize,Leaves,31.92,36.52,28.4,None,None,Healthy
+Maize,Leaves,14.75,71.09,72.64,Spots,Necrosis,Leaf Spot
+Wheat,Leaves,19.7,95.39,91.36,Yellowing,Lesions,Blight
+Mustard,Fruit,27.42,84.96,83.58,Yellowing,Lesions,Blight
+Soybean,Leaves,21.55,67.25,29.63,None,None,Healthy
+Sugarcane,Leaves,19.5,86.51,40.07,Mold,Necrosis,Leaf Spot
+Barley,Root,23.0,84.41,97.66,Wilting,Decay,Root Rot
+Soybean,Leaves,14.95,66.02,32.17,None,None,Healthy
+Wheat,Leaves,28.33,50.95,40.97,Mold,Necrosis,Powdery Mildew
+Maize,Leaves,28.73,66.33,50.45,None,None,Healthy
+Sugarcane,Leaves,30.51,84.46,83.09,Yellowing,Rust,Blight
+Potato,Stem,13.32,74.22,57.95,Spots,Rust,Leaf Spot
+Wheat,Leaves,16.62,76.38,41.96,Spots,Necrosis,Leaf Spot
+Potato,Root,22.42,90.07,94.18,Wilting,Lesions,Root Rot
+Mustard,Leaves,19.38,72.83,52.78,None,None,Healthy
+Rice,Leaves,26.84,54.86,36.1,Mold,Curling,Powdery Mildew
+Mustard,Root,23.9,82.33,100.0,Wilting,Curling,Root Rot
+Groundnut,Leaves,14.91,78.03,33.83,Spots,Necrosis,Leaf Spot
+Soybean,Leaves,14.56,51.19,40.72,None,None,Healthy
+Sugarcane,Stem,19.16,42.63,56.45,None,None,Healthy
+Wheat,Leaves,19.02,82.42,38.62,Spots,Curling,Leaf Spot
+Mustard,Fruit,29.6,71.27,32.48,None,None,Healthy
+Wheat,Leaves,30.4,47.52,60.54,None,None,Healthy
+Potato,Leaves,34.31,44.64,39.99,None,None,Healthy
+Soybean,Stem,27.35,53.47,53.38,Mold,Rust,Powdery Mildew
+Wheat,Leaves,19.64,100.0,68.85,Spots,Necrosis,Rust
+Mustard,Leaves,27.12,57.45,41.45,Wilting,Curling,Powdery Mildew
+Sugarcane,Stem,17.18,83.62,72.11,Spots,Rust,Rust
+Maize,Fruit,28.2,66.71,40.98,None,None,Healthy
+Wheat,Leaves,26.87,67.1,47.14,None,None,Healthy
+Groundnut,Leaves,27.49,86.06,84.37,Yellowing,Decay,Blight
+Sugarcane,Leaves,17.83,96.63,73.71,Spots,Rust,Rust
+Sugarcane,Leaves,36.05,65.87,55.87,None,None,Healthy
+Sugarcane,Stem,24.09,87.54,73.78,Yellowing,Necrosis,Blight
+Cotton,Leaves,29.46,66.2,52.82,None,None,Healthy
+Barley,Leaves,19.27,94.69,33.47,Spots,Necrosis,Leaf Spot
+Mustard,Fruit,24.81,45.85,47.92,Mold,Curling,Mosaic Virus
+Wheat,Leaves,19.85,56.62,48.38,None,None,Healthy
+Sugarcane,Leaves,30.93,61.62,29.44,None,None,Healthy
+Soybean,Stem,26.74,43.58,38.72,None,None,Healthy
+Maize,Leaves,32.3,61.45,53.65,None,None,Healthy
+Sugarcane,Fruit,32.55,65.61,45.19,Stunting,Necrosis,Mosaic Virus
+Maize,Leaves,21.23,56.3,25.24,None,None,Healthy
+Sugarcane,Root,26.37,74.67,83.2,Wilting,Decay,Root Rot
+Mustard,Leaves,24.55,60.26,51.28,None,None,Healthy
+Potato,Leaves,18.72,74.94,32.17,None,None,Healthy
+Sugarcane,Stem,19.15,45.64,36.89,None,None,Healthy
+Mustard,Leaves,28.26,84.66,19.33,Mold,Curling,Powdery Mildew
+Mustard,Root,22.37,100.0,93.39,Mold,Lesions,Root Rot
+Wheat,Leaves,19.54,92.66,69.67,Spots,Rust,Rust
+Wheat,Fruit,30.96,39.76,37.84,Stunting,Curling,Mosaic Virus
+Barley,Fruit,30.47,67.54,30.08,None,None,Healthy
+Rice,Fruit,34.06,45.58,40.59,Wilting,Curling,Mosaic Virus
+Potato,Fruit,28.52,80.27,20.62,None,None,Healthy
+Rice,Stem,15.82,44.34,42.43,None,None,Healthy
+Wheat,Leaves,21.78,87.51,70.99,Spots,Rust,Rust
+Soybean,Leaves,27.4,97.15,67.84,Spots,Rust,Leaf Spot
+Wheat,Fruit,18.75,48.6,30.62,None,None,Healthy
+Cotton,Leaves,19.96,60.27,54.91,None,None,Healthy
+Potato,Leaves,26.17,95.64,71.05,Spots,Rust,Rust
+Barley,Leaves,25.89,51.53,52.77,Stunting,Curling,Mosaic Virus
+Mustard,Leaves,32.35,87.99,75.66,Spots,Lesions,Blight
+Cotton,Fruit,30.03,65.15,43.04,None,None,Healthy
+Soybean,Fruit,18.56,100.0,42.75,Spots,Decay,Rust
+Soybean,Stem,25.24,78.62,27.52,Stunting,Decay,Mosaic Virus
+Barley,Leaves,14.24,38.57,30.26,None,None,Healthy
+Wheat,Root,18.53,89.99,93.14,Wilting,Decay,Root Rot
+Cotton,Leaves,32.83,46.79,31.27,None,None,Healthy
+Cotton,Leaves,24.55,82.08,95.7,Yellowing,Lesions,Blight
+Barley,Leaves,20.19,38.54,40.66,None,None,Healthy
+Wheat,Stem,24.45,46.35,43.67,Stunting,Curling,Mosaic Virus
+Wheat,Leaves,21.78,71.3,48.56,Mold,Curling,Powdery Mildew
+Soybean,Leaves,31.22,46.72,27.79,None,None,Healthy
+Groundnut,Leaves,28.47,51.24,31.14,None,None,Healthy
+Groundnut,Leaves,29.61,74.62,19.3,Mold,Curling,Powdery Mildew
+Soybean,Leaves,15.6,76.45,46.89,Spots,Curling,Rust
+Potato,Stem,19.44,44.89,56.44,None,None,Healthy
+Barley,Leaves,24.43,71.23,43.39,None,None,Healthy
+Soybean,Fruit,36.49,36.33,58.4,Stunting,Curling,Mosaic Virus
+Cotton,Stem,24.79,57.35,41.56,None,None,Healthy
+Wheat,Leaves,13.5,73.61,75.12,Stunting,Rust,Rust
+Groundnut,Leaves,35.3,32.82,55.61,None,None,Healthy
+Wheat,Leaves,18.47,69.87,62.14,None,None,Healthy
+Potato,Leaves,25.82,59.95,54.1,Wilting,Decay,Powdery Mildew
+Barley,Leaves,26.11,63.85,51.85,None,None,Healthy
+Mustard,Stem,18.59,68.69,64.67,Stunting,Rust,Rust
+Maize,Leaves,16.92,67.99,56.45,Yellowing,Necrosis,Leaf Spot
+Cotton,Fruit,34.98,71.88,32.16,Stunting,Curling,Mosaic Virus
+Maize,Leaves,22.56,97.11,53.03,Wilting,Decay,Rust
+Potato,Leaves,21.34,88.59,59.1,Yellowing,Decay,Blight
+Cotton,Leaves,28.83,42.66,49.88,None,None,Healthy
+Soybean,Leaves,22.63,93.93,42.49,Spots,Necrosis,Leaf Spot
+Cotton,Fruit,18.47,88.82,51.16,Spots,Rust,Leaf Spot
+Cotton,Leaves,25.69,78.07,67.05,Wilting,Lesions,Leaf Spot
+Wheat,Leaves,18.77,47.93,57.87,None,None,Healthy
+Cotton,Leaves,20.47,48.67,42.91,None,None,Healthy
+Rice,Leaves,18.68,39.06,42.19,None,None,Healthy
+Cotton,Leaves,21.55,91.99,14.1,Mold,Curling,Powdery Mildew
+Potato,Stem,21.22,73.41,85.61,Spots,Decay,Rust
+Rice,Leaves,20.6,90.0,72.88,Yellowing,Lesions,Blight
+Wheat,Leaves,29.85,71.18,41.21,None,None,Healthy
+Sugarcane,Leaves,24.31,60.79,30.86,None,None,Healthy
+Mustard,Root,18.02,87.91,89.54,Wilting,Curling,Root Rot
+Rice,Fruit,31.17,59.28,37.04,Stunting,Curling,Mosaic Virus
+Barley,Leaves,33.06,100.0,82.03,Mold,Curling,Blight
+Cotton,Fruit,32.18,52.38,27.48,Stunting,Curling,Mosaic Virus
+Cotton,Leaves,23.68,76.72,57.22,Spots,Rust,Rust
+Wheat,Leaves,14.81,63.89,30.21,None,None,Healthy
+Barley,Leaves,20.92,37.33,34.97,None,None,Healthy
+Potato,Stem,27.49,75.86,17.68,Mold,Curling,Powdery Mildew
+Barley,Leaves,26.56,57.2,32.94,None,None,Healthy
+Mustard,Leaves,33.28,40.98,58.17,None,None,Healthy
+Maize,Leaves,25.33,62.19,60.83,None,None,Healthy
+Wheat,Leaves,30.88,97.12,66.07,Wilting,Rust,Leaf Spot
+Rice,Fruit,24.09,74.34,53.45,Spots,Lesions,Rust
+Maize,Fruit,28.32,60.97,33.79,None,None,Healthy
+Wheat,Fruit,32.8,69.93,63.74,Wilting,Curling,Mosaic Virus
+Mustard,Leaves,20.55,55.2,48.21,Mold,Rust,Powdery Mildew
+Maize,Leaves,35.97,62.9,46.05,None,None,Healthy
+Barley,Leaves,24.87,61.41,38.42,None,None,Healthy
+Rice,Leaves,21.94,85.93,55.45,Yellowing,Necrosis,Leaf Spot
+Potato,Leaves,23.95,57.84,43.23,None,None,Healthy
+Mustard,Leaves,26.49,53.77,31.71,None,None,Healthy
+Rice,Leaves,25.47,64.73,55.43,Mold,Curling,Powdery Mildew
+Potato,Leaves,19.13,38.13,54.1,None,None,Healthy
+Sugarcane,Leaves,18.01,37.59,55.21,None,None,Healthy
+Barley,Leaves,25.06,31.04,47.73,None,None,Healthy
+Mustard,Leaves,31.23,62.01,38.07,None,None,Healthy
+Wheat,Stem,28.18,35.64,24.16,Mold,Curling,Mosaic Virus
+Mustard,Leaves,31.77,43.43,38.18,None,None,Healthy
+Sugarcane,Fruit,30.05,55.59,32.96,Stunting,Curling,Mosaic Virus
+Cotton,Stem,30.46,57.44,46.88,Stunting,Curling,Mosaic Virus
+Maize,Fruit,35.41,66.47,55.06,Stunting,Curling,Mosaic Virus
+Rice,Fruit,22.85,56.98,31.35,Mold,Curling,Powdery Mildew
+Maize,Leaves,24.25,72.47,54.6,Stunting,Curling,Mosaic Virus
+Mustard,Root,17.07,92.46,77.56,Spots,Lesions,Root Rot
+Sugarcane,Stem,24.96,65.53,42.81,None,None,Healthy
+Rice,Leaves,33.52,39.21,56.72,None,None,Healthy
+Sugarcane,Leaves,16.49,75.92,61.62,None,None,Healthy
+Rice,Leaves,30.11,29.55,22.89,None,None,Healthy
+Barley,Leaves,25.61,83.1,48.81,Mold,Lesions,Blight
+Barley,Fruit,19.12,68.67,50.65,Spots,Necrosis,Leaf Spot
+Rice,Leaves,26.33,73.09,55.07,Yellowing,Necrosis,Leaf Spot
+Sugarcane,Fruit,22.96,79.58,26.37,Mold,Curling,Powdery Mildew
+Groundnut,Leaves,30.44,59.55,41.72,None,None,Healthy
+Cotton,Leaves,32.62,85.32,60.66,Yellowing,Decay,Blight
+Potato,Leaves,29.83,41.27,25.91,None,None,Healthy
+Potato,Leaves,36.52,59.04,54.79,None,None,Healthy
+Sugarcane,Stem,30.18,61.01,52.84,None,None,Healthy
+Groundnut,Leaves,32.24,79.65,30.26,None,None,Healthy
+Mustard,Stem,10.83,93.64,67.59,Spots,Curling,Rust
+Sugarcane,Leaves,35.26,100.0,70.28,Yellowing,Lesions,Blight
+Wheat,Fruit,26.56,85.11,75.83,Yellowing,Necrosis,Blight
+Groundnut,Leaves,22.64,38.14,66.41,None,None,Healthy
+Cotton,Leaves,16.53,96.04,75.21,Spots,Rust,Rust
+Sugarcane,Fruit,15.61,89.54,53.96,Spots,Rust,Rust
+Maize,Leaves,29.53,83.82,57.04,Wilting,Lesions,Blight
+Sugarcane,Leaves,26.35,100.0,50.57,Yellowing,Necrosis,Blight
+Barley,Leaves,20.38,42.48,48.79,None,None,Healthy
+Sugarcane,Leaves,15.45,71.97,52.61,None,None,Healthy
+Mustard,Leaves,25.45,56.75,46.86,None,None,Healthy
+Wheat,Leaves,22.5,77.58,81.7,Spots,Decay,Rust
+Groundnut,Fruit,21.19,52.5,43.75,Stunting,Curling,Mosaic Virus
+Groundnut,Leaves,20.84,82.54,58.85,Wilting,Lesions,Blight
+Potato,Leaves,24.36,68.18,19.75,Wilting,Rust,Powdery Mildew
+Maize,Leaves,13.43,97.91,43.49,Spots,Rust,Rust
+Maize,Fruit,10.0,80.21,43.92,Spots,Rust,Rust
+Sugarcane,Stem,24.45,57.76,38.22,None,None,Healthy
+Maize,Leaves,21.02,75.48,78.91,Spots,Decay,Rust
+Rice,Leaves,19.88,77.41,45.22,Mold,Curling,Powdery Mildew
+Cotton,Leaves,25.93,47.36,52.93,None,None,Healthy
+Groundnut,Leaves,16.22,57.09,52.64,None,None,Healthy
+Groundnut,Root,17.65,78.1,71.68,Wilting,Decay,Root Rot
+Rice,Root,24.86,81.67,92.24,Wilting,Lesions,Root Rot
+Maize,Stem,17.36,47.41,59.97,None,None,Healthy
+Mustard,Leaves,32.99,75.77,38.63,None,None,Healthy
+Maize,Fruit,25.63,47.89,41.63,None,None,Healthy
+Barley,Leaves,28.95,77.69,83.22,Yellowing,Rust,Blight
+Sugarcane,Leaves,28.83,56.9,53.42,None,None,Healthy
+Maize,Root,18.43,86.38,77.45,Wilting,Lesions,Root Rot
+Sugarcane,Leaves,28.43,71.6,35.92,None,None,Healthy
+Rice,Leaves,26.75,48.11,48.91,None,None,Healthy
+Potato,Leaves,18.77,49.34,57.18,None,None,Healthy
+Barley,Stem,26.19,81.8,63.05,Yellowing,Decay,Blight
+Soybean,Root,14.21,100.0,84.49,Yellowing,Decay,Root Rot
+Rice,Leaves,34.17,56.48,44.23,Yellowing,Curling,Powdery Mildew
+Rice,Stem,19.98,82.14,45.81,Spots,Necrosis,Leaf Spot
+Barley,Leaves,22.84,45.38,56.44,None,None,Healthy
+Groundnut,Leaves,21.14,82.84,70.91,Wilting,Lesions,Blight
+Barley,Leaves,20.05,37.77,37.55,None,None,Healthy
+Rice,Leaves,30.46,90.21,61.41,Mold,Lesions,Blight
+Potato,Leaves,23.06,58.52,46.63,None,None,Healthy
+Barley,Fruit,33.66,37.02,40.58,Stunting,Rust,Mosaic Virus
+Sugarcane,Leaves,21.41,83.09,90.51,Yellowing,Lesions,Blight
+Mustard,Leaves,25.33,79.97,88.69,Yellowing,Curling,Blight
+Wheat,Leaves,22.69,67.08,40.98,Mold,Necrosis,Powdery Mildew
+Rice,Leaves,18.48,51.0,36.65,None,None,Healthy
+Rice,Fruit,18.68,48.58,45.29,Mold,Curling,Powdery Mildew
+Sugarcane,Fruit,26.48,70.56,34.29,Stunting,Curling,Mosaic Virus
+Mustard,Leaves,25.61,71.04,51.68,None,None,Healthy
+Soybean,Leaves,19.92,39.82,53.45,None,None,Healthy
+Potato,Leaves,23.65,91.01,63.45,Spots,Necrosis,Leaf Spot
+Maize,Leaves,38.23,54.23,35.37,None,None,Healthy
+Maize,Leaves,24.83,40.54,42.85,None,None,Healthy
+Cotton,Leaves,22.12,46.97,64.01,None,None,Healthy
+Potato,Fruit,15.2,70.39,90.52,Spots,Rust,Rust
+Wheat,Leaves,28.87,45.91,64.48,None,None,Healthy
+Groundnut,Leaves,21.45,60.13,33.35,None,None,Healthy
+Potato,Leaves,26.17,85.04,57.35,Spots,Lesions,Leaf Spot
+Cotton,Stem,23.54,54.89,33.38,None,None,Healthy
+Mustard,Leaves,29.0,65.83,46.03,None,None,Healthy
+Maize,Leaves,19.43,89.06,57.94,Spots,Rust,Rust
+Maize,Leaves,20.95,70.83,58.7,Spots,Decay,Leaf Spot
+Groundnut,Leaves,26.85,52.98,24.64,None,None,Healthy
+Potato,Leaves,22.35,70.8,57.84,None,None,Healthy
+Soybean,Leaves,28.9,77.9,39.3,Mold,Curling,Powdery Mildew
+Rice,Leaves,17.63,57.74,26.52,None,None,Healthy
+Potato,Leaves,28.41,77.03,55.18,None,None,Healthy
+Sugarcane,Fruit,20.85,44.66,54.48,None,None,Healthy
+Mustard,Root,17.95,85.34,79.07,Wilting,Decay,Root Rot
+Mustard,Leaves,22.27,67.65,38.96,None,None,Healthy
+Wheat,Leaves,23.62,60.74,50.36,None,None,Healthy
+Soybean,Leaves,18.54,71.22,80.2,Spots,Rust,Rust
+Cotton,Leaves,30.82,44.14,51.09,None,None,Healthy
+Soybean,Fruit,31.45,70.32,36.97,Spots,Curling,Mosaic Virus
+Cotton,Leaves,18.4,90.76,65.38,Yellowing,Rust,Rust
+Wheat,Leaves,24.65,99.47,47.08,Spots,Necrosis,Leaf Spot
+Maize,Leaves,14.44,88.27,67.41,Spots,Rust,Rust
+Rice,Leaves,26.01,67.9,57.79,None,None,Healthy
+Sugarcane,Leaves,25.08,95.7,59.24,Yellowing,Lesions,Blight
+Mustard,Leaves,27.28,99.09,53.44,Yellowing,Lesions,Blight
+Wheat,Leaves,23.91,71.84,25.74,None,None,Healthy
+Potato,Leaves,21.21,69.58,30.67,None,None,Healthy
+Sugarcane,Leaves,23.28,61.95,35.43,None,None,Healthy
+Sugarcane,Leaves,17.55,47.04,51.27,None,None,Healthy
+Groundnut,Leaves,20.6,77.97,35.74,Wilting,Necrosis,Leaf Spot
+Mustard,Leaves,15.12,100.0,62.19,Yellowing,Necrosis,Blight
+Rice,Leaves,28.17,91.87,43.68,Wilting,Necrosis,Leaf Spot
+Rice,Leaves,16.03,99.39,77.34,Spots,Rust,Rust
+Maize,Fruit,24.02,52.34,35.94,Stunting,Curling,Mosaic Virus
+Soybean,Leaves,35.51,57.6,32.0,None,None,Healthy
+Cotton,Leaves,26.4,72.7,55.75,Yellowing,Lesions,Blight
+Barley,Leaves,22.35,64.97,73.33,Spots,Rust,Leaf Spot
+Maize,Leaves,27.64,40.64,30.77,None,None,Healthy
+Mustard,Leaves,37.42,42.27,54.71,None,None,Healthy
+Wheat,Leaves,18.14,98.46,77.65,Spots,Necrosis,Leaf Spot
+Sugarcane,Leaves,22.03,42.82,54.6,None,None,Healthy
+Soybean,Leaves,24.1,53.58,48.65,None,None,Healthy
+Maize,Leaves,31.81,44.48,51.29,None,None,Healthy
+Sugarcane,Leaves,28.45,60.15,56.47,None,None,Healthy
+Maize,Leaves,22.53,99.73,49.29,Spots,Necrosis,Leaf Spot
+Cotton,Fruit,23.46,52.26,30.05,Yellowing,Curling,Powdery Mildew
+Wheat,Leaves,29.21,53.75,24.29,None,None,Healthy
+Cotton,Leaves,19.89,81.88,51.47,Spots,Rust,Rust
+Barley,Fruit,20.52,80.97,30.78,Stunting,Curling,Leaf Spot
+Rice,Leaves,32.95,61.76,29.76,None,None,Healthy
+Maize,Leaves,22.87,54.09,55.84,None,None,Healthy
+Barley,Fruit,16.91,85.89,54.21,Mold,Necrosis,Rust
+Barley,Stem,23.24,76.97,93.23,Yellowing,Lesions,Blight
+Groundnut,Leaves,21.41,100.0,61.73,Wilting,Rust,Rust
+Barley,Leaves,17.17,68.27,59.25,Spots,Rust,Rust
+Soybean,Stem,17.87,70.06,54.58,None,None,Healthy
+Soybean,Leaves,23.22,88.75,63.74,Wilting,Lesions,Blight
+Cotton,Stem,17.96,57.77,55.1,None,None,Healthy
+Potato,Fruit,30.81,61.94,29.35,None,None,Healthy
+Mustard,Leaves,13.37,100.0,62.82,Spots,Decay,Leaf Spot
+Potato,Leaves,21.89,56.58,33.33,Mold,Curling,Powdery Mildew
+Groundnut,Leaves,15.97,54.32,28.48,None,None,Healthy
+Wheat,Leaves,17.53,54.01,41.05,Mold,Curling,Powdery Mildew
+Soybean,Stem,18.24,74.77,70.2,Spots,Decay,Rust
+Wheat,Leaves,20.85,46.42,69.25,None,None,Healthy
+Wheat,Root,26.26,78.49,91.24,Wilting,Decay,Root Rot
+Barley,Stem,28.48,68.64,44.51,Spots,Curling,Leaf Spot
+Soybean,Stem,26.38,100.0,78.97,Yellowing,Lesions,Blight
+Rice,Leaves,24.05,79.22,47.58,Mold,Necrosis,Powdery Mildew
+Groundnut,Leaves,21.99,66.65,57.8,None,None,Healthy
+Rice,Leaves,10.66,49.99,47.13,None,None,Healthy
+Soybean,Leaves,25.82,76.88,43.54,Spots,Curling,Powdery Mildew
+Barley,Leaves,21.34,64.56,53.9,Stunting,Necrosis,Leaf Spot
+Maize,Root,14.45,82.99,100.0,Wilting,Decay,Root Rot
+Cotton,Leaves,19.09,67.41,26.75,Mold,Necrosis,Powdery Mildew
+Rice,Leaves,23.87,96.05,76.8,Spots,Rust,Rust
+Soybean,Leaves,25.77,47.59,45.47,None,None,Healthy
+Mustard,Stem,23.83,99.1,75.65,Wilting,Rust,Rust
+Barley,Leaves,16.83,85.77,45.15,Spots,Rust,Rust
+Wheat,Leaves,24.73,82.68,62.5,Spots,Decay,Leaf Spot
+Sugarcane,Fruit,29.92,53.53,51.78,None,None,Healthy
+Barley,Leaves,29.95,80.73,74.89,Mold,Lesions,Blight
+Groundnut,Leaves,16.31,35.09,40.54,None,None,Healthy
+Maize,Root,21.9,100.0,96.51,Wilting,Decay,Root Rot
+Soybean,Leaves,21.35,66.59,48.49,None,None,Healthy
+Rice,Leaves,24.02,98.61,55.94,Spots,Necrosis,Leaf Spot
+Barley,Fruit,28.57,50.59,45.95,Stunting,Curling,Mosaic Virus
+Cotton,Leaves,20.16,43.68,62.44,None,None,Healthy
+Sugarcane,Leaves,32.85,53.11,67.28,None,None,Healthy
+Groundnut,Fruit,30.87,62.65,58.02,None,None,Healthy
+Soybean,Leaves,30.28,51.67,32.47,None,None,Healthy
+Rice,Stem,24.16,58.47,50.79,None,None,Healthy
+Sugarcane,Leaves,26.21,91.03,42.17,Spots,Necrosis,Leaf Spot
+Potato,Leaves,22.18,94.22,67.51,Yellowing,Lesions,Blight
+Groundnut,Leaves,31.7,43.86,25.74,None,None,Healthy
+Mustard,Stem,26.73,65.58,78.2,Yellowing,Lesions,Blight
+Sugarcane,Fruit,27.99,58.73,14.12,Mold,Curling,Powdery Mildew
+Mustard,Leaves,17.07,80.28,76.67,Wilting,Rust,Rust
+Wheat,Leaves,32.43,65.61,22.25,Mold,Curling,Powdery Mildew
+Sugarcane,Leaves,14.86,90.21,77.76,Spots,Rust,Rust
+Soybean,Leaves,17.64,48.79,45.78,None,None,Healthy
+Wheat,Leaves,28.25,76.15,30.98,Stunting,Curling,Powdery Mildew
+Barley,Stem,23.99,59.24,24.39,Mold,Curling,Powdery Mildew
+Wheat,Fruit,28.98,52.13,41.14,Wilting,Curling,Mosaic Virus
+Soybean,Stem,13.26,88.66,44.14,Mold,Rust,Rust
+Maize,Leaves,32.96,60.85,55.41,None,None,Healthy
+Mustard,Leaves,18.52,46.04,62.71,None,None,Healthy
+Groundnut,Leaves,21.44,67.65,33.7,None,None,Healthy
+Soybean,Leaves,30.09,61.16,38.67,Mold,Curling,Powdery Mildew
+Sugarcane,Leaves,25.71,99.32,65.62,Yellowing,Lesions,Blight
+Mustard,Leaves,22.91,47.24,52.75,Mold,Curling,Powdery Mildew
+Barley,Leaves,23.19,76.58,63.83,Spots,Rust,Rust
+Soybean,Fruit,17.81,85.39,38.1,Spots,Rust,Powdery Mildew
+Potato,Leaves,25.6,54.51,56.39,Mold,Curling,Powdery Mildew
+Groundnut,Leaves,28.25,51.34,67.21,None,None,Healthy
+Sugarcane,Leaves,26.69,51.12,24.45,Mold,Curling,Powdery Mildew
+Sugarcane,Stem,35.14,61.56,44.48,None,None,Healthy
+Potato,Leaves,31.98,34.6,28.92,None,None,Healthy
+Mustard,Leaves,21.85,55.44,53.98,None,None,Healthy
+Wheat,Leaves,20.36,48.91,57.83,None,None,Healthy
+Potato,Leaves,17.5,71.15,52.58,None,None,Healthy
+Wheat,Leaves,13.67,83.55,52.39,Spots,Rust,Rust
+Potato,Leaves,22.18,28.51,45.84,None,None,Healthy
+Soybean,Leaves,18.15,42.49,41.6,None,None,Healthy
+Cotton,Leaves,23.38,67.88,75.13,Mold,Necrosis,Leaf Spot
+Mustard,Fruit,41.53,41.14,52.51,Stunting,Curling,Mosaic Virus
+Potato,Stem,26.13,45.49,53.36,None,None,Healthy
+Maize,Leaves,24.54,54.55,24.37,None,None,Healthy
+Cotton,Fruit,31.27,75.28,33.97,Stunting,Lesions,Mosaic Virus
+Sugarcane,Leaves,33.84,97.55,75.31,Yellowing,Lesions,Blight
+Maize,Leaves,22.64,82.94,43.52,Mold,Curling,Powdery Mildew
+Mustard,Leaves,22.43,57.71,50.42,None,None,Healthy
+Mustard,Root,28.72,87.51,82.43,Spots,Decay,Root Rot
+Potato,Leaves,20.12,96.32,39.76,Spots,Necrosis,Leaf Spot
+Rice,Leaves,21.93,50.11,36.97,Mold,Lesions,Powdery Mildew
+Sugarcane,Leaves,24.31,63.44,44.23,Spots,Necrosis,Leaf Spot
+Groundnut,Leaves,30.39,45.25,43.96,None,None,Healthy
+Sugarcane,Leaves,30.62,68.57,33.76,None,None,Healthy
+Sugarcane,Leaves,29.3,82.88,93.23,Yellowing,Curling,Blight
+Wheat,Leaves,34.42,53.65,41.51,None,None,Healthy
+Mustard,Stem,25.62,56.62,39.73,Mold,Rust,Powdery Mildew
+Maize,Leaves,13.71,96.79,74.34,Spots,Rust,Rust
+Groundnut,Stem,32.42,59.97,54.33,None,None,Healthy
+Mustard,Leaves,19.66,64.92,56.7,Spots,Necrosis,Leaf Spot
+Groundnut,Leaves,30.9,64.96,54.54,Mold,Curling,Powdery Mildew
+Groundnut,Leaves,27.5,52.06,43.3,None,None,Healthy
+Sugarcane,Leaves,18.77,87.51,86.38,Yellowing,Lesions,Blight
+Wheat,Leaves,17.63,54.4,68.79,None,None,Healthy
+Mustard,Leaves,24.96,77.62,57.67,Spots,Rust,Rust
+Sugarcane,Leaves,18.83,58.28,46.37,Mold,Curling,Powdery Mildew
+Mustard,Fruit,34.3,72.25,42.55,Stunting,Rust,Mosaic Virus
+Mustard,Fruit,23.72,69.8,45.5,Wilting,Curling,Mosaic Virus
+Barley,Leaves,22.32,63.98,45.08,Mold,Necrosis,Powdery Mildew
+Barley,Leaves,27.43,28.91,58.81,None,None,Healthy
+Cotton,Fruit,19.58,89.17,65.0,Mold,Necrosis,Rust
+Potato,Leaves,17.42,58.93,39.38,None,None,Healthy
+Mustard,Leaves,23.47,98.87,85.9,Yellowing,Decay,Blight
+Wheat,Stem,18.97,81.39,59.56,Mold,Decay,Leaf Spot
+Potato,Leaves,21.73,65.3,48.79,None,None,Healthy
+Mustard,Leaves,21.82,48.02,38.81,None,None,Healthy
+Cotton,Leaves,20.43,65.1,38.56,None,None,Healthy
+Cotton,Leaves,28.06,54.12,61.9,None,None,Healthy
+Potato,Fruit,29.05,40.22,68.36,None,None,Healthy
+Mustard,Leaves,23.3,79.1,35.62,Mold,Lesions,Powdery Mildew
+Maize,Root,15.23,96.25,98.58,Wilting,Decay,Root Rot
+Wheat,Leaves,30.95,85.64,73.31,Yellowing,Curling,Blight
+Wheat,Leaves,27.52,36.66,47.42,None,None,Healthy
+Soybean,Fruit,19.37,79.37,62.79,Spots,Rust,Rust
+Cotton,Leaves,22.91,44.49,61.47,None,None,Healthy
+Soybean,Leaves,29.16,72.67,43.86,None,None,Healthy
+Groundnut,Leaves,22.7,77.93,29.45,Wilting,Curling,Powdery Mildew
+Sugarcane,Leaves,32.57,35.68,33.91,None,None,Healthy
+Barley,Stem,26.3,54.65,32.19,Mold,Decay,Powdery Mildew
+Mustard,Fruit,23.05,77.34,44.32,Stunting,Rust,Mosaic Virus
+Potato,Leaves,25.52,91.91,83.59,Yellowing,Lesions,Blight
+Sugarcane,Leaves,26.03,62.2,68.13,None,None,Healthy
+Sugarcane,Leaves,18.78,42.31,68.08,None,None,Healthy
+Sugarcane,Leaves,28.96,51.35,66.56,None,None,Healthy
+Groundnut,Leaves,27.37,61.13,38.91,Mold,Curling,Powdery Mildew
+Sugarcane,Leaves,39.97,46.42,54.38,None,None,Healthy
+Barley,Leaves,27.72,48.71,52.23,None,None,Healthy
+Sugarcane,Leaves,21.93,41.7,40.56,None,None,Healthy
+Rice,Leaves,22.07,52.96,30.75,None,None,Healthy
+Soybean,Fruit,30.04,47.73,39.14,Stunting,Curling,Mosaic Virus
+Rice,Leaves,24.51,28.15,52.91,None,None,Healthy
+Rice,Leaves,18.98,40.12,67.75,None,None,Healthy
+Soybean,Root,15.95,88.93,100.0,Spots,Decay,Root Rot
+Potato,Fruit,23.64,85.38,74.18,Spots,Rust,Rust
+Soybean,Leaves,31.48,59.46,69.6,None,None,Healthy
+Groundnut,Leaves,24.3,84.77,69.29,Wilting,Necrosis,Leaf Spot
+Wheat,Fruit,25.36,66.57,53.85,Stunting,Curling,Mosaic Virus
+Groundnut,Leaves,32.78,47.01,43.01,None,None,Healthy
+Sugarcane,Root,21.78,88.51,80.49,Spots,Decay,Root Rot
+Maize,Stem,18.31,100.0,82.09,Spots,Necrosis,Rust
+Potato,Fruit,20.61,69.25,58.85,Yellowing,Lesions,Rust
+Cotton,Stem,35.91,54.73,46.0,Stunting,Curling,Mosaic Virus
+Mustard,Root,16.39,96.38,100.0,Wilting,Decay,Root Rot
+Sugarcane,Leaves,23.55,57.8,42.8,Mold,Curling,Powdery Mildew
+Soybean,Stem,22.28,41.65,56.41,None,None,Healthy
+Groundnut,Leaves,26.78,75.64,49.82,Stunting,Curling,Powdery Mildew
+Barley,Leaves,29.6,80.72,79.67,Stunting,Curling,Blight
+Barley,Root,12.84,78.44,71.67,Wilting,Lesions,Root Rot
+Groundnut,Leaves,29.7,70.78,51.23,Yellowing,Curling,Powdery Mildew
+Mustard,Leaves,27.56,67.65,42.78,None,None,Healthy
+Rice,Leaves,19.55,79.22,63.65,Spots,Rust,Rust
+Rice,Leaves,18.32,79.61,69.62,Yellowing,Lesions,Blight
+Potato,Leaves,18.17,51.17,63.81,None,None,Healthy
+Soybean,Leaves,26.21,72.06,42.16,None,None,Healthy
+Groundnut,Stem,24.63,68.11,29.19,None,None,Healthy
+Groundnut,Leaves,26.32,73.38,32.63,None,None,Healthy
+Groundnut,Leaves,15.15,72.33,55.66,None,None,Healthy
+Soybean,Leaves,27.98,55.89,34.79,Spots,Lesions,Powdery Mildew
+Sugarcane,Fruit,17.79,80.41,50.23,Spots,Rust,Rust
+Mustard,Leaves,21.03,81.04,51.88,Spots,Lesions,Leaf Spot
+Sugarcane,Leaves,18.24,43.77,47.7,None,None,Healthy
+Mustard,Leaves,22.02,86.94,57.63,Spots,Necrosis,Leaf Spot
+Wheat,Leaves,21.73,45.74,45.94,None,None,Healthy
+Barley,Leaves,18.11,87.55,66.46,Yellowing,Curling,Leaf Spot
+Groundnut,Leaves,21.24,60.01,30.87,Mold,Curling,Powdery Mildew
+Groundnut,Leaves,25.07,64.69,41.88,None,None,Healthy
+Barley,Leaves,22.18,99.07,56.3,Yellowing,Lesions,Blight
+Cotton,Leaves,20.05,43.83,27.62,None,None,Healthy
+Potato,Leaves,36.87,39.0,37.36,None,None,Healthy
+Sugarcane,Leaves,26.42,45.16,51.0,None,None,Healthy
+Potato,Leaves,25.26,56.49,49.26,None,None,Healthy
+Mustard,Leaves,21.6,70.24,46.92,None,None,Healthy
+Sugarcane,Leaves,15.91,70.81,24.87,None,None,Healthy
+Potato,Leaves,25.06,58.35,42.86,None,None,Healthy
+Mustard,Leaves,20.97,50.88,24.91,None,None,Healthy
+Maize,Fruit,32.89,44.95,38.31,Stunting,Curling,Mosaic Virus
+Wheat,Leaves,26.87,51.84,62.22,None,None,Healthy
+Cotton,Fruit,24.76,73.98,52.32,Spots,Necrosis,Leaf Spot
+Potato,Leaves,20.52,96.83,32.19,Spots,Necrosis,Leaf Spot
+Groundnut,Leaves,26.62,83.76,49.78,Wilting,Curling,Powdery Mildew
+Groundnut,Leaves,21.59,81.05,52.31,Stunting,Curling,Rust
+Rice,Root,15.51,100.0,88.94,Wilting,Rust,Root Rot
+Maize,Leaves,18.01,75.5,46.41,Spots,Necrosis,Leaf Spot
+Groundnut,Stem,21.88,87.32,71.86,Spots,Necrosis,Leaf Spot
+Barley,Root,21.43,95.93,82.4,Wilting,Necrosis,Root Rot
+Maize,Leaves,19.6,100.0,75.83,Yellowing,Lesions,Blight
+Cotton,Fruit,26.04,73.53,54.71,None,None,Healthy
+Potato,Leaves,15.9,67.08,25.03,Stunting,Curling,Powdery Mildew
+Groundnut,Leaves,22.87,87.69,68.41,Spots,Lesions,Blight
+Wheat,Leaves,24.39,47.31,40.95,None,None,Healthy
+Cotton,Leaves,16.26,77.55,43.65,Mold,Rust,Rust
+Soybean,Leaves,24.19,95.26,71.01,Spots,Necrosis,Leaf Spot
+Cotton,Stem,22.03,56.66,29.16,None,None,Healthy
+Mustard,Leaves,26.22,67.24,33.25,Wilting,Decay,Powdery Mildew
+Maize,Stem,21.71,49.87,27.1,None,None,Healthy
+Barley,Leaves,22.36,49.92,40.15,None,None,Healthy
+Rice,Leaves,16.5,75.38,35.06,None,None,Healthy
+Rice,Leaves,22.81,41.32,52.56,None,None,Healthy
+Cotton,Leaves,27.59,52.49,52.91,None,None,Healthy
+Rice,Stem,16.37,34.26,44.44,None,None,Healthy
+Cotton,Leaves,31.81,63.2,36.73,None,None,Healthy
+Maize,Leaves,25.93,50.75,27.71,None,None,Healthy
+Rice,Leaves,21.29,47.14,27.55,None,None,Healthy
+Sugarcane,Leaves,25.23,73.01,46.54,Spots,Necrosis,Leaf Spot
+Sugarcane,Leaves,22.59,60.41,43.49,None,None,Healthy
+Potato,Leaves,28.58,42.77,29.75,None,None,Healthy
+Rice,Fruit,22.7,61.45,53.64,None,None,Healthy
+Wheat,Leaves,20.01,65.47,53.84,None,None,Healthy
+Cotton,Fruit,23.9,46.82,47.95,Stunting,Curling,Mosaic Virus
+Maize,Stem,17.88,70.51,40.68,None,None,Healthy
+Rice,Leaves,18.02,85.71,32.71,Spots,Lesions,Leaf Spot
+Wheat,Leaves,31.87,40.98,55.12,None,None,Healthy
+Rice,Leaves,20.58,40.31,50.77,None,None,Healthy
+Sugarcane,Leaves,23.09,84.63,84.99,Spots,Curling,Rust
+Barley,Leaves,15.01,66.1,63.85,None,None,Healthy
+Maize,Fruit,36.52,61.55,60.76,Stunting,Curling,Mosaic Virus
+Soybean,Root,14.74,100.0,79.74,Mold,Decay,Root Rot
+Sugarcane,Stem,22.23,66.71,48.69,None,None,Healthy
+Potato,Leaves,18.45,47.32,33.83,None,None,Healthy
+Barley,Leaves,24.34,90.63,65.59,Yellowing,Lesions,Blight
+Maize,Stem,27.54,42.04,45.35,Stunting,Curling,Mosaic Virus
+Groundnut,Leaves,15.64,80.16,82.45,Stunting,Rust,Rust
+Mustard,Stem,31.74,46.95,43.45,Stunting,Curling,Mosaic Virus
+Rice,Leaves,26.01,64.97,35.39,Mold,Rust,Powdery Mildew
+Groundnut,Leaves,27.02,60.63,28.55,None,None,Healthy
+Maize,Leaves,23.39,91.58,40.13,Spots,Necrosis,Leaf Spot
+Groundnut,Stem,23.38,96.81,61.42,Yellowing,Lesions,Blight
+Soybean,Leaves,16.02,61.8,57.07,None,None,Healthy
+Maize,Leaves,27.33,56.47,59.6,None,None,Healthy
+Rice,Fruit,20.73,82.04,70.52,Wilting,Necrosis,Leaf Spot
+Soybean,Leaves,23.75,72.17,56.48,Spots,Necrosis,Leaf Spot
+Rice,Leaves,30.66,67.3,48.76,Mold,Rust,Powdery Mildew
+Mustard,Root,18.42,79.48,100.0,Wilting,Decay,Root Rot
+Sugarcane,Stem,31.31,89.89,80.19,Yellowing,Lesions,Blight
+Barley,Leaves,27.37,44.69,46.29,Mold,Curling,Powdery Mildew
+Cotton,Leaves,32.28,39.46,31.49,None,None,Healthy
+Barley,Leaves,14.25,91.43,75.03,Spots,Rust,Rust
+Sugarcane,Leaves,28.11,88.0,79.81,Yellowing,Necrosis,Blight
+Potato,Leaves,23.0,91.39,77.39,Yellowing,Lesions,Blight
+Soybean,Fruit,26.88,76.59,56.99,Yellowing,Lesions,Blight
+Barley,Leaves,33.04,73.68,58.91,None,None,Healthy
+Cotton,Stem,28.26,79.38,73.9,Spots,Necrosis,Leaf Spot
+Groundnut,Stem,18.61,60.99,60.57,None,None,Healthy
+Sugarcane,Leaves,24.14,56.85,58.93,None,None,Healthy
+Barley,Leaves,10.01,75.11,63.42,Spots,Rust,Rust
+Barley,Leaves,18.37,50.79,50.59,None,None,Healthy
+Cotton,Leaves,32.4,66.21,38.02,None,None,Healthy
+Maize,Leaves,22.62,85.59,68.47,Yellowing,Lesions,Blight
+Rice,Leaves,24.17,48.25,37.99,Mold,Curling,Powdery Mildew
+Wheat,Leaves,33.33,66.01,68.79,Spots,Curling,Leaf Spot
+Rice,Fruit,31.71,70.7,52.0,Mold,Curling,Mosaic Virus
+Maize,Leaves,19.73,74.74,79.54,Yellowing,Rust,Rust
+Rice,Fruit,26.88,75.77,61.97,None,None,Healthy
+Wheat,Leaves,24.59,55.18,35.68,Mold,Rust,Powdery Mildew
+Soybean,Leaves,19.44,59.6,48.03,None,None,Healthy
+Soybean,Leaves,12.38,84.85,68.15,Mold,Decay,Rust
+Soybean,Leaves,23.98,87.41,35.02,Spots,Necrosis,Leaf Spot
+Mustard,Leaves,23.14,70.11,46.1,None,None,Healthy
+Wheat,Leaves,24.23,94.48,90.26,Stunting,Lesions,Blight
+Mustard,Leaves,18.69,71.57,45.54,None,None,Healthy
+Sugarcane,Stem,26.42,100.0,48.76,Spots,Necrosis,Leaf Spot
+Sugarcane,Leaves,14.07,84.46,48.85,Spots,Rust,Rust
+Sugarcane,Leaves,28.17,56.97,33.34,Mold,Curling,Powdery Mildew
+Soybean,Leaves,19.74,93.5,66.11,Spots,Rust,Rust
+Barley,Leaves,31.97,56.18,43.17,None,None,Healthy
+Wheat,Leaves,25.13,74.81,35.79,None,None,Healthy
+Barley,Leaves,21.51,85.09,29.01,Mold,Curling,Powdery Mildew
+Barley,Leaves,18.06,79.6,89.52,Mold,Decay,Rust
+Mustard,Leaves,30.43,40.25,19.55,None,None,Healthy
+Potato,Leaves,28.17,71.69,52.72,None,None,Healthy
+Cotton,Leaves,28.34,52.06,32.39,Mold,Curling,Powdery Mildew
+Barley,Leaves,20.67,44.38,43.46,None,None,Healthy
+Rice,Stem,20.95,69.06,27.18,None,None,Healthy
+Soybean,Leaves,20.17,95.82,63.13,Spots,Rust,Rust
+Wheat,Leaves,17.93,66.77,41.81,None,None,Healthy
+Mustard,Leaves,25.46,56.57,29.69,Yellowing,Curling,Powdery Mildew
+Potato,Stem,14.02,80.1,56.28,Spots,Rust,Rust
+Rice,Leaves,23.82,58.34,45.62,None,None,Healthy
+Groundnut,Leaves,34.05,53.88,29.56,None,None,Healthy
+Sugarcane,Stem,24.78,52.79,15.81,Wilting,Curling,Powdery Mildew
+Soybean,Leaves,30.31,83.29,73.66,Wilting,Decay,Blight
+Maize,Leaves,26.82,65.14,30.62,Spots,Curling,Powdery Mildew
+Barley,Fruit,22.95,73.67,52.34,Stunting,Curling,Mosaic Virus
+Potato,Leaves,23.04,86.89,76.0,Yellowing,Lesions,Blight
+Wheat,Leaves,18.18,99.25,62.91,Spots,Rust,Rust
+Sugarcane,Leaves,22.34,85.1,48.63,Wilting,Curling,Powdery Mildew
+Barley,Leaves,21.71,97.77,67.87,Wilting,Curling,Leaf Spot
+Rice,Leaves,26.2,98.68,91.58,Spots,Necrosis,Blight
+Potato,Fruit,18.29,84.79,75.13,Spots,Rust,Rust
+Mustard,Leaves,29.34,63.01,64.6,None,None,Healthy
+Potato,Fruit,22.57,87.64,47.12,Spots,Decay,Leaf Spot
+Potato,Leaves,14.85,52.57,61.51,None,None,Healthy
+Cotton,Leaves,17.89,91.35,45.07,Spots,Rust,Rust
+Maize,Leaves,23.55,87.08,54.06,Mold,Necrosis,Leaf Spot
+Mustard,Fruit,24.95,56.93,53.95,Mold,Lesions,Mosaic Virus
+Groundnut,Leaves,23.09,75.66,49.53,Spots,Curling,Rust
+Groundnut,Leaves,23.45,84.23,68.73,Yellowing,Lesions,Blight
+Wheat,Leaves,23.57,42.8,50.39,None,None,Healthy
+Rice,Leaves,19.94,85.18,63.09,Spots,Rust,Rust
+Groundnut,Stem,29.1,92.84,78.31,Spots,Lesions,Blight
+Potato,Leaves,27.82,52.76,64.55,None,None,Healthy
+Mustard,Leaves,22.66,88.8,81.45,Yellowing,Lesions,Blight
+Soybean,Leaves,20.07,97.36,53.23,Spots,Rust,Rust
+Potato,Leaves,30.02,44.65,46.55,None,None,Healthy
+Cotton,Stem,27.99,79.69,22.03,Mold,Curling,Powdery Mildew
+Maize,Leaves,30.88,81.81,33.88,Stunting,Curling,Powdery Mildew
+Mustard,Fruit,38.26,71.77,38.71,Wilting,Decay,Mosaic Virus
+Wheat,Fruit,32.06,51.67,35.93,Stunting,Curling,Mosaic Virus
+Potato,Leaves,18.2,88.67,49.95,Spots,Necrosis,Leaf Spot
+Groundnut,Leaves,25.93,70.21,41.45,Mold,Curling,Powdery Mildew
+Sugarcane,Leaves,14.87,70.04,63.3,None,None,Healthy
+Barley,Leaves,26.3,60.55,34.03,None,None,Healthy
+Barley,Leaves,20.83,77.14,62.47,Yellowing,Curling,Blight
+Barley,Leaves,29.15,68.98,29.75,None,None,Healthy
+Sugarcane,Root,29.05,100.0,72.96,Stunting,Decay,Root Rot
+Groundnut,Leaves,21.52,70.63,49.51,None,None,Healthy
+Cotton,Stem,26.21,71.21,53.27,Yellowing,Necrosis,Blight
+Wheat,Leaves,27.15,89.72,52.69,Yellowing,Lesions,Blight
+Maize,Leaves,26.1,71.35,55.7,None,None,Healthy
+Sugarcane,Fruit,25.44,58.09,29.24,Spots,Curling,Mosaic Virus
+Cotton,Leaves,19.61,65.68,25.83,None,None,Healthy
+Groundnut,Leaves,14.26,98.01,55.9,Spots,Necrosis,Leaf Spot
+Wheat,Leaves,18.63,71.25,51.22,None,None,Healthy
+Rice,Leaves,16.1,67.19,81.82,Spots,Rust,Rust
+Rice,Leaves,21.49,36.67,34.7,None,None,Healthy
+Rice,Stem,27.37,66.01,42.8,None,None,Healthy
+Cotton,Leaves,17.76,39.74,31.12,None,None,Healthy
+Sugarcane,Leaves,28.31,76.55,31.12,None,None,Healthy
+Groundnut,Leaves,17.27,89.63,78.49,Yellowing,Decay,Blight
+Rice,Leaves,20.58,67.47,26.71,None,None,Healthy
+Soybean,Stem,20.11,53.84,18.98,Mold,Curling,Powdery Mildew
+Mustard,Leaves,21.63,89.3,29.13,Wilting,Necrosis,Leaf Spot
+Soybean,Leaves,19.1,75.22,65.67,None,None,Healthy
+Rice,Fruit,29.13,65.15,50.1,Stunting,Curling,Mosaic Virus
+Soybean,Fruit,24.19,66.61,41.06,None,None,Healthy
+Rice,Leaves,28.32,40.39,54.2,None,None,Healthy
+Barley,Leaves,27.08,78.25,75.69,Yellowing,Lesions,Blight
+Mustard,Leaves,23.77,94.46,58.11,Yellowing,Lesions,Blight
+Barley,Leaves,21.27,56.07,36.57,Spots,Curling,Powdery Mildew
+Maize,Leaves,23.32,83.4,68.29,Yellowing,Lesions,Blight
+Soybean,Stem,25.02,68.67,45.99,Mold,Decay,Powdery Mildew
+Wheat,Leaves,20.46,78.17,79.81,Spots,Rust,Rust
+Maize,Stem,26.91,63.3,60.72,None,None,Healthy
+Maize,Leaves,16.92,83.96,51.22,Spots,Necrosis,Leaf Spot
+Barley,Leaves,26.1,43.74,41.59,None,None,Healthy
+Wheat,Leaves,20.12,72.06,54.16,Mold,Curling,Powdery Mildew
+Rice,Leaves,31.65,64.04,44.75,None,None,Healthy
+Barley,Leaves,18.0,51.25,53.45,None,None,Healthy
+Cotton,Leaves,30.89,51.41,34.3,None,None,Healthy
+Soybean,Leaves,15.33,60.48,30.78,None,None,Healthy
+Barley,Fruit,25.54,52.71,61.83,Stunting,Curling,Mosaic Virus
+Barley,Leaves,28.32,56.0,43.16,None,None,Healthy
+Cotton,Leaves,21.3,96.82,51.98,Mold,Necrosis,Leaf Spot
+Wheat,Fruit,33.77,49.48,50.98,Stunting,Curling,Mosaic Virus
+Potato,Leaves,26.19,45.57,44.46,None,None,Healthy
+Rice,Leaves,19.74,98.97,68.78,Spots,Necrosis,Leaf Spot
+Soybean,Leaves,25.99,47.14,43.05,None,None,Healthy
+Wheat,Leaves,25.43,57.22,41.04,None,None,Healthy
+Rice,Leaves,31.69,78.76,66.83,Spots,Necrosis,Leaf Spot
+Potato,Leaves,16.23,61.67,31.65,None,None,Healthy
+Potato,Leaves,27.47,57.8,31.47,None,None,Healthy
+Potato,Fruit,23.39,67.36,40.26,None,None,Healthy
+Potato,Leaves,19.98,40.24,46.41,None,None,Healthy
+Potato,Leaves,32.61,56.54,28.25,None,None,Healthy
+Rice,Stem,16.76,97.24,66.36,Spots,Lesions,Rust
+Barley,Fruit,27.69,89.99,59.62,Yellowing,Decay,Blight
+Sugarcane,Fruit,21.75,64.16,47.49,None,None,Healthy
+Cotton,Leaves,25.01,42.77,37.4,Mold,Curling,Powdery Mildew
+Wheat,Leaves,22.47,52.2,54.13,None,None,Healthy
+Cotton,Leaves,17.99,77.55,43.21,Yellowing,Lesions,Powdery Mildew
+Potato,Leaves,31.74,55.54,62.19,None,None,Healthy
+Maize,Leaves,23.02,50.47,36.51,Mold,Curling,Powdery Mildew
+Groundnut,Leaves,17.42,72.14,48.56,None,None,Healthy
+Barley,Leaves,21.92,63.29,28.4,None,None,Healthy
+Cotton,Fruit,30.0,75.15,46.62,Stunting,Curling,Mosaic Virus
+Potato,Fruit,39.02,57.3,39.96,None,None,Healthy
+Groundnut,Leaves,18.36,54.22,21.61,None,None,Healthy
+Rice,Leaves,19.21,49.19,31.35,None,None,Healthy
+Barley,Leaves,17.01,55.08,33.01,None,None,Healthy
+Wheat,Stem,27.16,86.92,24.49,Yellowing,Lesions,Powdery Mildew
+Cotton,Leaves,16.83,40.58,29.44,None,None,Healthy
+Sugarcane,Stem,14.62,96.84,74.86,Wilting,Necrosis,Rust
+Maize,Leaves,38.4,63.4,60.31,None,None,Healthy
+Rice,Root,23.68,89.4,100.0,Wilting,Rust,Root Rot
+Cotton,Leaves,24.11,100.0,94.33,Yellowing,Lesions,Blight
+Barley,Fruit,32.0,44.15,59.92,None,None,Healthy
+Groundnut,Leaves,20.7,71.37,73.16,Spots,Curling,Rust
+Sugarcane,Leaves,22.51,41.64,47.73,None,None,Healthy
+Soybean,Leaves,27.44,95.98,89.82,Yellowing,Decay,Blight
+Cotton,Leaves,15.77,92.75,62.82,Spots,Necrosis,Leaf Spot
+Groundnut,Fruit,26.94,56.77,55.07,None,None,Healthy
+Groundnut,Leaves,27.02,87.85,89.17,Yellowing,Lesions,Blight
+Soybean,Fruit,32.16,91.19,74.71,Mold,Lesions,Blight
+Groundnut,Fruit,30.2,34.66,64.67,Stunting,Curling,Mosaic Virus
+Groundnut,Fruit,31.7,91.53,85.56,Yellowing,Lesions,Blight
+Potato,Fruit,37.83,53.55,62.8,Yellowing,Curling,Mosaic Virus
+Groundnut,Root,27.22,80.76,92.21,Wilting,Lesions,Root Rot
+Soybean,Leaves,28.1,42.36,62.94,None,None,Healthy
+Cotton,Leaves,29.77,87.29,69.91,Yellowing,Lesions,Blight
+Barley,Leaves,25.19,71.9,85.97,Spots,Rust,Rust
+Groundnut,Leaves,13.8,89.81,49.75,Spots,Rust,Rust
+Soybean,Leaves,20.04,92.5,35.26,Wilting,Necrosis,Leaf Spot
+Groundnut,Leaves,18.32,100.0,79.78,Yellowing,Lesions,Blight
+Maize,Leaves,25.71,65.78,52.96,Stunting,Curling,Powdery Mildew
+Rice,Leaves,22.37,82.93,78.83,Spots,Rust,Rust
+Barley,Leaves,21.56,95.76,74.14,Yellowing,Lesions,Blight
+Cotton,Leaves,32.04,57.49,41.31,None,None,Healthy
+Maize,Leaves,24.14,76.81,57.34,Spots,Lesions,Leaf Spot
+Cotton,Root,26.03,98.51,80.88,Wilting,Lesions,Root Rot
+Maize,Leaves,23.54,47.62,30.81,None,None,Healthy
+Cotton,Leaves,19.53,55.76,29.42,None,None,Healthy
+Potato,Leaves,30.46,83.41,79.16,Yellowing,Necrosis,Blight
+Potato,Leaves,22.46,81.08,59.67,Spots,Necrosis,Leaf Spot
+Maize,Fruit,18.3,42.07,49.09,None,None,Healthy
+Mustard,Fruit,29.44,47.66,23.62,Stunting,Curling,Mosaic Virus
+Maize,Root,26.18,76.79,89.06,Wilting,Necrosis,Root Rot
+Potato,Leaves,21.06,74.07,42.51,Mold,Curling,Powdery Mildew
+Cotton,Leaves,21.23,85.23,78.91,Spots,Decay,Leaf Spot
+Cotton,Leaves,18.97,81.37,67.66,None,None,Healthy
+Rice,Leaves,35.8,59.15,41.54,Stunting,Curling,Mosaic Virus
+Maize,Fruit,24.47,83.68,62.23,Spots,Necrosis,Leaf Spot
+Rice,Leaves,26.28,76.19,42.69,None,None,Healthy
+Mustard,Leaves,36.36,72.62,55.8,Yellowing,Curling,Mosaic Virus
+Mustard,Leaves,28.81,50.96,29.67,None,None,Healthy
+Barley,Leaves,14.91,74.34,61.3,Spots,Necrosis,Rust
+Barley,Leaves,25.59,83.33,63.32,Spots,Rust,Rust
+Sugarcane,Leaves,22.13,48.39,35.21,None,None,Healthy
+Mustard,Fruit,32.63,48.29,30.25,None,None,Healthy
+Potato,Leaves,26.08,63.07,22.41,Mold,Curling,Powdery Mildew
+Sugarcane,Leaves,30.78,70.49,45.05,None,None,Healthy
+Soybean,Leaves,30.01,54.69,59.43,None,None,Healthy
+Potato,Leaves,25.24,34.96,31.09,None,None,Healthy
+Groundnut,Leaves,18.94,40.65,43.26,None,None,Healthy
+Rice,Leaves,21.38,100.0,57.46,Spots,Rust,Rust
+Soybean,Leaves,14.0,33.97,22.67,None,None,Healthy
+Maize,Fruit,32.36,54.24,54.81,None,None,Healthy
+Sugarcane,Leaves,18.27,86.04,69.81,Spots,Necrosis,Leaf Spot
+Barley,Leaves,31.39,99.2,93.43,Stunting,Lesions,Blight
+Potato,Root,17.2,87.54,84.6,Wilting,Decay,Root Rot
+Maize,Stem,18.1,57.25,35.98,None,None,Healthy
+Maize,Root,26.28,84.5,69.93,Wilting,Decay,Root Rot
+Groundnut,Fruit,20.63,89.6,73.76,Spots,Rust,Rust
+Potato,Leaves,30.33,47.54,23.87,None,None,Healthy
+Mustard,Leaves,32.48,44.61,40.39,None,None,Healthy
+Cotton,Fruit,35.37,68.78,42.03,Stunting,Rust,Mosaic Virus
+Cotton,Leaves,19.52,100.0,65.19,Wilting,Rust,Blight
+Potato,Fruit,17.02,89.94,58.27,Stunting,Rust,Rust
+Barley,Root,19.7,83.57,87.3,Spots,Decay,Root Rot
+Groundnut,Leaves,18.78,95.83,51.14,Yellowing,Lesions,Blight
+Rice,Root,18.21,95.05,87.04,Wilting,Decay,Root Rot
+Mustard,Leaves,20.55,61.11,67.58,None,None,Healthy
+Soybean,Root,17.96,73.95,92.14,Wilting,Decay,Root Rot
+Potato,Leaves,22.32,68.2,50.28,Mold,Curling,Powdery Mildew
+Sugarcane,Fruit,16.86,77.68,46.43,None,None,Healthy
+Sugarcane,Leaves,25.15,73.97,67.38,Yellowing,Lesions,Blight
+Wheat,Leaves,18.77,79.35,50.62,Mold,Curling,Powdery Mildew
+Potato,Leaves,18.03,76.49,69.27,Spots,Necrosis,Rust
+Potato,Root,21.52,82.71,93.83,Mold,Necrosis,Root Rot
+Rice,Leaves,15.08,31.18,48.2,None,None,Healthy
+Cotton,Leaves,24.52,93.64,68.72,Yellowing,Lesions,Blight
+Maize,Stem,18.33,58.11,47.07,Spots,Curling,Mosaic Virus
+Mustard,Stem,23.34,62.47,45.0,None,None,Healthy
+Wheat,Fruit,22.68,73.08,32.21,Mold,Decay,Mosaic Virus
+Cotton,Leaves,12.66,80.72,40.46,Mold,Curling,Powdery Mildew
+Mustard,Leaves,22.28,74.87,76.26,Spots,Necrosis,Rust
+Barley,Leaves,21.68,79.54,65.66,Wilting,Rust,Rust
+Cotton,Fruit,32.87,35.98,33.68,None,None,Healthy
+Mustard,Leaves,15.4,37.28,62.62,None,None,Healthy
+Soybean,Fruit,25.06,53.2,30.51,Stunting,Curling,Mosaic Virus
+Maize,Stem,22.28,61.06,15.37,Mold,Necrosis,Powdery Mildew
+Wheat,Fruit,31.61,55.28,49.68,Mold,Curling,Mosaic Virus
+Soybean,Leaves,19.81,86.3,43.64,Yellowing,Necrosis,Leaf Spot
+Groundnut,Leaves,22.37,40.86,31.6,None,None,Healthy
+Wheat,Stem,28.12,87.12,77.15,Yellowing,Rust,Blight
+Barley,Leaves,27.57,82.3,62.73,Spots,Rust,Leaf Spot
+Barley,Leaves,12.72,100.0,56.97,Spots,Rust,Rust
+Wheat,Leaves,18.87,91.66,67.88,Spots,Decay,Rust
+Cotton,Stem,17.44,70.95,43.24,None,None,Healthy
+Wheat,Fruit,32.35,48.39,72.23,Stunting,Necrosis,Mosaic Virus
+Groundnut,Root,17.88,100.0,96.02,Wilting,Decay,Root Rot
+Soybean,Leaves,13.42,86.73,60.93,Spots,Rust,Rust
+Barley,Stem,14.93,72.27,18.3,Mold,Curling,Powdery Mildew
+Maize,Root,31.23,94.38,73.05,Yellowing,Decay,Root Rot
+Groundnut,Root,11.78,95.39,77.93,Yellowing,Decay,Root Rot
+Sugarcane,Leaves,38.04,89.07,85.57,Mold,Lesions,Blight
+Sugarcane,Leaves,19.73,64.3,57.18,Spots,Necrosis,Leaf Spot
+Potato,Stem,26.47,83.54,41.72,Mold,Curling,Powdery Mildew
+Mustard,Leaves,26.08,63.45,30.37,None,None,Healthy
+Potato,Leaves,36.52,75.44,20.77,None,None,Healthy
+Sugarcane,Leaves,18.46,71.63,67.11,Mold,Lesions,Leaf Spot
+Mustard,Leaves,25.79,77.11,34.95,Wilting,Necrosis,Leaf Spot
+Cotton,Fruit,34.42,39.63,54.58,Stunting,Curling,Mosaic Virus
+Mustard,Leaves,25.74,46.9,22.25,Mold,Curling,Powdery Mildew
+Mustard,Leaves,25.99,72.25,53.54,Spots,Necrosis,Leaf Spot
+Maize,Root,14.82,97.68,78.31,Wilting,Decay,Root Rot
+Mustard,Stem,28.18,49.17,64.83,None,None,Healthy
+Sugarcane,Leaves,25.95,74.42,59.18,Spots,Necrosis,Leaf Spot
+Wheat,Leaves,27.03,33.48,46.22,None,None,Healthy
+Potato,Leaves,22.71,50.23,50.75,None,None,Healthy
+Barley,Stem,30.21,80.56,97.6,Yellowing,Lesions,Blight
+Soybean,Leaves,25.47,100.0,62.68,Spots,Rust,Rust
+Maize,Leaves,20.74,76.1,46.6,Stunting,Necrosis,Powdery Mildew
+Maize,Leaves,26.59,64.04,34.57,Wilting,Decay,Powdery Mildew
+Maize,Leaves,29.2,68.42,47.05,None,None,Healthy
+Barley,Leaves,24.6,76.73,41.44,Mold,Decay,Powdery Mildew
+Wheat,Leaves,21.11,62.15,70.52,Spots,Necrosis,Leaf Spot
+Potato,Leaves,20.71,55.6,53.37,None,None,Healthy
+Cotton,Leaves,27.32,97.73,68.5,Stunting,Lesions,Blight
+Sugarcane,Leaves,20.49,67.95,9.0,Yellowing,Curling,Powdery Mildew
+Sugarcane,Leaves,26.8,57.86,38.85,None,None,Healthy
+Sugarcane,Leaves,21.81,55.2,38.12,None,None,Healthy
+Rice,Leaves,26.33,84.57,73.77,Yellowing,Lesions,Blight
+Sugarcane,Leaves,13.47,73.43,37.45,None,None,Healthy
+Potato,Leaves,35.35,47.05,49.83,None,None,Healthy
+Barley,Leaves,27.13,67.79,26.81,None,None,Healthy
+Maize,Stem,23.04,92.64,72.31,Spots,Rust,Rust
+Groundnut,Leaves,36.03,62.82,34.25,Stunting,Curling,Mosaic Virus
+Groundnut,Leaves,25.11,39.42,43.61,None,None,Healthy
+Barley,Leaves,22.51,88.76,64.81,Mold,Rust,Rust
+Maize,Leaves,22.9,70.73,35.51,Mold,Curling,Powdery Mildew
+Soybean,Leaves,18.64,100.0,38.24,Spots,Necrosis,Leaf Spot
+Barley,Stem,24.99,74.85,31.87,Stunting,Necrosis,Mosaic Virus
+Potato,Leaves,14.24,68.6,90.08,Spots,Decay,Rust
+Soybean,Leaves,29.53,57.55,56.18,None,None,Healthy
+Sugarcane,Leaves,18.96,69.41,83.93,Mold,Rust,Rust
+Barley,Leaves,19.17,91.47,87.68,Yellowing,Lesions,Blight
+Wheat,Leaves,28.81,66.21,24.6,None,None,Healthy
+Barley,Leaves,23.32,83.96,52.98,Spots,Necrosis,Leaf Spot
+Potato,Leaves,18.22,30.42,30.47,None,None,Healthy
+Groundnut,Root,24.0,76.43,71.26,Spots,Decay,Root Rot
+Sugarcane,Leaves,19.19,73.81,70.34,Spots,Rust,Leaf Spot
+Barley,Leaves,16.96,62.98,31.78,None,None,Healthy
+Mustard,Leaves,30.28,42.59,54.28,None,None,Healthy
+Groundnut,Leaves,16.14,63.88,40.26,None,None,Healthy
+Wheat,Leaves,29.77,49.35,71.5,None,None,Healthy
+Soybean,Leaves,28.54,51.95,34.68,None,None,Healthy
+Soybean,Root,31.57,70.93,91.19,Wilting,Lesions,Root Rot
+Maize,Leaves,30.18,37.58,51.07,None,None,Healthy
+Mustard,Leaves,15.18,62.75,31.86,None,None,Healthy
+Mustard,Leaves,11.15,86.25,53.9,Spots,Rust,Rust
+Soybean,Leaves,30.16,60.98,17.54,Mold,Curling,Powdery Mildew
+Sugarcane,Leaves,17.59,72.39,63.49,None,None,Healthy
+Sugarcane,Stem,32.04,59.27,43.95,Stunting,Curling,Mosaic Virus
+Potato,Root,19.98,88.65,75.84,Wilting,Decay,Root Rot
+Sugarcane,Leaves,21.63,78.69,61.49,None,None,Healthy
+Groundnut,Leaves,19.59,100.0,79.31,Spots,Rust,Rust
+Barley,Fruit,30.08,66.7,62.37,Stunting,Decay,Mosaic Virus
+Soybean,Root,14.69,100.0,71.96,Wilting,Decay,Root Rot
+Barley,Leaves,22.22,91.68,73.26,Yellowing,Lesions,Blight
+Barley,Leaves,29.71,89.85,61.59,Spots,Necrosis,Leaf Spot
+Cotton,Leaves,33.42,71.65,41.02,None,None,Healthy
+Wheat,Leaves,24.4,51.34,47.11,None,None,Healthy
+Potato,Leaves,21.29,78.49,59.69,Spots,Rust,Rust
+Mustard,Leaves,19.27,64.51,59.27,None,None,Healthy
+Soybean,Leaves,33.37,47.0,34.24,None,None,Healthy
+Groundnut,Fruit,23.53,82.79,98.53,Yellowing,Lesions,Blight
+Groundnut,Leaves,23.98,84.51,78.63,Yellowing,Lesions,Blight
+Soybean,Fruit,25.72,47.64,44.25,Stunting,Curling,Mosaic Virus
+Groundnut,Leaves,29.2,46.56,49.51,None,None,Healthy
+Wheat,Leaves,34.06,39.64,37.24,None,None,Healthy
+Sugarcane,Leaves,31.75,45.88,28.88,None,None,Healthy
+Cotton,Fruit,20.26,35.01,40.35,None,None,Healthy
+Maize,Leaves,22.91,79.22,73.99,Yellowing,Lesions,Blight
+Mustard,Leaves,28.22,99.4,88.55,Yellowing,Curling,Blight
+Mustard,Leaves,25.31,43.83,26.49,None,None,Healthy
+Maize,Stem,23.39,78.45,43.63,Mold,Curling,Powdery Mildew
+Groundnut,Leaves,30.07,79.19,67.71,Yellowing,Lesions,Blight
+Maize,Leaves,32.12,70.92,40.91,Mold,Curling,Powdery Mildew
+Soybean,Leaves,10.43,80.05,80.48,Spots,Rust,Rust
+Rice,Leaves,27.36,71.73,40.85,Mold,Curling,Powdery Mildew
+Barley,Fruit,29.53,38.09,44.5,Stunting,Curling,Mosaic Virus
+Barley,Leaves,28.33,57.11,51.52,None,None,Healthy
+Barley,Leaves,38.39,41.44,59.95,None,None,Healthy
+Wheat,Stem,16.79,79.44,68.58,Spots,Necrosis,Leaf Spot
+Maize,Leaves,34.38,58.15,32.16,None,None,Healthy
+Potato,Fruit,17.88,65.82,57.09,None,None,Healthy
+Sugarcane,Leaves,19.89,63.27,37.52,None,None,Healthy
+Sugarcane,Leaves,20.48,54.96,60.64,None,None,Healthy
+Cotton,Stem,24.98,54.01,33.71,Mold,Curling,Powdery Mildew
+Soybean,Leaves,26.4,49.79,45.34,Mold,Curling,Powdery Mildew
+Barley,Fruit,24.48,51.58,63.85,None,None,Healthy
+Cotton,Leaves,30.23,44.46,61.73,None,None,Healthy
+Potato,Leaves,27.06,100.0,72.8,Wilting,Lesions,Blight
+Potato,Fruit,30.89,59.87,58.04,None,None,Healthy
+Cotton,Leaves,27.68,44.62,36.18,None,None,Healthy
+Potato,Fruit,27.03,65.11,25.23,Stunting,Curling,Powdery Mildew
+Cotton,Fruit,22.31,88.06,88.3,Mold,Rust,Rust
+Cotton,Leaves,11.93,89.84,67.21,Spots,Rust,Rust
+Cotton,Fruit,24.29,42.3,60.14,Stunting,Curling,Mosaic Virus
+Sugarcane,Leaves,30.53,73.89,35.74,Spots,Necrosis,Leaf Spot
+Soybean,Stem,21.09,46.24,27.11,Stunting,Curling,Powdery Mildew
+Sugarcane,Leaves,16.4,64.69,32.47,None,None,Healthy
+Wheat,Leaves,26.78,90.94,70.35,Wilting,Lesions,Blight
+Maize,Fruit,19.31,95.18,56.34,Spots,Rust,Rust
+Cotton,Leaves,22.69,52.05,10.98,Stunting,Curling,Powdery Mildew
+Maize,Leaves,29.34,61.61,60.38,None,None,Healthy
+Potato,Leaves,30.04,59.27,57.53,None,None,Healthy
+Rice,Stem,24.96,52.65,53.54,None,None,Healthy
+Sugarcane,Root,16.35,100.0,100.0,Wilting,Decay,Root Rot
+Cotton,Leaves,28.13,97.52,72.04,Stunting,Curling,Blight
+Wheat,Leaves,15.96,79.64,69.4,Spots,Necrosis,Leaf Spot
+Cotton,Leaves,20.05,64.01,60.35,Spots,Necrosis,Leaf Spot
+Barley,Stem,21.71,98.46,79.21,Spots,Rust,Rust
+Wheat,Leaves,25.51,52.56,27.61,Mold,Curling,Powdery Mildew
+Groundnut,Leaves,28.48,83.34,50.98,Spots,Lesions,Blight
+Wheat,Root,28.2,100.0,90.47,Wilting,Decay,Root Rot
+Mustard,Fruit,33.06,64.51,45.49,Stunting,Necrosis,Mosaic Virus
+Maize,Fruit,34.77,74.44,64.44,Yellowing,Lesions,Blight
+Sugarcane,Leaves,21.03,57.51,50.0,None,None,Healthy
+Potato,Leaves,24.27,27.73,35.95,None,None,Healthy
+Groundnut,Stem,18.24,79.1,57.81,Spots,Necrosis,Leaf Spot
+Cotton,Leaves,17.79,90.27,73.07,Stunting,Decay,Rust
+Mustard,Leaves,35.46,55.2,58.78,None,None,Healthy
+Sugarcane,Leaves,16.31,96.11,72.67,Spots,Rust,Rust
+Mustard,Leaves,23.72,78.54,55.33,Yellowing,Lesions,Blight
+Barley,Leaves,19.32,68.36,39.6,None,None,Healthy
+Barley,Fruit,29.76,37.65,45.51,Stunting,Necrosis,Mosaic Virus
+Mustard,Leaves,16.04,67.85,38.64,None,None,Healthy
+Cotton,Leaves,13.89,94.39,83.55,Spots,Rust,Rust
+Cotton,Leaves,21.28,60.77,38.06,None,None,Healthy
+Wheat,Leaves,23.31,43.39,56.87,None,None,Healthy
+Rice,Leaves,18.44,95.07,76.54,Spots,Necrosis,Rust
+Maize,Leaves,12.74,51.33,61.45,None,None,Healthy
+Rice,Fruit,29.35,42.43,18.77,None,None,Healthy
+Potato,Leaves,22.59,62.89,33.31,None,None,Healthy
+Soybean,Leaves,31.59,57.75,31.22,None,None,Healthy
+Mustard,Leaves,27.45,80.68,65.05,Yellowing,Lesions,Blight
+Cotton,Leaves,23.1,41.56,24.71,Mold,Curling,Powdery Mildew
+Cotton,Leaves,20.71,97.73,73.63,Mold,Rust,Rust
+Cotton,Leaves,34.14,67.0,29.0,None,None,Healthy
+Sugarcane,Leaves,32.3,72.06,31.52,Stunting,Curling,Mosaic Virus
+Groundnut,Leaves,29.32,72.88,56.25,None,None,Healthy
+Groundnut,Leaves,22.88,66.53,66.85,None,None,Healthy
+Barley,Leaves,19.43,67.19,30.55,None,None,Healthy
+Maize,Fruit,16.62,67.99,49.28,None,None,Healthy
+Rice,Leaves,14.77,68.2,49.11,None,None,Healthy
+Barley,Root,19.38,86.37,77.9,Wilting,Rust,Root Rot
+Cotton,Leaves,17.75,44.52,25.32,None,None,Healthy
+Mustard,Leaves,22.47,48.96,36.83,Mold,Curling,Powdery Mildew
+Groundnut,Fruit,20.97,50.39,39.13,None,None,Healthy
+Rice,Leaves,25.56,86.48,59.61,Spots,Necrosis,Blight
+Maize,Leaves,35.51,48.86,43.86,None,None,Healthy
+Barley,Leaves,28.86,65.95,49.86,None,None,Healthy
+Maize,Fruit,28.01,61.63,39.86,Wilting,Decay,Powdery Mildew
+Mustard,Root,17.22,90.23,100.0,Wilting,Decay,Root Rot
+Rice,Leaves,29.59,48.36,60.11,None,None,Healthy
+Rice,Leaves,16.44,40.95,46.74,None,None,Healthy
+Rice,Leaves,26.88,97.1,62.95,Spots,Lesions,Leaf Spot
+Barley,Leaves,23.4,71.27,34.19,None,None,Healthy
+Groundnut,Leaves,16.71,59.04,60.62,None,None,Healthy
+Potato,Fruit,21.38,65.04,36.86,Stunting,Curling,Mosaic Virus
+Soybean,Leaves,26.17,39.69,41.57,None,None,Healthy
+Barley,Leaves,28.13,100.0,91.84,Yellowing,Decay,Blight
+Potato,Leaves,16.41,94.7,55.51,Spots,Curling,Rust
+Sugarcane,Leaves,23.59,52.72,26.12,Mold,Curling,Powdery Mildew
+Barley,Leaves,23.93,59.01,40.01,None,None,Healthy
+Potato,Leaves,22.06,79.32,59.23,None,None,Healthy
+Mustard,Leaves,28.46,79.41,64.07,Mold,Lesions,Blight
+Soybean,Leaves,31.17,45.9,49.57,None,None,Healthy
+Rice,Leaves,19.58,41.3,29.81,None,None,Healthy
+Cotton,Leaves,29.1,74.04,62.71,None,None,Healthy
+Soybean,Leaves,16.54,92.79,84.1,Spots,Lesions,Rust
+Soybean,Leaves,16.46,70.83,62.29,None,None,Healthy
+Rice,Leaves,22.34,74.32,56.27,Spots,Rust,Leaf Spot
+Potato,Leaves,28.4,38.61,46.84,None,None,Healthy
+Mustard,Fruit,20.22,92.92,67.04,Yellowing,Rust,Rust
+Cotton,Leaves,27.93,54.78,35.78,None,None,Healthy
+Maize,Fruit,26.52,39.34,48.99,Stunting,Curling,Mosaic Virus
+Rice,Leaves,23.87,56.08,61.83,None,None,Healthy
+Groundnut,Leaves,26.3,66.33,48.92,None,None,Healthy
+Barley,Leaves,17.39,83.08,58.44,Spots,Lesions,Rust
+Barley,Leaves,27.54,37.68,62.01,None,None,Healthy
+Wheat,Fruit,23.66,57.97,34.83,Stunting,Lesions,Mosaic Virus
+Sugarcane,Leaves,32.35,28.4,48.04,None,None,Healthy
+Wheat,Leaves,18.87,80.91,63.28,Spots,Necrosis,Leaf Spot
+Maize,Leaves,27.73,84.74,51.9,Yellowing,Necrosis,Leaf Spot
+Potato,Leaves,28.71,64.03,24.97,None,None,Healthy
+Mustard,Leaves,21.41,74.64,52.87,None,None,Healthy
+Sugarcane,Stem,28.74,73.72,42.75,Mold,Curling,Powdery Mildew
+Potato,Stem,22.31,54.59,38.97,Mold,Lesions,Powdery Mildew
+Sugarcane,Fruit,15.76,67.69,57.89,Mold,Decay,Leaf Spot
+Barley,Stem,25.51,65.67,36.92,Mold,Curling,Powdery Mildew
+Groundnut,Leaves,30.26,80.06,68.4,Yellowing,Lesions,Blight
+Wheat,Root,16.95,94.26,100.0,Stunting,Decay,Root Rot
+Mustard,Leaves,29.48,69.45,26.61,Yellowing,Curling,Powdery Mildew
+Rice,Fruit,27.85,69.64,56.81,Mold,Curling,Mosaic Virus
+Sugarcane,Leaves,25.05,76.46,46.95,None,None,Healthy
+Barley,Leaves,30.01,47.48,27.72,Mold,Decay,Powdery Mildew
+Sugarcane,Stem,24.22,68.47,35.62,None,None,Healthy
+Groundnut,Leaves,27.48,53.15,27.61,None,None,Healthy
+Wheat,Stem,24.27,42.69,55.19,None,None,Healthy
+Potato,Leaves,23.54,81.84,71.7,Yellowing,Lesions,Blight
+Sugarcane,Leaves,19.82,87.81,83.39,Mold,Lesions,Blight
+Mustard,Fruit,19.19,93.68,72.14,Spots,Rust,Rust
+Rice,Leaves,27.98,49.12,51.06,None,None,Healthy
+Maize,Stem,22.16,82.58,56.04,Spots,Necrosis,Leaf Spot
+Wheat,Leaves,12.94,94.09,36.22,Spots,Rust,Leaf Spot
+Maize,Root,18.23,100.0,75.55,Stunting,Rust,Root Rot
+Potato,Leaves,16.17,89.2,46.54,Spots,Lesions,Rust
+Cotton,Leaves,17.27,88.77,62.45,Mold,Rust,Rust
+Sugarcane,Root,20.39,87.15,100.0,Wilting,Lesions,Root Rot
+Soybean,Leaves,20.91,69.12,34.55,Spots,Necrosis,Leaf Spot
+Groundnut,Leaves,26.32,100.0,93.94,Yellowing,Lesions,Blight
+Soybean,Leaves,18.57,83.95,79.77,Yellowing,Rust,Rust
+Rice,Leaves,22.38,34.26,38.0,None,None,Healthy
+Barley,Leaves,26.7,91.93,71.71,Yellowing,Lesions,Blight
+Groundnut,Leaves,14.21,83.78,50.41,Spots,Rust,Rust
+Barley,Leaves,27.65,37.59,28.84,None,None,Healthy
+Mustard,Leaves,16.73,36.73,40.87,None,None,Healthy
+Sugarcane,Leaves,21.42,56.56,45.05,None,None,Healthy
+Barley,Fruit,27.82,67.14,61.61,Stunting,Decay,Mosaic Virus
+Barley,Stem,31.38,49.49,33.57,None,None,Healthy
+Wheat,Leaves,31.94,46.54,36.19,None,None,Healthy
+Groundnut,Stem,18.83,69.13,55.87,Mold,Curling,Powdery Mildew
+Soybean,Leaves,35.54,57.11,41.99,None,None,Healthy
+Groundnut,Leaves,25.69,91.83,44.82,Spots,Rust,Rust
+Potato,Leaves,30.16,56.12,52.95,None,None,Healthy
+Rice,Leaves,16.75,52.27,63.62,None,None,Healthy
+Cotton,Stem,25.64,93.34,46.87,Spots,Rust,Rust
+Sugarcane,Root,21.64,88.11,93.24,Wilting,Decay,Root Rot
+Groundnut,Leaves,32.82,56.72,65.06,None,None,Healthy
+Groundnut,Leaves,20.26,73.68,32.81,None,None,Healthy
+Mustard,Leaves,14.32,87.53,55.11,Spots,Necrosis,Leaf Spot
+Groundnut,Leaves,16.03,83.32,75.06,Spots,Rust,Rust
+Rice,Leaves,29.52,77.72,19.7,Mold,Curling,Powdery Mildew
+Soybean,Stem,23.34,44.52,64.33,None,None,Healthy
+Mustard,Root,22.71,94.47,100.0,Wilting,Decay,Root Rot
+Groundnut,Leaves,18.29,67.39,30.88,Stunting,Curling,Powdery Mildew
+Mustard,Leaves,32.82,47.65,39.31,Mold,Curling,Powdery Mildew
+Potato,Leaves,17.51,51.99,46.56,None,None,Healthy
+Barley,Leaves,26.1,92.39,69.61,Spots,Rust,Rust
+Rice,Leaves,25.21,77.93,91.14,Yellowing,Lesions,Blight
+Wheat,Leaves,17.98,63.98,38.86,None,None,Healthy
+Wheat,Fruit,29.46,54.84,47.86,None,None,Healthy
+Groundnut,Stem,36.75,53.81,71.24,Stunting,Curling,Mosaic Virus
+Barley,Leaves,18.4,57.1,40.64,None,None,Healthy
+Groundnut,Leaves,16.58,55.79,29.88,None,None,Healthy
+Potato,Leaves,22.29,76.49,76.07,Spots,Lesions,Rust
+Maize,Leaves,31.96,69.86,63.01,None,None,Healthy
+Wheat,Leaves,20.74,58.53,57.69,None,None,Healthy
+Soybean,Stem,18.99,57.21,56.43,Mold,Curling,Powdery Mildew
+Soybean,Leaves,29.71,72.02,58.66,Spots,Necrosis,Leaf Spot
+Soybean,Leaves,13.61,61.38,31.5,None,None,Healthy
+Groundnut,Stem,27.96,70.78,62.05,None,None,Healthy
+Groundnut,Fruit,23.4,59.0,34.9,None,None,Healthy
+Groundnut,Leaves,18.76,39.32,46.15,None,None,Healthy
+Barley,Leaves,22.67,64.76,30.39,Wilting,Necrosis,Powdery Mildew
+Sugarcane,Stem,27.11,67.29,67.43,None,None,Healthy
+Cotton,Stem,30.23,66.96,46.84,Mold,Curling,Powdery Mildew
+Potato,Leaves,29.58,63.78,58.09,None,None,Healthy
+Rice,Leaves,23.15,51.01,22.57,Mold,Decay,Powdery Mildew
+Groundnut,Fruit,30.2,50.19,39.94,Stunting,Curling,Mosaic Virus
+Rice,Stem,38.25,70.49,51.95,None,None,Healthy
+Soybean,Fruit,23.98,71.33,32.77,Mold,Rust,Powdery Mildew
+Wheat,Root,14.98,90.13,95.75,Wilting,Necrosis,Root Rot
+Maize,Leaves,27.42,69.05,38.72,None,None,Healthy
+Wheat,Leaves,34.42,73.22,39.09,None,None,Healthy
+Wheat,Leaves,24.78,83.93,19.04,Wilting,Curling,Powdery Mildew
+Rice,Leaves,14.9,77.64,75.74,Spots,Rust,Rust
+Sugarcane,Fruit,33.2,54.37,37.33,None,None,Healthy
+Mustard,Leaves,19.24,64.84,30.8,None,None,Healthy
+Wheat,Leaves,23.93,76.54,54.12,None,None,Healthy
+Rice,Fruit,24.64,95.03,55.31,Spots,Curling,Rust
+Potato,Fruit,30.5,50.62,55.63,None,None,Healthy
+Groundnut,Leaves,18.75,99.79,75.21,Spots,Curling,Rust
+Groundnut,Leaves,23.64,82.9,52.91,Yellowing,Lesions,Blight
+Barley,Leaves,19.21,71.52,52.48,None,None,Healthy
+Barley,Leaves,19.43,82.02,75.31,Mold,Lesions,Blight
+Mustard,Leaves,21.68,94.96,60.35,Stunting,Necrosis,Leaf Spot
+Wheat,Leaves,22.28,78.7,47.31,Yellowing,Curling,Powdery Mildew
+Soybean,Leaves,22.09,70.48,49.54,None,None,Healthy
+Groundnut,Leaves,22.05,55.97,35.61,None,None,Healthy
+Rice,Leaves,27.32,70.23,57.05,None,None,Healthy
+Mustard,Leaves,28.93,64.42,33.99,None,None,Healthy
+Wheat,Fruit,26.13,54.97,46.31,Mold,Curling,Powdery Mildew
+Cotton,Fruit,21.93,39.86,58.73,None,None,Healthy
+Wheat,Leaves,29.27,74.4,74.5,Spots,Lesions,Blight
+Soybean,Leaves,23.62,73.6,32.04,None,None,Healthy
+Rice,Leaves,29.55,38.32,35.96,None,None,Healthy
+Barley,Fruit,27.64,56.38,21.68,Mold,Curling,Powdery Mildew
+Sugarcane,Leaves,28.87,61.44,47.56,None,None,Healthy
+Maize,Root,22.38,99.73,76.83,Wilting,Decay,Root Rot
+Sugarcane,Stem,18.62,63.45,37.36,None,None,Healthy
+Cotton,Leaves,23.58,53.67,35.71,None,None,Healthy
+Potato,Root,17.92,95.64,100.0,Stunting,Rust,Root Rot
+Barley,Leaves,17.76,39.45,26.93,None,None,Healthy
+Cotton,Leaves,21.95,67.96,56.61,None,None,Healthy
+Soybean,Leaves,18.88,89.08,52.97,Yellowing,Rust,Rust
+Soybean,Fruit,36.68,47.56,64.57,Stunting,Curling,Mosaic Virus
+Potato,Leaves,26.04,51.09,32.52,None,None,Healthy
+Sugarcane,Root,13.51,78.81,85.35,Wilting,Decay,Root Rot
+Cotton,Leaves,20.52,86.92,87.09,Yellowing,Lesions,Blight
+Soybean,Leaves,25.03,44.09,57.79,None,None,Healthy
+Sugarcane,Leaves,33.19,43.11,57.84,None,None,Healthy
+Rice,Stem,20.2,62.55,46.69,None,None,Healthy
+Wheat,Leaves,18.51,76.76,59.33,None,None,Healthy
+Groundnut,Fruit,13.07,89.88,66.36,Spots,Rust,Rust
+Groundnut,Leaves,22.03,48.2,60.73,None,None,Healthy
+Sugarcane,Leaves,18.42,100.0,95.51,Yellowing,Lesions,Blight
+Wheat,Stem,25.36,56.91,40.79,None,None,Healthy
+Rice,Stem,27.6,65.88,41.71,Spots,Curling,Mosaic Virus
+Cotton,Leaves,25.17,70.24,50.6,Stunting,Curling,Mosaic Virus
+Wheat,Leaves,23.52,82.79,62.25,Spots,Lesions,Leaf Spot
+Groundnut,Stem,30.88,73.08,46.59,None,None,Healthy
+Maize,Leaves,19.87,62.11,48.21,None,None,Healthy
+Maize,Leaves,28.59,52.87,46.36,None,None,Healthy
+Cotton,Leaves,26.49,97.84,63.68,Wilting,Lesions,Blight
+Groundnut,Leaves,21.26,78.07,22.92,Mold,Lesions,Powdery Mildew
+Maize,Fruit,30.83,40.34,37.3,None,None,Healthy
+Groundnut,Leaves,29.2,57.84,50.13,None,None,Healthy
+Soybean,Leaves,18.64,61.92,49.16,None,None,Healthy
+Rice,Root,19.03,92.71,86.79,Wilting,Lesions,Root Rot
+Sugarcane,Leaves,26.0,74.26,41.76,Mold,Curling,Powdery Mildew
+Sugarcane,Leaves,25.04,84.81,68.67,Yellowing,Rust,Blight
+Wheat,Leaves,21.72,73.13,42.83,Spots,Rust,Rust
+Rice,Fruit,27.21,66.24,35.46,Stunting,Curling,Mosaic Virus
+Soybean,Leaves,19.55,41.28,38.6,None,None,Healthy
+Wheat,Leaves,25.44,77.0,41.02,Spots,Necrosis,Leaf Spot
+Maize,Leaves,33.02,69.7,60.02,None,None,Healthy
+Sugarcane,Leaves,36.06,48.11,55.05,None,None,Healthy
+Maize,Leaves,27.89,74.71,21.73,Mold,Curling,Powdery Mildew
+Soybean,Root,10.2,86.14,94.56,Stunting,Lesions,Root Rot
+Maize,Leaves,19.71,85.61,51.23,Spots,Rust,Rust
+Soybean,Leaves,27.41,57.8,48.7,None,None,Healthy
+Cotton,Leaves,24.57,65.68,25.74,None,None,Healthy
+Cotton,Leaves,28.7,58.2,31.32,None,None,Healthy
+Mustard,Leaves,19.7,61.56,30.98,None,None,Healthy
+Cotton,Leaves,22.82,64.33,76.51,Spots,Necrosis,Leaf Spot
+Soybean,Leaves,20.32,79.48,51.26,Spots,Necrosis,Leaf Spot
+Soybean,Leaves,22.53,54.48,34.65,Mold,Curling,Powdery Mildew
+Mustard,Leaves,17.86,71.29,43.85,Spots,Lesions,Rust
+Potato,Stem,22.54,77.77,43.13,None,None,Healthy
+Sugarcane,Stem,26.87,90.39,55.41,Mold,Lesions,Blight
+Rice,Leaves,14.11,68.97,39.43,None,None,Healthy
+Wheat,Leaves,15.91,45.03,31.06,None,None,Healthy
+Cotton,Leaves,21.91,98.42,50.77,Spots,Rust,Rust
+Groundnut,Stem,37.53,74.5,62.91,Stunting,Curling,Mosaic Virus
+Sugarcane,Leaves,29.08,75.52,66.88,Yellowing,Lesions,Blight
+Barley,Leaves,20.12,86.02,81.38,Spots,Rust,Rust
+Wheat,Leaves,24.15,70.96,36.36,Mold,Curling,Powdery Mildew
+Groundnut,Root,18.96,91.59,88.72,Wilting,Rust,Root Rot
+Mustard,Leaves,22.08,88.21,79.72,Spots,Necrosis,Rust
+Potato,Leaves,23.82,92.87,56.52,Yellowing,Rust,Rust
+Mustard,Stem,31.36,95.44,85.62,Yellowing,Lesions,Blight
+Rice,Leaves,23.29,36.5,32.35,None,None,Healthy
+Cotton,Stem,26.85,67.76,43.97,Mold,Curling,Powdery Mildew
+Barley,Leaves,20.84,43.51,34.38,None,None,Healthy
+Groundnut,Leaves,36.22,56.05,59.69,None,None,Healthy
+Rice,Leaves,26.13,87.76,72.62,Mold,Lesions,Blight
+Wheat,Leaves,21.35,72.74,51.29,Spots,Lesions,Leaf Spot
+Maize,Leaves,27.61,59.84,56.86,None,None,Healthy
+Potato,Leaves,16.07,89.16,49.21,Spots,Rust,Rust
+Maize,Leaves,16.74,91.64,57.95,Mold,Rust,Rust
+Mustard,Leaves,33.27,59.33,41.93,None,None,Healthy
+Mustard,Stem,18.54,75.01,75.49,Spots,Rust,Rust
+Soybean,Root,11.56,91.86,77.56,Spots,Decay,Root Rot
+Soybean,Stem,36.75,65.74,40.82,Stunting,Curling,Mosaic Virus
+Barley,Leaves,24.4,46.08,60.06,None,None,Healthy
+Mustard,Root,14.83,92.7,77.37,Stunting,Lesions,Root Rot
+Cotton,Leaves,28.05,75.24,58.74,None,None,Healthy
+Soybean,Leaves,28.07,65.08,41.86,Wilting,Curling,Powdery Mildew
+Wheat,Leaves,25.15,89.64,52.96,Spots,Rust,Rust
+Maize,Leaves,20.8,64.65,43.57,Mold,Curling,Powdery Mildew
+Barley,Leaves,21.76,73.45,57.08,None,None,Healthy
+Cotton,Leaves,19.96,63.25,34.37,None,None,Healthy
+Soybean,Leaves,20.17,79.1,74.07,Spots,Decay,Blight
+Barley,Leaves,25.21,63.19,47.43,Spots,Lesions,Powdery Mildew
+Rice,Root,18.21,91.33,71.28,Yellowing,Decay,Root Rot
+Groundnut,Leaves,20.45,30.56,46.77,None,None,Healthy
+Mustard,Leaves,23.56,63.0,26.93,None,None,Healthy
+Barley,Leaves,19.5,86.45,46.36,Mold,Decay,Powdery Mildew
+Sugarcane,Leaves,29.3,57.69,36.26,None,None,Healthy
+Rice,Leaves,27.61,59.24,31.1,None,None,Healthy
+Maize,Leaves,28.56,60.91,46.89,Mold,Necrosis,Mosaic Virus
+Maize,Fruit,32.02,39.55,33.85,None,None,Healthy
+Wheat,Leaves,21.24,90.06,72.84,Spots,Necrosis,Leaf Spot
+Mustard,Leaves,27.05,71.25,33.01,None,None,Healthy
+Potato,Leaves,15.32,68.01,45.16,Spots,Decay,Rust
+Cotton,Leaves,27.91,71.24,46.21,Mold,Curling,Powdery Mildew
+Soybean,Leaves,23.79,38.92,33.18,None,None,Healthy
+Mustard,Root,23.92,87.8,83.16,Wilting,Lesions,Root Rot
+Mustard,Leaves,27.35,72.08,29.86,None,None,Healthy
+Wheat,Leaves,29.16,44.89,37.0,Mold,Curling,Powdery Mildew
+Groundnut,Leaves,29.38,77.4,91.45,Yellowing,Lesions,Blight
+Soybean,Leaves,25.25,78.9,59.46,Mold,Curling,Powdery Mildew
+Potato,Leaves,25.28,55.46,40.49,Mold,Curling,Powdery Mildew
+Barley,Root,20.55,95.14,91.02,Wilting,Decay,Root Rot
+Wheat,Leaves,28.83,72.09,53.73,None,None,Healthy
+Groundnut,Leaves,29.69,36.99,50.5,None,None,Healthy
+Barley,Root,14.66,100.0,97.95,Wilting,Decay,Root Rot
+Groundnut,Leaves,22.5,65.68,38.33,None,None,Healthy
+Sugarcane,Leaves,20.13,45.11,32.59,None,None,Healthy
+Potato,Leaves,17.1,70.92,12.39,Mold,Curling,Powdery Mildew
+Potato,Stem,32.72,53.9,35.02,None,None,Healthy
+Wheat,Leaves,25.63,86.82,76.33,Mold,Necrosis,Leaf Spot
+Groundnut,Leaves,19.67,82.1,59.72,Spots,Rust,Rust
+Potato,Fruit,34.02,51.04,57.55,None,None,Healthy
+Mustard,Leaves,25.14,76.32,32.17,Spots,Necrosis,Leaf Spot
+Wheat,Leaves,22.49,51.66,62.98,None,None,Healthy
+Cotton,Leaves,28.62,63.16,29.71,None,None,Healthy
+Barley,Leaves,24.99,41.23,29.61,None,None,Healthy
+Cotton,Leaves,20.09,99.19,36.68,Spots,Necrosis,Leaf Spot
+Barley,Leaves,23.07,65.85,37.39,Spots,Curling,Powdery Mildew
+Maize,Leaves,15.24,69.62,44.99,None,None,Healthy
+Groundnut,Leaves,19.23,74.35,55.98,None,None,Healthy
+Barley,Leaves,21.34,72.95,56.7,Mold,Necrosis,Blight
+Mustard,Leaves,26.98,67.76,50.72,Spots,Curling,Powdery Mildew
+Soybean,Leaves,27.78,48.06,48.45,None,None,Healthy
+Rice,Leaves,12.66,87.5,53.54,Spots,Rust,Rust
+Sugarcane,Stem,35.14,68.14,33.81,Stunting,Curling,Mosaic Virus
+Barley,Leaves,33.43,34.89,50.05,None,None,Healthy
+Mustard,Leaves,25.23,86.35,58.45,Spots,Necrosis,Leaf Spot
+Groundnut,Leaves,20.78,62.9,59.41,None,None,Healthy
+Potato,Leaves,18.64,67.98,42.74,None,None,Healthy
+Rice,Leaves,25.91,59.29,56.6,None,None,Healthy
+Rice,Leaves,26.34,93.92,55.32,Spots,Necrosis,Leaf Spot
+Cotton,Leaves,27.69,79.96,60.12,Yellowing,Lesions,Blight
+Barley,Fruit,19.79,46.08,28.72,Stunting,Curling,Powdery Mildew
+Cotton,Leaves,24.82,74.51,53.19,Wilting,Curling,Powdery Mildew
+Groundnut,Leaves,20.61,100.0,54.49,Yellowing,Rust,Blight
+Barley,Leaves,27.73,68.53,30.11,None,None,Healthy
+Sugarcane,Leaves,22.36,67.38,61.51,None,None,Healthy
+Soybean,Leaves,17.57,49.4,36.83,None,None,Healthy
+Mustard,Leaves,28.53,69.79,45.71,Mold,Rust,Powdery Mildew
+Sugarcane,Leaves,24.75,45.51,40.39,None,None,Healthy
+Soybean,Stem,36.07,76.82,48.23,Mold,Curling,Mosaic Virus
+Cotton,Leaves,24.51,68.44,29.89,None,None,Healthy
+Maize,Stem,23.58,52.65,39.98,Mold,Curling,Powdery Mildew
+Mustard,Leaves,29.55,72.48,42.87,None,None,Healthy
+Potato,Leaves,24.55,55.68,42.05,None,None,Healthy
+Maize,Leaves,17.79,46.26,42.32,None,None,Healthy
+Barley,Fruit,31.45,66.55,39.41,Stunting,Lesions,Mosaic Virus
+Soybean,Leaves,26.17,61.0,51.01,None,None,Healthy
+Potato,Leaves,25.88,40.93,42.06,None,None,Healthy
+Sugarcane,Leaves,18.07,96.4,49.94,Spots,Rust,Rust
+Rice,Leaves,31.73,37.46,37.78,None,None,Healthy
+Barley,Leaves,23.91,34.5,54.61,None,None,Healthy
+Rice,Leaves,16.72,92.24,68.54,Yellowing,Rust,Rust
+Wheat,Fruit,26.03,55.69,34.89,Stunting,Curling,Mosaic Virus
+Rice,Stem,25.86,53.85,57.18,Stunting,Lesions,Mosaic Virus
+Cotton,Leaves,31.88,56.54,63.26,None,None,Healthy
+Potato,Leaves,20.54,82.2,91.91,Spots,Rust,Rust
+Wheat,Fruit,27.1,34.14,24.97,None,None,Healthy
+Soybean,Leaves,27.11,67.03,62.69,None,None,Healthy
+Maize,Fruit,18.63,84.16,49.73,Stunting,Rust,Rust
+Sugarcane,Fruit,23.33,56.33,32.12,None,None,Healthy
+Sugarcane,Leaves,33.13,48.79,37.17,None,None,Healthy
+Potato,Leaves,29.75,81.03,74.99,Stunting,Curling,Blight
+Maize,Leaves,14.21,38.3,33.91,None,None,Healthy
+Maize,Leaves,24.25,72.06,28.92,Mold,Curling,Powdery Mildew
+Maize,Leaves,25.41,77.9,58.9,Spots,Lesions,Leaf Spot
+Mustard,Leaves,33.16,48.44,50.79,None,None,Healthy
+Sugarcane,Leaves,24.72,64.37,41.34,None,None,Healthy
+Sugarcane,Fruit,20.42,60.52,51.52,None,None,Healthy
+Groundnut,Root,24.05,76.04,100.0,Wilting,Necrosis,Root Rot
+Rice,Leaves,36.75,87.38,87.89,Yellowing,Lesions,Blight
+Maize,Leaves,26.67,51.92,49.68,None,None,Healthy
+Soybean,Leaves,23.21,76.46,59.48,None,None,Healthy
+Wheat,Leaves,29.76,67.04,42.77,None,None,Healthy
+Potato,Leaves,19.25,50.67,46.3,None,None,Healthy
+Cotton,Leaves,28.47,48.01,70.05,None,None,Healthy
+Rice,Stem,24.67,92.71,75.78,Yellowing,Decay,Blight
+Sugarcane,Stem,15.9,45.4,58.59,None,None,Healthy
+Groundnut,Leaves,15.31,79.58,73.41,Wilting,Rust,Rust
+Sugarcane,Stem,18.5,74.28,68.36,Stunting,Lesions,Rust
+Maize,Leaves,22.0,61.9,64.27,None,None,Healthy
+Wheat,Fruit,22.0,69.24,50.37,None,None,Healthy
+Soybean,Leaves,26.79,70.78,42.23,Yellowing,Rust,Leaf Spot
+Soybean,Leaves,21.8,84.78,78.53,Spots,Rust,Rust
+Maize,Fruit,24.92,75.22,51.35,Stunting,Curling,Mosaic Virus
+Groundnut,Leaves,24.58,100.0,75.5,Spots,Rust,Leaf Spot
+Maize,Leaves,16.52,80.52,74.17,Spots,Rust,Rust
+Barley,Leaves,22.54,44.65,29.03,None,None,Healthy
+Wheat,Leaves,17.67,96.34,87.75,Yellowing,Necrosis,Blight
+Sugarcane,Fruit,21.81,51.85,48.67,Stunting,Curling,Mosaic Virus
+Maize,Leaves,23.01,44.69,27.4,None,None,Healthy
+Maize,Leaves,14.77,67.85,65.02,Spots,Rust,Rust
+Barley,Fruit,34.2,51.37,65.39,Yellowing,Curling,Mosaic Virus
+Potato,Stem,34.12,63.14,40.54,None,None,Healthy
+Wheat,Fruit,35.52,75.25,62.63,Yellowing,Lesions,Blight
+Mustard,Root,14.65,98.57,88.99,Yellowing,Curling,Root Rot
+Wheat,Leaves,34.98,36.46,43.59,None,None,Healthy
+Mustard,Leaves,29.18,94.29,91.78,Wilting,Lesions,Blight
+Groundnut,Leaves,27.65,100.0,77.86,Yellowing,Lesions,Blight
+Cotton,Leaves,29.79,84.01,42.11,Wilting,Rust,Powdery Mildew
+Mustard,Leaves,17.04,57.78,42.85,Mold,Necrosis,Powdery Mildew
+Maize,Leaves,14.1,72.26,84.38,Spots,Rust,Rust
+Potato,Leaves,21.15,57.12,54.69,None,None,Healthy
+Mustard,Fruit,23.57,47.16,54.54,Stunting,Curling,Mosaic Virus
+Maize,Leaves,26.88,75.04,60.97,None,None,Healthy
+Rice,Leaves,24.26,70.14,49.92,Mold,Lesions,Powdery Mildew
+Wheat,Leaves,32.08,47.94,42.94,None,None,Healthy
+Mustard,Leaves,23.74,97.55,41.45,Mold,Necrosis,Leaf Spot
+Barley,Leaves,24.94,96.42,98.05,Yellowing,Lesions,Blight
+Sugarcane,Leaves,28.71,44.06,27.83,Mold,Curling,Powdery Mildew
+Mustard,Leaves,19.6,77.68,21.13,Mold,Lesions,Powdery Mildew
+Cotton,Fruit,27.55,65.93,31.21,Stunting,Rust,Mosaic Virus
+Maize,Stem,17.67,72.86,55.64,Spots,Rust,Rust
+Groundnut,Leaves,19.84,71.4,47.8,Yellowing,Rust,Rust
+Cotton,Fruit,20.31,78.0,71.98,Stunting,Rust,Blight
+Mustard,Leaves,24.98,72.2,38.8,None,None,Healthy
+Maize,Leaves,13.13,82.4,83.91,Spots,Rust,Rust
+Maize,Leaves,20.14,51.31,27.24,None,None,Healthy
+Wheat,Root,15.6,99.66,71.12,Spots,Decay,Root Rot
+Mustard,Leaves,29.88,48.74,57.17,None,None,Healthy
+Mustard,Leaves,19.94,70.88,42.94,None,None,Healthy
+Mustard,Fruit,25.73,83.25,67.39,Yellowing,Lesions,Blight
+Wheat,Fruit,16.25,98.6,69.13,Spots,Necrosis,Rust
+Cotton,Leaves,25.37,87.65,74.08,Spots,Decay,Rust
+Rice,Leaves,19.12,54.05,53.72,None,None,Healthy
+Maize,Leaves,26.95,78.34,53.55,Spots,Lesions,Leaf Spot
+Rice,Fruit,27.68,37.79,42.82,Yellowing,Rust,Mosaic Virus
+Barley,Leaves,26.33,53.32,38.54,None,None,Healthy
+Rice,Fruit,28.74,86.02,67.24,Yellowing,Lesions,Blight
+Rice,Leaves,11.85,85.2,72.66,Wilting,Rust,Rust
+Soybean,Leaves,28.8,58.63,57.32,None,None,Healthy
+Mustard,Leaves,26.04,81.6,68.28,Spots,Necrosis,Leaf Spot
+Barley,Leaves,28.75,79.15,75.29,Yellowing,Lesions,Blight
+Rice,Fruit,22.19,76.23,78.44,Spots,Necrosis,Leaf Spot
+Sugarcane,Leaves,30.95,52.87,51.3,None,None,Healthy
+Wheat,Fruit,24.81,54.4,49.86,None,None,Healthy
+Maize,Leaves,29.19,96.33,73.94,Yellowing,Lesions,Blight
+Sugarcane,Root,17.7,93.66,100.0,Wilting,Necrosis,Root Rot
+Wheat,Stem,19.2,51.16,46.35,None,None,Healthy
+Sugarcane,Leaves,16.49,92.89,74.37,Spots,Necrosis,Leaf Spot
+Mustard,Leaves,32.34,47.85,41.9,None,None,Healthy
+Barley,Leaves,29.54,43.76,26.71,None,None,Healthy
+Potato,Leaves,17.24,65.18,33.54,None,None,Healthy
+Cotton,Fruit,27.08,44.59,46.01,Mold,Rust,Powdery Mildew
+Maize,Stem,17.52,52.05,59.48,None,None,Healthy
+Sugarcane,Fruit,31.06,40.64,32.46,None,None,Healthy
+Barley,Fruit,20.01,58.68,52.95,None,None,Healthy
+Maize,Leaves,29.15,60.59,57.1,Mold,Curling,Powdery Mildew
+Soybean,Leaves,15.84,81.29,71.51,Spots,Decay,Rust
+Barley,Leaves,21.99,87.27,55.65,Spots,Necrosis,Leaf Spot
+Maize,Root,21.11,90.88,88.46,Wilting,Lesions,Root Rot
+Groundnut,Leaves,15.82,55.46,35.87,None,None,Healthy
+Sugarcane,Fruit,27.09,47.01,53.63,Stunting,Curling,Mosaic Virus
+Wheat,Root,19.54,95.39,93.13,Spots,Decay,Root Rot
+Rice,Leaves,23.82,40.15,36.58,None,None,Healthy
+Rice,Leaves,28.47,30.64,27.23,None,None,Healthy
+Maize,Leaves,22.16,64.77,45.95,None,None,Healthy
+Wheat,Leaves,17.23,74.97,61.37,Mold,Lesions,Leaf Spot
+Barley,Root,22.85,82.49,80.83,Spots,Decay,Root Rot
+Potato,Root,25.93,92.44,93.93,Wilting,Curling,Root Rot
+Maize,Leaves,22.48,81.51,88.82,Spots,Rust,Rust
+Maize,Fruit,15.94,71.16,38.95,Spots,Lesions,Leaf Spot
+Mustard,Leaves,13.39,73.68,83.55,Spots,Decay,Rust
+Rice,Leaves,17.96,99.3,69.5,Spots,Rust,Rust
+Cotton,Leaves,21.15,61.89,49.68,Spots,Necrosis,Leaf Spot
+Rice,Leaves,21.82,86.84,86.8,Spots,Decay,Blight
+Mustard,Leaves,31.78,46.6,28.92,None,None,Healthy
+Barley,Leaves,23.63,79.44,49.88,Spots,Lesions,Leaf Spot
+Mustard,Leaves,28.33,90.63,65.83,Stunting,Necrosis,Leaf Spot
+Maize,Leaves,26.52,71.28,47.28,Wilting,Curling,Powdery Mildew
+Mustard,Leaves,32.06,97.11,67.88,Yellowing,Lesions,Blight
+Wheat,Stem,26.93,84.53,70.56,Yellowing,Lesions,Blight
+Maize,Leaves,18.91,51.64,25.78,None,None,Healthy
+Sugarcane,Leaves,18.45,75.59,58.97,Wilting,Rust,Rust
+Potato,Leaves,24.98,47.95,58.2,None,None,Healthy
+Groundnut,Leaves,28.4,49.79,30.59,Mold,Decay,Powdery Mildew
+Barley,Leaves,17.22,93.21,70.83,Mold,Necrosis,Leaf Spot
+Barley,Root,14.69,90.05,80.21,Wilting,Decay,Root Rot
+Groundnut,Leaves,31.8,50.04,49.45,None,None,Healthy
+Mustard,Fruit,23.99,86.28,63.47,Spots,Rust,Rust
+Mustard,Leaves,23.39,73.9,47.94,None,None,Healthy
+Sugarcane,Leaves,26.55,94.68,84.84,Mold,Rust,Blight
+Barley,Leaves,21.38,83.24,53.84,Spots,Necrosis,Leaf Spot
+Wheat,Leaves,23.94,52.16,28.94,None,None,Healthy
+Sugarcane,Leaves,26.2,76.13,44.68,None,None,Healthy
+Wheat,Root,14.32,82.97,83.46,Wilting,Decay,Root Rot
+Barley,Leaves,26.01,51.32,54.24,None,None,Healthy
+Barley,Fruit,19.42,37.35,66.08,None,None,Healthy
+Barley,Fruit,36.3,67.68,39.36,Spots,Curling,Mosaic Virus
+Rice,Root,13.86,94.84,76.23,Wilting,Decay,Root Rot
+Mustard,Leaves,22.73,79.49,74.07,Spots,Curling,Rust
+Cotton,Leaves,26.19,52.77,58.38,None,None,Healthy
+Mustard,Leaves,17.3,77.78,59.52,Spots,Lesions,Rust
+Groundnut,Leaves,25.23,94.14,58.25,Stunting,Lesions,Blight
+Barley,Leaves,20.08,54.2,25.78,None,None,Healthy
+Wheat,Leaves,21.94,89.88,66.05,Stunting,Rust,Blight
+Soybean,Leaves,23.35,47.44,30.38,Mold,Curling,Powdery Mildew
+Cotton,Leaves,20.62,69.43,53.81,None,None,Healthy
+Rice,Leaves,23.42,65.0,29.38,None,None,Healthy
+Mustard,Leaves,18.08,38.99,40.56,None,None,Healthy
+Groundnut,Root,20.73,94.97,89.29,Yellowing,Decay,Root Rot
+Mustard,Fruit,34.02,75.29,41.86,Stunting,Curling,Mosaic Virus
+Potato,Leaves,24.15,91.94,34.71,Mold,Rust,Leaf Spot
+Sugarcane,Leaves,31.42,48.57,49.34,None,None,Healthy
+Maize,Leaves,13.11,39.86,58.24,None,None,Healthy
+Cotton,Leaves,13.43,82.78,71.32,Spots,Rust,Rust
+Mustard,Leaves,25.46,77.45,35.63,None,None,Healthy
+Groundnut,Leaves,23.69,83.36,41.26,Spots,Rust,Rust
+Wheat,Leaves,26.74,80.27,65.08,Stunting,Rust,Leaf Spot
+Cotton,Leaves,25.21,73.21,70.82,Wilting,Curling,Leaf Spot
+Cotton,Leaves,14.78,63.0,53.6,Spots,Necrosis,Leaf Spot
+Soybean,Leaves,32.55,66.3,61.17,None,None,Healthy
+Cotton,Leaves,24.11,100.0,90.54,Stunting,Lesions,Blight
+Cotton,Fruit,11.81,100.0,78.12,Spots,Rust,Rust
+Wheat,Fruit,20.88,41.3,44.78,None,None,Healthy
+Cotton,Leaves,16.43,91.49,55.89,Spots,Necrosis,Leaf Spot
+Mustard,Leaves,30.49,52.35,45.12,None,None,Healthy
+Maize,Leaves,17.85,70.02,80.35,Yellowing,Rust,Rust
+Maize,Leaves,18.0,81.82,81.96,Spots,Rust,Rust
+Barley,Leaves,32.27,75.07,54.18,None,None,Healthy
+Groundnut,Leaves,26.57,72.67,45.54,None,None,Healthy
+Barley,Leaves,17.46,81.43,51.42,Mold,Curling,Powdery Mildew
+Groundnut,Leaves,21.22,41.44,37.01,Stunting,Curling,Powdery Mildew
+Groundnut,Fruit,28.99,48.99,55.34,Stunting,Lesions,Mosaic Virus
+Groundnut,Fruit,27.77,46.1,48.16,Yellowing,Decay,Mosaic Virus
+Maize,Stem,27.02,69.06,32.87,Spots,Necrosis,Leaf Spot
+Barley,Leaves,18.06,100.0,92.55,Yellowing,Lesions,Blight
+Wheat,Stem,22.31,100.0,73.77,Spots,Lesions,Rust
+Soybean,Root,20.71,100.0,80.88,Wilting,Decay,Root Rot
+Soybean,Leaves,27.15,85.04,50.13,Wilting,Necrosis,Leaf Spot
+Maize,Leaves,16.06,61.11,35.94,None,None,Healthy
+Barley,Leaves,15.43,73.14,45.01,None,None,Healthy
+Groundnut,Stem,13.5,68.79,69.38,Spots,Lesions,Rust
+Groundnut,Leaves,26.41,54.89,34.34,Mold,Curling,Powdery Mildew
+Mustard,Leaves,17.82,86.85,64.87,Spots,Rust,Rust
+Maize,Leaves,15.0,37.41,22.94,None,None,Healthy
+Groundnut,Leaves,24.56,39.08,43.12,None,None,Healthy
+Maize,Leaves,18.67,51.15,41.67,Stunting,Curling,Mosaic Virus
+Barley,Leaves,19.72,49.79,31.62,Mold,Curling,Mosaic Virus
+Soybean,Leaves,21.54,63.01,57.76,None,None,Healthy
+Mustard,Leaves,31.12,55.58,54.4,None,None,Healthy
+Barley,Fruit,21.87,96.89,56.42,Yellowing,Lesions,Blight
+Groundnut,Leaves,31.65,44.81,37.97,None,None,Healthy
+Potato,Leaves,24.86,58.73,40.68,None,None,Healthy
+Cotton,Leaves,28.23,82.53,77.84,Spots,Lesions,Blight
+Barley,Leaves,25.66,60.8,46.54,None,None,Healthy
+Wheat,Leaves,25.89,73.84,35.79,Wilting,Curling,Mosaic Virus
+Soybean,Stem,25.9,65.18,37.9,Mold,Curling,Powdery Mildew
+Soybean,Stem,23.56,62.22,46.82,Stunting,Curling,Mosaic Virus
+Groundnut,Leaves,24.32,97.93,92.63,Yellowing,Lesions,Blight
+Wheat,Fruit,29.47,43.69,30.37,None,None,Healthy
+Wheat,Leaves,21.76,34.37,48.56,None,None,Healthy
+Cotton,Fruit,19.74,89.42,45.28,Mold,Rust,Rust
+Groundnut,Fruit,23.93,71.22,69.39,Yellowing,Lesions,Blight
+Sugarcane,Stem,32.92,45.76,42.23,None,None,Healthy
+Sugarcane,Leaves,19.11,79.26,55.85,None,None,Healthy
+Potato,Leaves,31.5,48.03,40.66,None,None,Healthy
+Potato,Leaves,12.3,100.0,69.89,Spots,Necrosis,Rust
+Soybean,Stem,20.78,57.23,38.0,None,None,Healthy
+Groundnut,Leaves,30.1,51.46,32.33,None,None,Healthy
+Cotton,Leaves,25.35,52.22,40.48,None,None,Healthy
+Soybean,Leaves,24.99,65.2,57.51,Mold,Curling,Powdery Mildew
+Cotton,Leaves,25.0,92.38,65.62,Yellowing,Decay,Blight
+Cotton,Leaves,22.86,65.96,64.46,Spots,Lesions,Rust
+Wheat,Leaves,33.8,55.9,25.78,None,None,Healthy
+Wheat,Leaves,33.88,67.49,45.53,Wilting,Decay,Powdery Mildew
+Wheat,Fruit,21.2,53.56,35.14,None,None,Healthy
+Potato,Fruit,28.49,61.95,35.99,Mold,Curling,Powdery Mildew
+Sugarcane,Leaves,21.04,47.6,32.32,None,None,Healthy
+Groundnut,Leaves,21.77,50.31,35.34,None,None,Healthy
+Barley,Root,12.6,83.03,96.82,Wilting,Decay,Root Rot
+Sugarcane,Leaves,22.71,76.0,45.81,Spots,Rust,Rust
+Maize,Leaves,28.01,37.16,61.38,None,None,Healthy
+Maize,Root,16.43,95.33,95.39,Wilting,Decay,Root Rot
+Maize,Fruit,15.09,59.61,55.55,None,None,Healthy
+Soybean,Stem,18.15,55.97,51.07,None,None,Healthy
+Barley,Fruit,32.06,49.29,26.88,Stunting,Lesions,Mosaic Virus
+Cotton,Leaves,20.12,59.87,56.21,None,None,Healthy
+Groundnut,Leaves,25.99,63.47,57.62,None,None,Healthy
+Mustard,Root,20.59,84.61,73.07,Wilting,Lesions,Root Rot
+Groundnut,Fruit,29.46,76.07,77.06,Spots,Curling,Blight
+Mustard,Fruit,33.97,75.53,29.24,None,None,Healthy
+Cotton,Leaves,29.75,42.95,40.98,None,None,Healthy
+Maize,Stem,21.2,95.7,85.35,Yellowing,Lesions,Blight
+Rice,Leaves,24.07,65.75,76.37,Spots,Necrosis,Leaf Spot
+Wheat,Leaves,33.82,47.74,61.21,None,None,Healthy
+Soybean,Leaves,19.9,61.24,19.86,Mold,Curling,Powdery Mildew
+Soybean,Fruit,13.51,47.96,36.28,None,None,Healthy
+Potato,Leaves,23.8,98.54,87.03,Stunting,Decay,Blight
+Maize,Fruit,29.55,69.22,38.58,Stunting,Curling,Mosaic Virus
+Wheat,Leaves,34.32,35.71,39.89,None,None,Healthy
+Groundnut,Leaves,18.03,65.67,33.42,None,None,Healthy
+Sugarcane,Fruit,18.96,79.03,41.42,Spots,Necrosis,Leaf Spot
+Maize,Leaves,16.94,100.0,52.89,Spots,Decay,Leaf Spot
+Potato,Leaves,21.06,82.5,75.16,Spots,Rust,Rust
+Sugarcane,Root,18.18,79.61,84.07,Wilting,Curling,Root Rot
+Rice,Root,23.58,100.0,67.12,Wilting,Rust,Root Rot
+Wheat,Leaves,19.97,92.15,73.04,Spots,Rust,Rust
+Groundnut,Leaves,21.09,85.75,46.8,Spots,Decay,Leaf Spot
+Groundnut,Leaves,15.84,74.69,88.85,Spots,Necrosis,Rust
+Wheat,Leaves,24.17,45.42,25.4,Mold,Curling,Powdery Mildew
+Sugarcane,Leaves,21.62,81.51,76.06,Spots,Rust,Rust
+Cotton,Leaves,24.86,47.8,32.09,None,None,Healthy
+Maize,Stem,31.87,90.12,88.38,Yellowing,Lesions,Blight
+Mustard,Leaves,28.19,76.38,54.27,Wilting,Lesions,Blight
+Potato,Leaves,18.3,66.36,27.87,None,None,Healthy
+Mustard,Leaves,19.17,93.14,50.02,Spots,Rust,Leaf Spot
+Groundnut,Leaves,17.2,67.54,36.36,None,None,Healthy
+Soybean,Fruit,22.84,76.46,68.85,Spots,Curling,Rust
+Maize,Stem,34.51,72.05,36.25,Wilting,Lesions,Mosaic Virus
+Rice,Fruit,29.49,43.99,66.42,Stunting,Lesions,Mosaic Virus
+Wheat,Leaves,14.67,85.88,79.44,Spots,Lesions,Rust
+Rice,Fruit,14.77,63.4,44.79,None,None,Healthy
+Maize,Leaves,19.24,59.47,41.04,Spots,Curling,Powdery Mildew
+Cotton,Leaves,18.44,86.93,58.63,Spots,Lesions,Rust
+Barley,Stem,19.48,60.42,50.78,Mold,Decay,Powdery Mildew
+Soybean,Stem,23.04,52.24,34.64,None,None,Healthy
+Barley,Fruit,28.46,64.23,36.35,Mold,Curling,Powdery Mildew
+Soybean,Leaves,34.75,88.76,69.68,Yellowing,Lesions,Blight
+Potato,Leaves,17.8,89.65,32.78,Spots,Necrosis,Leaf Spot
+Sugarcane,Leaves,13.03,93.5,58.7,Mold,Rust,Rust
+Rice,Leaves,18.29,89.47,35.84,Spots,Rust,Leaf Spot
+Barley,Leaves,29.11,44.62,39.37,None,None,Healthy
+Sugarcane,Leaves,16.48,100.0,65.17,Spots,Rust,Leaf Spot
+Soybean,Leaves,27.66,59.65,29.67,None,None,Healthy
+Barley,Leaves,19.39,58.09,23.58,None,None,Healthy
+Groundnut,Leaves,31.22,46.49,65.67,None,None,Healthy
+Potato,Root,28.61,88.2,95.43,Spots,Decay,Root Rot
+Maize,Leaves,21.97,91.63,53.34,Spots,Rust,Leaf Spot
+Sugarcane,Stem,29.21,39.72,32.86,None,None,Healthy
+Barley,Root,18.17,97.67,67.59,Wilting,Lesions,Root Rot
+Groundnut,Leaves,21.09,84.46,24.86,Mold,Curling,Powdery Mildew
+Rice,Leaves,19.75,87.35,63.16,Stunting,Necrosis,Leaf Spot
+Mustard,Leaves,18.14,35.47,64.62,None,None,Healthy
+Groundnut,Leaves,25.2,83.29,85.88,Yellowing,Lesions,Blight
+Barley,Leaves,32.8,83.61,44.74,None,None,Healthy
+Groundnut,Stem,13.02,83.2,64.0,Spots,Rust,Rust
+Maize,Fruit,19.45,59.77,33.5,None,None,Healthy
+Barley,Leaves,29.27,74.81,50.13,None,None,Healthy
+Rice,Leaves,21.06,76.2,64.06,Stunting,Decay,Rust
+Rice,Fruit,28.47,63.97,55.5,None,None,Healthy
+Soybean,Leaves,26.03,39.92,59.71,None,None,Healthy
+Potato,Leaves,23.43,41.69,60.5,None,None,Healthy
+Sugarcane,Leaves,22.45,82.17,46.69,Spots,Rust,Rust
+Maize,Leaves,30.98,64.98,54.41,None,None,Healthy
+Wheat,Root,26.68,100.0,89.98,Wilting,Decay,Root Rot
+Soybean,Stem,18.71,89.49,87.18,Yellowing,Curling,Blight
+Mustard,Leaves,25.41,68.96,63.01,None,None,Healthy
+Wheat,Stem,14.92,91.7,52.82,Spots,Rust,Rust
+Wheat,Root,22.36,99.56,95.79,Wilting,Decay,Root Rot
+Mustard,Fruit,26.83,80.86,52.32,Stunting,Curling,Mosaic Virus
+Groundnut,Fruit,33.77,39.34,35.31,Stunting,Necrosis,Mosaic Virus
+Soybean,Leaves,20.8,83.1,68.54,Spots,Necrosis,Leaf Spot
+Maize,Fruit,42.59,52.24,31.97,Stunting,Decay,Mosaic Virus
+Barley,Leaves,10.26,84.73,71.28,Spots,Rust,Rust
+Wheat,Leaves,24.52,95.66,42.16,Spots,Necrosis,Leaf Spot
+Barley,Fruit,22.35,55.6,42.03,None,None,Healthy
+Cotton,Leaves,24.5,72.19,55.6,None,None,Healthy
+Rice,Stem,33.09,68.16,50.26,None,None,Healthy
+Maize,Fruit,32.91,46.61,45.05,Stunting,Curling,Mosaic Virus
+Cotton,Fruit,29.23,64.66,33.48,None,None,Healthy
+Potato,Leaves,30.62,43.12,42.98,None,None,Healthy
+Cotton,Leaves,27.83,67.63,40.84,None,None,Healthy
+Cotton,Leaves,37.75,49.73,53.2,None,None,Healthy
+Groundnut,Fruit,21.97,89.41,25.43,Mold,Curling,Powdery Mildew
+Soybean,Leaves,27.99,56.66,22.7,Mold,Curling,Powdery Mildew
+Rice,Leaves,22.32,56.28,29.41,None,None,Healthy
+Cotton,Leaves,14.99,65.23,71.79,Spots,Necrosis,Leaf Spot
+Groundnut,Leaves,22.03,45.96,34.47,None,None,Healthy
+Barley,Leaves,31.22,89.61,70.43,Yellowing,Lesions,Blight
+Groundnut,Leaves,17.68,82.08,35.36,Spots,Necrosis,Leaf Spot
+Cotton,Leaves,23.03,96.76,87.21,Yellowing,Lesions,Blight
+Soybean,Root,25.1,82.46,81.03,Wilting,Decay,Root Rot
+Groundnut,Leaves,12.61,85.21,86.43,Spots,Rust,Rust
+Rice,Leaves,29.19,100.0,75.99,Yellowing,Lesions,Blight
+Barley,Leaves,28.17,69.63,55.31,Stunting,Necrosis,Leaf Spot
+Groundnut,Leaves,27.3,82.61,56.29,Spots,Rust,Leaf Spot
+Maize,Stem,18.74,85.27,68.07,Stunting,Rust,Rust
+Barley,Leaves,21.7,72.33,13.36,Mold,Lesions,Powdery Mildew
+Maize,Leaves,18.07,75.52,50.17,Spots,Necrosis,Rust
+Maize,Fruit,36.22,73.86,41.06,Stunting,Decay,Mosaic Virus
+Potato,Fruit,34.48,48.22,48.27,Spots,Curling,Mosaic Virus
+Cotton,Leaves,19.05,91.79,51.95,Yellowing,Rust,Rust
+Maize,Root,14.53,97.24,67.82,Wilting,Decay,Root Rot
+Potato,Fruit,30.07,65.44,39.03,Stunting,Curling,Mosaic Virus
+Wheat,Leaves,15.19,49.37,64.64,None,None,Healthy
+Cotton,Leaves,24.66,77.56,42.51,Wilting,Curling,Powdery Mildew
+Barley,Fruit,26.85,42.89,57.79,None,None,Healthy
+Cotton,Leaves,34.32,49.33,49.21,None,None,Healthy
+Groundnut,Leaves,24.86,55.93,55.41,Mold,Curling,Powdery Mildew
+Maize,Leaves,24.19,50.8,24.52,Mold,Curling,Powdery Mildew
+Soybean,Leaves,12.36,82.77,47.28,Wilting,Rust,Rust
+Sugarcane,Fruit,22.22,64.04,35.14,Spots,Curling,Powdery Mildew
+Cotton,Leaves,18.31,77.22,42.03,Spots,Necrosis,Leaf Spot
+Sugarcane,Leaves,32.84,61.48,30.11,None,None,Healthy
+Wheat,Stem,21.97,63.67,51.14,Wilting,Curling,Powdery Mildew
+Mustard,Root,18.44,92.81,96.26,Wilting,Curling,Root Rot
+Groundnut,Leaves,19.8,67.48,31.96,Mold,Curling,Powdery Mildew
+Cotton,Leaves,22.43,42.65,22.91,Mold,Necrosis,Powdery Mildew
+Sugarcane,Leaves,22.56,90.6,73.29,Yellowing,Lesions,Blight
+Mustard,Root,23.83,99.11,100.0,Wilting,Decay,Root Rot
+Maize,Leaves,31.68,92.95,70.32,Yellowing,Lesions,Blight
+Wheat,Root,20.21,86.89,85.48,Yellowing,Necrosis,Root Rot
+Soybean,Fruit,29.21,47.51,45.52,Stunting,Lesions,Mosaic Virus
+Wheat,Leaves,19.43,99.35,61.81,Yellowing,Lesions,Blight
+Barley,Root,19.94,90.59,91.51,Mold,Decay,Root Rot
+Rice,Leaves,27.6,75.25,40.33,None,None,Healthy
+Wheat,Fruit,27.33,74.52,48.87,None,None,Healthy
+Mustard,Leaves,23.38,77.78,49.0,Mold,Curling,Powdery Mildew
+Groundnut,Leaves,18.41,66.08,33.72,None,None,Healthy
+Mustard,Stem,25.96,46.21,22.5,Yellowing,Decay,Powdery Mildew
+Mustard,Fruit,22.17,52.99,41.19,Mold,Curling,Powdery Mildew
+Wheat,Leaves,25.06,60.47,61.17,None,None,Healthy
+Sugarcane,Leaves,29.54,36.33,45.57,Stunting,Curling,Mosaic Virus
+Barley,Leaves,24.54,41.18,55.21,None,None,Healthy
+Cotton,Leaves,25.48,90.55,50.07,Mold,Lesions,Leaf Spot
+Cotton,Fruit,25.16,66.76,52.36,Wilting,Lesions,Mosaic Virus
+Maize,Leaves,23.89,85.68,79.23,Yellowing,Decay,Blight
+Barley,Fruit,29.37,44.15,34.58,Spots,Necrosis,Mosaic Virus
+Barley,Leaves,22.98,49.35,21.52,Mold,Curling,Powdery Mildew
+Wheat,Fruit,20.1,94.64,42.09,Stunting,Lesions,Leaf Spot
+Soybean,Stem,28.72,80.33,38.13,Mold,Lesions,Powdery Mildew
+Rice,Leaves,18.07,53.25,22.58,Mold,Lesions,Powdery Mildew
+Soybean,Leaves,26.81,93.39,65.53,Spots,Rust,Leaf Spot
+Groundnut,Leaves,22.32,67.73,48.5,None,None,Healthy
+Groundnut,Leaves,28.97,55.78,33.7,None,None,Healthy
+Maize,Leaves,35.61,67.9,37.74,None,None,Healthy
+Rice,Leaves,23.58,62.21,45.11,Stunting,Curling,Powdery Mildew
+Groundnut,Leaves,17.12,88.8,59.42,Spots,Rust,Rust
+Potato,Stem,24.55,78.31,67.14,Spots,Rust,Leaf Spot
+Wheat,Leaves,28.98,65.85,47.92,Mold,Curling,Powdery Mildew
+Groundnut,Leaves,25.83,65.53,53.22,None,None,Healthy
+Wheat,Leaves,19.58,55.81,52.29,None,None,Healthy
+Maize,Leaves,15.55,31.03,41.59,None,None,Healthy
+Rice,Leaves,29.43,74.29,33.84,None,None,Healthy
+Barley,Leaves,26.97,47.12,40.95,None,None,Healthy
+Sugarcane,Leaves,21.54,36.96,55.66,None,None,Healthy
+Rice,Root,21.54,86.32,66.27,Wilting,Decay,Root Rot
+Cotton,Leaves,20.3,96.13,94.71,Yellowing,Lesions,Blight
+Soybean,Leaves,21.27,46.27,37.65,None,None,Healthy
+Groundnut,Fruit,32.32,63.24,54.42,None,None,Healthy
+Cotton,Leaves,22.47,65.95,47.39,Spots,Rust,Rust
+Wheat,Leaves,20.16,94.57,99.87,Yellowing,Lesions,Blight
+Barley,Leaves,24.29,60.08,36.36,None,None,Healthy
+Soybean,Leaves,32.48,65.5,36.45,None,None,Healthy
+Groundnut,Leaves,21.97,82.19,61.51,Spots,Rust,Rust
+Potato,Stem,19.13,86.46,69.16,Spots,Decay,Leaf Spot
+Sugarcane,Leaves,30.81,92.95,92.68,Yellowing,Decay,Blight
+Potato,Leaves,27.25,79.65,27.85,Mold,Rust,Powdery Mildew
+Potato,Leaves,22.76,50.87,43.48,Stunting,Curling,Powdery Mildew
+Rice,Leaves,16.92,60.38,34.38,Mold,Necrosis,Powdery Mildew
+Wheat,Fruit,25.69,67.81,59.4,Mold,Curling,Mosaic Virus
+Mustard,Leaves,29.27,53.63,67.98,None,None,Healthy
+Cotton,Leaves,29.05,60.9,50.36,None,None,Healthy
+Soybean,Leaves,23.32,70.35,42.31,None,None,Healthy
+Groundnut,Stem,24.16,76.77,33.06,Mold,Lesions,Powdery Mildew
+Sugarcane,Leaves,25.78,87.62,46.34,Mold,Curling,Powdery Mildew
+Rice,Leaves,25.72,87.1,33.38,Spots,Necrosis,Leaf Spot
+Mustard,Leaves,26.43,92.66,51.15,Spots,Rust,Leaf Spot
+Cotton,Leaves,30.68,76.39,54.13,Yellowing,Rust,Blight
+Barley,Leaves,26.25,76.66,80.17,Spots,Necrosis,Leaf Spot
+Wheat,Stem,26.24,70.64,59.73,None,None,Healthy
+Groundnut,Leaves,18.25,62.87,44.01,None,None,Healthy
+Barley,Leaves,27.49,38.69,59.77,None,None,Healthy
+Potato,Leaves,28.86,48.26,43.01,None,None,Healthy
+Soybean,Leaves,22.73,34.95,54.98,None,None,Healthy
+Barley,Leaves,12.85,72.77,53.42,Wilting,Rust,Rust
+Groundnut,Leaves,32.94,91.74,44.32,Spots,Necrosis,Leaf Spot
+Maize,Leaves,25.26,69.15,47.23,None,None,Healthy
+Barley,Fruit,23.66,34.88,47.57,None,None,Healthy
+Barley,Fruit,34.37,67.93,50.82,Stunting,Necrosis,Mosaic Virus
+Rice,Leaves,23.95,71.6,52.48,Spots,Rust,Rust
+Soybean,Stem,32.49,35.48,40.24,None,None,Healthy
+Groundnut,Leaves,21.91,87.49,86.67,Spots,Decay,Blight
+Cotton,Leaves,22.16,94.3,60.15,Spots,Lesions,Rust
+Soybean,Stem,26.48,66.96,52.78,Stunting,Curling,Mosaic Virus
+Sugarcane,Leaves,38.85,71.59,83.32,Yellowing,Lesions,Blight
+Soybean,Leaves,16.46,92.45,73.11,Spots,Rust,Rust
+Sugarcane,Leaves,18.57,74.16,30.6,None,None,Healthy
+Groundnut,Leaves,17.67,43.69,36.01,None,None,Healthy
+Cotton,Fruit,17.02,69.08,64.63,Spots,Necrosis,Leaf Spot
+Soybean,Leaves,26.25,47.93,37.3,Stunting,Curling,Powdery Mildew
+Maize,Leaves,29.39,53.42,47.28,None,None,Healthy
+Soybean,Stem,25.6,78.84,62.07,Wilting,Rust,Rust
+Barley,Leaves,21.96,65.92,59.5,None,None,Healthy
+Sugarcane,Leaves,25.87,75.81,55.77,None,None,Healthy
+Mustard,Leaves,16.37,42.29,67.97,None,None,Healthy
+Groundnut,Leaves,29.45,72.16,48.19,Mold,Necrosis,Powdery Mildew
+Mustard,Leaves,30.78,91.42,81.02,Yellowing,Rust,Blight
+Soybean,Leaves,17.87,94.1,46.94,Spots,Rust,Leaf Spot
+Rice,Leaves,20.78,77.69,21.66,Spots,Curling,Powdery Mildew
+Rice,Leaves,18.81,79.67,60.02,Spots,Necrosis,Leaf Spot
+Wheat,Leaves,15.84,59.96,51.9,None,None,Healthy
+Potato,Leaves,28.45,88.29,56.24,Yellowing,Curling,Blight
+Cotton,Leaves,21.8,85.08,83.41,Spots,Lesions,Blight
+Wheat,Leaves,23.43,68.62,26.9,None,None,Healthy
+Mustard,Leaves,16.84,48.47,49.08,None,None,Healthy
+Sugarcane,Leaves,21.51,95.36,86.71,Stunting,Rust,Rust
+Barley,Leaves,22.04,73.29,74.52,Yellowing,Lesions,Blight
+Wheat,Fruit,29.78,46.1,48.67,None,None,Healthy
+Mustard,Fruit,27.56,78.9,29.75,Stunting,Curling,Mosaic Virus
+Cotton,Leaves,23.78,81.29,46.59,Wilting,Rust,Rust
+Barley,Leaves,18.21,82.98,59.09,Spots,Lesions,Rust
+Soybean,Stem,32.82,34.35,38.3,None,None,Healthy
+Potato,Leaves,31.31,54.21,21.86,Spots,Curling,Powdery Mildew
+Wheat,Leaves,19.47,51.65,55.82,Stunting,Decay,Powdery Mildew
+Groundnut,Fruit,19.52,48.49,42.2,None,None,Healthy
+Rice,Stem,15.45,55.33,61.8,None,None,Healthy
+Rice,Leaves,33.3,47.79,63.38,None,None,Healthy
+Mustard,Leaves,20.46,67.11,46.99,None,None,Healthy
+Maize,Leaves,18.66,82.8,83.26,Yellowing,Necrosis,Blight
+Sugarcane,Leaves,21.01,48.89,56.88,None,None,Healthy
+Maize,Leaves,20.2,51.68,58.64,None,None,Healthy
+Soybean,Root,22.91,86.23,100.0,Spots,Decay,Root Rot
+Barley,Leaves,23.59,97.0,79.22,Yellowing,Lesions,Blight
+Barley,Leaves,28.02,97.17,54.77,Spots,Decay,Rust
+Rice,Leaves,23.68,56.2,29.02,None,None,Healthy
+Groundnut,Leaves,19.37,68.49,46.8,Mold,Curling,Leaf Spot
+Wheat,Fruit,28.76,94.4,70.15,Spots,Necrosis,Leaf Spot
+Soybean,Fruit,26.44,85.85,63.28,Yellowing,Necrosis,Blight
+Mustard,Root,13.78,84.8,85.96,Spots,Necrosis,Root Rot
+Potato,Root,14.33,83.85,69.38,Wilting,Decay,Root Rot
+Cotton,Leaves,26.15,81.18,66.5,Spots,Lesions,Blight
+Cotton,Leaves,20.28,50.65,34.19,None,None,Healthy
+Wheat,Leaves,21.06,100.0,66.39,Spots,Rust,Rust
+Soybean,Leaves,28.96,46.52,40.02,None,None,Healthy
+Potato,Leaves,25.14,100.0,45.24,Spots,Rust,Rust
+Mustard,Leaves,26.15,92.62,77.91,Yellowing,Lesions,Blight
+Wheat,Leaves,25.58,53.98,52.44,None,None,Healthy
+Soybean,Leaves,28.04,59.69,48.74,Mold,Curling,Powdery Mildew
+Soybean,Leaves,24.14,80.07,41.58,Mold,Rust,Powdery Mildew
+Groundnut,Leaves,26.15,81.31,86.94,Yellowing,Lesions,Blight
+Groundnut,Stem,22.7,66.31,60.81,None,None,Healthy
+Soybean,Leaves,19.12,52.92,47.97,None,None,Healthy
+Rice,Leaves,24.69,88.19,79.29,Stunting,Rust,Rust
+Wheat,Leaves,27.69,42.07,33.09,None,None,Healthy
+Soybean,Leaves,24.82,62.56,45.3,None,None,Healthy
+Wheat,Leaves,31.26,39.73,52.91,None,None,Healthy
+Wheat,Stem,26.98,78.27,34.38,None,None,Healthy
+Soybean,Leaves,27.73,53.82,59.18,None,None,Healthy
+Groundnut,Leaves,14.21,69.21,76.78,Wilting,Necrosis,Rust
+Soybean,Root,24.81,99.45,90.01,Stunting,Decay,Root Rot
+Wheat,Fruit,28.57,62.88,44.81,None,None,Healthy
+Barley,Leaves,30.3,58.68,64.38,None,None,Healthy
+Rice,Leaves,21.63,87.74,57.94,Spots,Necrosis,Leaf Spot
+Wheat,Leaves,26.58,38.4,50.37,None,None,Healthy
+Soybean,Fruit,16.78,77.6,66.66,None,None,Healthy
+Mustard,Leaves,25.87,56.37,32.14,None,None,Healthy
+Sugarcane,Leaves,34.13,39.81,55.95,None,None,Healthy
+Groundnut,Leaves,27.01,61.03,47.35,None,None,Healthy
+Rice,Stem,31.43,47.64,26.64,None,None,Healthy
+Sugarcane,Fruit,16.23,86.15,45.71,Spots,Rust,Rust
+Mustard,Stem,19.17,75.85,56.48,None,None,Healthy
+Sugarcane,Fruit,21.15,77.99,59.4,None,None,Healthy
+Maize,Stem,19.15,85.4,55.7,Spots,Necrosis,Leaf Spot
+Soybean,Fruit,29.13,65.59,44.32,None,None,Healthy
+Rice,Leaves,20.78,55.77,42.51,None,None,Healthy
+Sugarcane,Fruit,27.69,39.31,30.31,Stunting,Decay,Mosaic Virus
+Sugarcane,Root,17.84,80.56,82.04,Wilting,Decay,Root Rot
+Wheat,Leaves,14.81,100.0,56.09,Spots,Necrosis,Leaf Spot
+Maize,Fruit,22.24,47.79,53.87,None,None,Healthy
+Soybean,Leaves,26.88,100.0,51.54,Spots,Necrosis,Leaf Spot
+Soybean,Leaves,23.18,88.73,72.89,Yellowing,Curling,Blight
+Maize,Leaves,16.09,61.75,64.84,None,None,Healthy
+Barley,Root,22.74,84.13,95.53,Wilting,Decay,Root Rot
+Barley,Fruit,23.73,50.42,57.77,Stunting,Curling,Mosaic Virus
+Wheat,Fruit,21.93,40.47,57.03,None,None,Healthy
+Mustard,Fruit,26.7,58.84,36.35,Stunting,Curling,Mosaic Virus
+Sugarcane,Leaves,27.5,48.32,33.27,Mold,Curling,Powdery Mildew
+Wheat,Leaves,26.73,86.81,79.81,Spots,Rust,Rust
+Cotton,Leaves,21.49,39.96,24.98,None,None,Healthy
+Rice,Leaves,34.23,85.6,72.69,Yellowing,Lesions,Blight
+Sugarcane,Leaves,14.37,72.56,55.94,Spots,Rust,Rust
+Mustard,Leaves,23.72,65.6,43.95,None,None,Healthy
+Mustard,Leaves,30.41,60.34,29.86,None,None,Healthy
+Wheat,Leaves,32.89,100.0,94.35,Yellowing,Lesions,Blight
+Groundnut,Stem,18.05,33.83,36.18,None,None,Healthy
+Cotton,Leaves,25.18,41.8,61.63,None,None,Healthy
+Barley,Leaves,24.31,69.82,61.83,Spots,Rust,Rust
+Wheat,Leaves,17.54,75.85,73.77,Spots,Rust,Rust
+Soybean,Stem,24.61,54.35,49.83,None,None,Healthy
+Cotton,Leaves,17.02,83.27,78.54,Spots,Rust,Rust
+Maize,Root,22.66,75.92,70.59,Wilting,Decay,Root Rot
+Maize,Leaves,30.76,57.57,29.99,None,None,Healthy
+Cotton,Leaves,38.82,74.45,43.97,None,None,Healthy
+Wheat,Leaves,22.76,44.16,52.69,None,None,Healthy
+Soybean,Stem,30.92,55.82,34.39,None,None,Healthy
+Mustard,Fruit,35.21,75.57,56.09,Stunting,Curling,Mosaic Virus
+Rice,Leaves,30.11,100.0,72.95,Yellowing,Lesions,Blight
+Soybean,Leaves,27.18,97.64,76.39,Spots,Necrosis,Leaf Spot
+Soybean,Leaves,18.47,42.77,31.16,None,None,Healthy
+Wheat,Leaves,17.74,55.93,59.95,None,None,Healthy
+Maize,Leaves,29.62,37.85,43.33,None,None,Healthy
+Maize,Leaves,33.37,68.33,20.61,None,None,Healthy
+Groundnut,Leaves,26.3,83.77,87.24,Yellowing,Lesions,Blight
+Potato,Fruit,31.09,73.13,37.25,Stunting,Curling,Mosaic Virus
+Mustard,Leaves,25.13,83.05,53.75,Spots,Necrosis,Leaf Spot
+Maize,Fruit,24.2,94.87,78.99,Stunting,Lesions,Blight
+Cotton,Stem,20.05,46.86,30.12,None,None,Healthy
+Groundnut,Leaves,19.11,50.58,33.31,Mold,Curling,Powdery Mildew
+Barley,Root,16.91,93.07,70.69,Wilting,Decay,Root Rot
+Groundnut,Leaves,23.58,67.76,50.99,Spots,Necrosis,Leaf Spot
+Barley,Leaves,20.15,56.57,24.14,None,None,Healthy
+Mustard,Leaves,16.53,54.87,40.35,None,None,Healthy
+Sugarcane,Leaves,17.37,93.15,55.43,Mold,Rust,Leaf Spot
+Maize,Leaves,20.73,63.56,54.86,None,None,Healthy
+Barley,Leaves,19.68,58.9,28.03,None,None,Healthy
+Soybean,Leaves,13.01,86.08,59.14,Spots,Rust,Rust
+Wheat,Leaves,21.59,69.56,48.38,Spots,Rust,Rust
+Maize,Leaves,23.5,74.97,17.64,Stunting,Curling,Powdery Mildew
+Cotton,Fruit,19.74,82.15,56.43,Spots,Rust,Rust
+Wheat,Leaves,26.5,46.2,53.88,None,None,Healthy
+Sugarcane,Leaves,17.04,79.77,53.78,Spots,Decay,Rust
+Wheat,Fruit,31.16,60.04,24.32,None,None,Healthy
+Mustard,Leaves,32.85,45.49,58.12,None,None,Healthy
+Potato,Leaves,22.67,51.13,26.32,None,None,Healthy
+Rice,Leaves,25.88,64.37,33.05,None,None,Healthy
+Potato,Leaves,25.03,74.91,48.26,Spots,Rust,Rust
+Potato,Leaves,21.52,49.38,58.17,None,None,Healthy
+Rice,Fruit,21.42,84.91,48.67,Yellowing,Rust,Rust
+Soybean,Leaves,26.65,90.17,79.89,Yellowing,Necrosis,Blight
+Rice,Leaves,31.93,85.73,59.62,Yellowing,Lesions,Blight
+Soybean,Leaves,33.39,57.81,28.29,None,None,Healthy
+Barley,Stem,21.52,75.58,50.93,Mold,Curling,Powdery Mildew
+Mustard,Fruit,41.71,73.22,41.09,Mold,Curling,Mosaic Virus
+Barley,Leaves,25.46,98.24,42.96,Stunting,Necrosis,Leaf Spot
+Mustard,Leaves,21.44,62.9,32.3,Spots,Necrosis,Leaf Spot
+Potato,Leaves,22.92,39.01,31.12,None,None,Healthy
+Soybean,Leaves,30.12,50.89,21.49,Mold,Curling,Powdery Mildew
+Sugarcane,Leaves,20.65,88.06,84.6,Spots,Rust,Rust
+Mustard,Stem,25.87,56.04,41.24,None,None,Healthy
+Potato,Leaves,23.32,78.16,34.24,None,None,Healthy
+Soybean,Leaves,17.33,99.79,89.31,Spots,Rust,Rust
+Sugarcane,Leaves,14.94,79.07,60.71,Yellowing,Rust,Rust
+Barley,Root,27.43,96.54,100.0,Wilting,Necrosis,Root Rot
+Potato,Leaves,22.07,80.37,43.71,Mold,Necrosis,Powdery Mildew
+Soybean,Leaves,29.23,97.24,78.1,Yellowing,Lesions,Blight
+Soybean,Leaves,25.71,39.84,56.95,None,None,Healthy
+Maize,Leaves,22.94,47.78,44.71,None,None,Healthy
+Potato,Fruit,18.0,93.86,55.95,Spots,Decay,Rust
+Mustard,Leaves,26.29,39.69,41.06,None,None,Healthy
+Sugarcane,Leaves,21.85,82.52,76.64,Yellowing,Lesions,Blight
+Sugarcane,Root,25.11,87.91,75.94,Wilting,Decay,Root Rot
+Barley,Leaves,18.93,47.42,50.92,None,None,Healthy
+Mustard,Leaves,17.53,65.8,18.49,Mold,Curling,Powdery Mildew
+Wheat,Leaves,28.98,58.1,37.96,None,None,Healthy
+Groundnut,Fruit,27.21,80.88,58.96,Spots,Curling,Leaf Spot
+Rice,Leaves,13.85,75.46,37.94,Spots,Rust,Rust
+Rice,Leaves,20.53,67.49,32.91,Stunting,Curling,Powdery Mildew
+Maize,Root,13.06,100.0,99.95,Wilting,Decay,Root Rot
+Barley,Leaves,23.48,72.86,74.86,Spots,Rust,Rust
+Soybean,Fruit,23.91,100.0,90.74,Yellowing,Lesions,Blight
+Groundnut,Fruit,35.7,58.92,26.49,Stunting,Curling,Mosaic Virus
+Maize,Leaves,29.46,81.51,90.53,Yellowing,Necrosis,Blight
+Potato,Leaves,28.39,72.0,49.18,Stunting,Curling,Mosaic Virus
+Wheat,Leaves,27.8,47.35,63.12,None,None,Healthy
+Soybean,Leaves,21.89,75.57,85.45,Yellowing,Lesions,Rust
+Cotton,Leaves,21.77,89.78,54.91,Yellowing,Rust,Leaf Spot
+Sugarcane,Leaves,24.88,73.46,28.73,Mold,Curling,Powdery Mildew
+Soybean,Fruit,22.87,61.47,26.78,Mold,Rust,Mosaic Virus
+Mustard,Fruit,35.13,60.69,47.39,Stunting,Curling,Mosaic Virus
+Mustard,Leaves,20.63,67.56,43.85,None,None,Healthy
+Maize,Leaves,23.6,86.48,39.08,Yellowing,Rust,Powdery Mildew
+Barley,Leaves,19.38,85.08,72.97,Spots,Rust,Rust
+Cotton,Leaves,29.51,46.45,26.95,None,None,Healthy
+Potato,Leaves,31.62,79.35,63.02,None,None,Healthy
+Potato,Leaves,20.34,63.28,54.93,Mold,Curling,Mosaic Virus
+Maize,Leaves,24.89,73.57,33.37,Mold,Curling,Powdery Mildew
+Maize,Leaves,19.78,68.87,37.87,Mold,Curling,Powdery Mildew
+Mustard,Leaves,27.37,100.0,71.92,Yellowing,Lesions,Blight
+Soybean,Leaves,25.41,96.65,86.78,Yellowing,Lesions,Blight
+Wheat,Leaves,22.78,73.28,37.33,Spots,Necrosis,Leaf Spot
+Maize,Leaves,26.23,74.15,18.42,Spots,Curling,Powdery Mildew
+Maize,Leaves,28.33,78.36,82.26,Yellowing,Decay,Blight
+Barley,Leaves,25.84,39.94,36.8,None,None,Healthy
+Barley,Root,21.37,89.21,100.0,Wilting,Decay,Root Rot
+Potato,Fruit,21.32,79.5,37.41,Wilting,Curling,Powdery Mildew
+Soybean,Leaves,26.11,77.34,16.81,Stunting,Lesions,Powdery Mildew
+Mustard,Leaves,34.33,100.0,67.79,Mold,Decay,Blight
+Sugarcane,Leaves,21.65,39.9,38.21,None,None,Healthy
+Barley,Leaves,30.06,53.21,20.21,None,None,Healthy
+Rice,Fruit,24.39,96.31,58.12,Yellowing,Lesions,Blight
+Soybean,Root,14.96,87.17,95.22,Wilting,Decay,Root Rot
+Mustard,Fruit,26.07,62.31,43.05,Mold,Curling,Mosaic Virus
+Barley,Leaves,26.7,58.84,45.75,Mold,Curling,Powdery Mildew
+Sugarcane,Leaves,16.82,65.91,63.19,None,None,Healthy
+Mustard,Leaves,34.79,89.38,86.36,Yellowing,Lesions,Blight
+Mustard,Leaves,39.7,70.06,59.02,Stunting,Curling,Mosaic Virus
+Sugarcane,Leaves,29.48,36.45,23.86,None,None,Healthy
+Maize,Leaves,19.41,54.77,49.69,None,None,Healthy
+Mustard,Root,26.3,82.95,68.19,Wilting,Rust,Root Rot
+Sugarcane,Leaves,19.03,72.85,21.67,None,None,Healthy
+Rice,Leaves,15.68,40.87,38.38,None,None,Healthy
+Mustard,Leaves,27.2,69.79,28.26,None,None,Healthy
+Rice,Leaves,33.04,98.44,75.53,Yellowing,Lesions,Blight
+Soybean,Leaves,26.92,71.31,33.78,Mold,Lesions,Powdery Mildew
+Barley,Stem,30.09,53.49,54.88,Mold,Curling,Powdery Mildew
+Groundnut,Leaves,20.26,46.82,56.43,None,None,Healthy
+Wheat,Leaves,19.97,93.17,73.22,Mold,Lesions,Blight
+Groundnut,Root,15.49,79.53,90.58,Wilting,Decay,Root Rot
+Barley,Leaves,20.07,73.98,27.24,None,None,Healthy
+Soybean,Leaves,33.0,41.7,51.49,Mold,Curling,Powdery Mildew
+Potato,Leaves,32.14,46.06,18.05,Mold,Rust,Powdery Mildew
+Barley,Leaves,17.1,78.38,69.67,Wilting,Necrosis,Leaf Spot
+Mustard,Leaves,18.31,44.94,50.43,None,None,Healthy
+Wheat,Leaves,13.35,75.55,56.96,Mold,Rust,Rust
+Barley,Leaves,25.49,58.45,55.96,None,None,Healthy
+Cotton,Leaves,21.12,50.86,35.77,Yellowing,Curling,Powdery Mildew
+Barley,Leaves,32.79,55.88,53.25,None,None,Healthy
+Barley,Leaves,29.07,76.03,35.54,Spots,Necrosis,Leaf Spot
+Wheat,Leaves,22.32,43.02,17.0,Mold,Curling,Powdery Mildew
+Groundnut,Leaves,22.29,73.39,15.07,Wilting,Curling,Powdery Mildew
+Wheat,Leaves,19.55,94.76,41.58,Spots,Curling,Leaf Spot
+Soybean,Leaves,18.09,49.65,68.76,None,None,Healthy
+Maize,Root,22.31,80.0,75.64,Yellowing,Rust,Root Rot
+Soybean,Leaves,19.68,81.67,19.55,Mold,Curling,Powdery Mildew
+Cotton,Leaves,23.03,94.06,71.64,Yellowing,Lesions,Blight
+Sugarcane,Leaves,24.83,73.57,38.71,Spots,Necrosis,Leaf Spot
+Cotton,Stem,27.41,55.39,36.49,None,None,Healthy
+Wheat,Stem,29.65,73.12,35.69,None,None,Healthy
+Cotton,Leaves,32.42,49.69,53.64,Stunting,Curling,Mosaic Virus
+Barley,Leaves,19.93,68.21,63.32,None,None,Healthy
+Groundnut,Stem,30.9,63.69,66.56,None,None,Healthy
+Sugarcane,Leaves,21.96,76.12,40.62,None,None,Healthy
+Wheat,Leaves,26.33,86.2,71.73,Wilting,Necrosis,Leaf Spot
+Potato,Fruit,27.74,56.12,58.22,Stunting,Curling,Mosaic Virus
+Sugarcane,Fruit,26.21,100.0,70.42,Yellowing,Lesions,Blight
+Sugarcane,Leaves,30.09,86.41,70.96,Wilting,Lesions,Blight
+Rice,Leaves,18.98,53.87,47.37,None,None,Healthy
+Soybean,Leaves,20.33,36.3,59.22,None,None,Healthy
+Barley,Leaves,21.53,90.01,44.79,Mold,Decay,Leaf Spot
+Potato,Leaves,20.15,73.3,66.48,None,None,Healthy
+Wheat,Fruit,37.06,41.56,46.02,Stunting,Curling,Mosaic Virus
+Cotton,Root,14.01,78.29,75.8,Wilting,Decay,Root Rot
+Mustard,Root,17.82,88.12,76.81,Wilting,Decay,Root Rot
+Mustard,Leaves,16.83,92.88,65.67,Spots,Necrosis,Rust
+Cotton,Leaves,35.49,57.05,33.82,None,None,Healthy
+Maize,Fruit,31.8,39.42,66.65,Spots,Rust,Mosaic Virus
+Maize,Fruit,28.54,58.99,46.64,Stunting,Curling,Mosaic Virus
+Wheat,Leaves,17.89,52.12,66.75,None,None,Healthy
+Soybean,Leaves,16.32,49.76,34.98,None,None,Healthy
+Potato,Root,23.07,100.0,96.77,Spots,Decay,Root Rot
+Wheat,Root,12.48,95.23,99.21,Wilting,Decay,Root Rot
+Groundnut,Leaves,24.46,81.41,18.01,Mold,Curling,Powdery Mildew
+Barley,Fruit,30.5,99.56,60.84,Yellowing,Lesions,Blight
+Cotton,Leaves,24.94,71.91,28.76,None,None,Healthy
+Cotton,Fruit,23.34,49.27,25.24,Mold,Curling,Powdery Mildew
+Rice,Leaves,27.27,97.52,85.21,Yellowing,Lesions,Blight
+Wheat,Leaves,22.48,68.11,40.53,Mold,Curling,Powdery Mildew
+Potato,Leaves,18.19,71.57,70.4,Spots,Rust,Rust
+Sugarcane,Leaves,28.14,75.2,59.19,Yellowing,Lesions,Blight
+Mustard,Leaves,17.76,63.58,64.56,Spots,Necrosis,Leaf Spot
+Barley,Root,26.77,90.19,80.13,Wilting,Decay,Root Rot
+Rice,Leaves,20.26,87.89,33.82,Spots,Decay,Leaf Spot
+Rice,Stem,27.45,47.0,30.21,Wilting,Decay,Powdery Mildew
+Barley,Leaves,28.45,77.89,52.61,Mold,Curling,Powdery Mildew
+Soybean,Leaves,34.88,95.81,66.27,Spots,Lesions,Blight
+Soybean,Leaves,21.19,73.68,35.81,None,None,Healthy
+Groundnut,Leaves,30.3,96.65,61.97,Mold,Lesions,Blight
+Wheat,Stem,34.27,78.06,55.65,Yellowing,Necrosis,Blight
+Sugarcane,Leaves,26.87,78.1,79.69,Yellowing,Lesions,Blight
+Rice,Leaves,28.66,81.44,54.88,Spots,Necrosis,Leaf Spot
+Groundnut,Leaves,20.46,73.52,68.98,Spots,Necrosis,Leaf Spot
+Wheat,Leaves,25.45,39.85,46.89,None,None,Healthy
+Potato,Leaves,18.56,73.94,16.24,Mold,Curling,Powdery Mildew
+Groundnut,Stem,19.42,64.25,54.91,Spots,Curling,Powdery Mildew
+Mustard,Leaves,29.71,47.75,36.39,None,None,Healthy
+Potato,Leaves,20.69,60.85,15.73,Yellowing,Curling,Powdery Mildew
+Potato,Leaves,23.98,61.56,45.05,Spots,Curling,Powdery Mildew
+Cotton,Leaves,19.79,96.21,82.34,Spots,Rust,Rust
+Maize,Fruit,18.53,56.15,64.56,None,None,Healthy
+Mustard,Leaves,35.96,72.12,47.83,None,None,Healthy
+Soybean,Leaves,26.9,94.58,37.77,Spots,Lesions,Leaf Spot
+Cotton,Leaves,28.43,92.97,71.62,Spots,Necrosis,Leaf Spot
+Sugarcane,Leaves,24.03,83.05,66.89,Spots,Decay,Leaf Spot
+Cotton,Leaves,22.0,69.3,41.65,None,None,Healthy
+Groundnut,Leaves,26.04,66.99,45.68,None,None,Healthy
+Wheat,Fruit,36.18,45.91,63.6,Stunting,Curling,Mosaic Virus
+Barley,Fruit,27.7,57.2,64.75,Stunting,Necrosis,Mosaic Virus
+Wheat,Leaves,18.37,66.34,65.73,Yellowing,Curling,Leaf Spot
+Soybean,Fruit,22.22,78.36,37.59,Mold,Rust,Leaf Spot
+Potato,Stem,13.86,88.23,66.15,Spots,Rust,Rust
+Wheat,Leaves,17.12,75.22,41.74,None,None,Healthy
+Groundnut,Fruit,35.89,82.73,69.39,Yellowing,Lesions,Blight
+Groundnut,Leaves,24.3,83.94,85.29,Yellowing,Rust,Blight
+Mustard,Leaves,35.89,49.52,37.5,None,None,Healthy
+Wheat,Leaves,30.6,100.0,84.81,Yellowing,Decay,Blight
+Sugarcane,Leaves,29.96,75.05,30.17,None,None,Healthy
+Sugarcane,Leaves,22.37,75.65,52.71,Spots,Decay,Powdery Mildew
+Sugarcane,Root,25.91,97.07,87.44,Wilting,Decay,Root Rot
+Maize,Leaves,33.88,82.88,85.69,Yellowing,Lesions,Blight
+Sugarcane,Leaves,24.6,91.6,34.29,Spots,Lesions,Leaf Spot
+Maize,Leaves,27.8,47.34,62.08,None,None,Healthy
+Soybean,Stem,21.61,51.74,53.9,None,None,Healthy
+Wheat,Leaves,28.07,56.48,42.03,None,None,Healthy
+Soybean,Leaves,18.36,71.98,58.3,None,None,Healthy
+Sugarcane,Leaves,29.23,49.58,44.29,None,None,Healthy
+Barley,Fruit,16.57,55.07,32.82,None,None,Healthy
+Soybean,Leaves,23.84,44.48,41.91,None,None,Healthy
+Soybean,Leaves,19.36,71.4,54.5,Spots,Rust,Rust
+Cotton,Leaves,26.1,94.78,85.95,Yellowing,Rust,Blight
+Groundnut,Leaves,15.4,87.86,63.18,Spots,Rust,Rust
+Groundnut,Leaves,30.68,41.3,32.27,Stunting,Necrosis,Mosaic Virus
+Maize,Leaves,18.06,83.55,72.75,Yellowing,Necrosis,Leaf Spot
+Soybean,Stem,32.47,43.82,51.05,None,None,Healthy
+Barley,Leaves,33.15,47.78,54.79,None,None,Healthy
+Mustard,Leaves,26.0,75.1,28.8,Mold,Curling,Powdery Mildew
+Wheat,Leaves,27.72,42.33,45.2,None,None,Healthy
+Groundnut,Leaves,22.86,63.97,50.74,None,None,Healthy
+Mustard,Stem,21.12,35.47,55.45,None,None,Healthy
+Maize,Stem,20.89,50.87,42.67,None,None,Healthy
+Rice,Fruit,25.69,58.89,32.16,Yellowing,Rust,Mosaic Virus
+Soybean,Stem,29.97,69.01,19.15,Spots,Curling,Powdery Mildew
+Rice,Leaves,31.82,35.78,55.4,None,None,Healthy
+Sugarcane,Leaves,22.67,62.54,25.92,None,None,Healthy
+Rice,Leaves,30.88,87.82,74.33,Yellowing,Lesions,Blight
+Potato,Leaves,22.44,76.4,45.58,Mold,Decay,Powdery Mildew
+Wheat,Leaves,26.3,70.03,39.77,None,None,Healthy
+Potato,Leaves,40.51,62.39,40.38,Spots,Curling,Mosaic Virus
+Cotton,Leaves,23.36,77.0,90.51,Wilting,Rust,Blight
+Maize,Leaves,23.31,63.75,50.91,None,None,Healthy
+Barley,Leaves,25.83,71.42,58.04,Yellowing,Lesions,Rust
+Rice,Leaves,28.83,64.24,61.08,None,None,Healthy
+Mustard,Leaves,26.22,100.0,90.5,Yellowing,Lesions,Blight
+Maize,Leaves,21.64,69.41,39.78,Stunting,Lesions,Mosaic Virus
+Groundnut,Leaves,23.18,77.39,35.63,Mold,Decay,Powdery Mildew
+Wheat,Leaves,18.57,43.62,36.05,None,None,Healthy
+Soybean,Stem,22.9,87.99,49.47,Spots,Decay,Leaf Spot
+Cotton,Fruit,22.94,65.62,62.57,Mold,Curling,Mosaic Virus
+Wheat,Leaves,20.09,70.93,22.41,Mold,Decay,Powdery Mildew
+Sugarcane,Leaves,29.38,66.15,37.92,None,None,Healthy
+Mustard,Fruit,23.31,100.0,70.67,Yellowing,Necrosis,Blight
+Mustard,Leaves,15.52,42.51,22.6,Mold,Curling,Powdery Mildew
+Groundnut,Leaves,23.82,56.12,58.8,None,None,Healthy
+Maize,Leaves,20.02,74.98,66.25,None,None,Healthy
+Mustard,Leaves,29.93,42.1,43.35,None,None,Healthy
+Cotton,Leaves,20.49,96.11,65.52,Spots,Necrosis,Leaf Spot
+Wheat,Leaves,35.7,65.34,39.92,None,None,Healthy
+Groundnut,Leaves,22.18,80.37,58.33,Yellowing,Decay,Blight
+Potato,Leaves,18.82,91.64,70.29,Spots,Rust,Rust
+Maize,Leaves,28.51,73.43,34.33,None,None,Healthy
+Wheat,Fruit,20.34,73.95,68.63,Spots,Necrosis,Leaf Spot
+Potato,Leaves,26.03,66.92,44.66,Stunting,Curling,Leaf Spot
+Maize,Fruit,15.34,88.87,69.78,Spots,Curling,Rust
+Mustard,Leaves,21.31,73.58,40.91,None,None,Healthy
+Soybean,Leaves,15.11,86.78,62.66,Mold,Rust,Rust
+Mustard,Leaves,23.11,90.27,72.92,Spots,Necrosis,Leaf Spot
+Groundnut,Leaves,12.45,90.74,82.27,Spots,Rust,Rust
+Potato,Leaves,32.29,42.07,23.28,None,None,Healthy
+Soybean,Leaves,20.96,66.34,49.49,Mold,Curling,Powdery Mildew
+Soybean,Leaves,24.84,79.52,61.74,Spots,Decay,Leaf Spot
+Sugarcane,Leaves,34.8,69.69,48.23,None,None,Healthy
+Rice,Leaves,27.2,63.34,62.96,Spots,Necrosis,Leaf Spot
+Maize,Leaves,14.89,65.45,31.43,None,None,Healthy
+Maize,Leaves,33.11,59.52,62.3,None,None,Healthy
+Mustard,Fruit,35.66,78.49,67.98,Stunting,Curling,Mosaic Virus
+Cotton,Leaves,21.51,44.94,60.7,None,None,Healthy
+Wheat,Root,25.89,73.13,94.4,Wilting,Decay,Root Rot
+Rice,Leaves,15.11,69.48,44.03,Spots,Rust,Rust
+Barley,Stem,17.46,77.43,75.76,Spots,Rust,Rust
+Soybean,Leaves,21.68,68.1,57.07,Spots,Decay,Leaf Spot
+Sugarcane,Root,16.1,79.64,87.54,Stunting,Decay,Root Rot
+Maize,Fruit,27.58,42.53,28.36,None,None,Healthy
+Sugarcane,Leaves,28.74,62.26,33.39,None,None,Healthy
+Potato,Fruit,37.5,63.71,21.98,Stunting,Necrosis,Mosaic Virus
+Sugarcane,Leaves,22.68,84.47,60.39,Spots,Rust,Rust
+Sugarcane,Leaves,11.67,41.76,47.0,None,None,Healthy
+Wheat,Fruit,29.03,69.85,40.84,Mold,Lesions,Mosaic Virus
+Potato,Leaves,28.6,80.63,23.02,None,None,Healthy
+Barley,Fruit,37.87,69.63,28.83,Yellowing,Curling,Mosaic Virus
+Soybean,Leaves,17.6,87.22,54.94,Stunting,Lesions,Rust
+Wheat,Stem,24.87,77.12,28.34,Mold,Rust,Powdery Mildew
+Maize,Stem,17.41,49.93,68.99,None,None,Healthy
+Barley,Leaves,20.83,100.0,80.44,Yellowing,Lesions,Blight
+Wheat,Leaves,28.9,60.18,64.28,None,None,Healthy
+Sugarcane,Leaves,26.73,37.64,66.65,None,None,Healthy
+Maize,Leaves,14.62,79.89,67.9,Spots,Curling,Leaf Spot
+Groundnut,Root,21.33,94.79,88.96,Wilting,Decay,Root Rot
+Potato,Leaves,25.08,61.78,49.95,None,None,Healthy
+Groundnut,Leaves,27.96,66.17,35.65,None,None,Healthy
+Mustard,Leaves,24.87,36.23,66.78,None,None,Healthy
+Sugarcane,Leaves,13.94,39.38,36.81,None,None,Healthy
+Barley,Leaves,30.79,62.66,44.74,None,None,Healthy
+Groundnut,Leaves,17.43,90.48,95.71,Yellowing,Lesions,Blight
+Barley,Leaves,22.41,85.67,55.37,Mold,Rust,Rust
+Mustard,Leaves,27.84,78.57,36.45,None,None,Healthy
